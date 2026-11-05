@@ -1,0 +1,1201 @@
+loan_id,member_id,branch,loan_type,employment,amount,interest_rate,term_months,issue_date,monthly_income,status,repaid_to_date
+L-00001,M-0152,Nairobi,Development,Farmer,1154000,13.6,36,2023-01-01,21200,Active,965500
+L-00002,M-0490,Nairobi,Emergency,Salaried,30000,17.5,9,2023-01-01,45600,Active,25000
+L-00003,M-0327,Kisumu,Business,Farmer,547000,13.7,24,2023-01-02,34100,Active,429100
+L-00004,M-0674,Nairobi,School Fees,Self-employed,134000,9.3,18,2023-01-05,49500,Paid Off,134000
+L-00005,M-0692,Nakuru,School Fees,Self-employed,138000,11.0,18,2023-01-06,128400,Paid Off,138000
+L-00006,M-0684,Eldoret,School Fees,Salaried,113000,9.2,18,2023-01-06,119300,Paid Off,113000
+L-00007,M-0644,Kisumu,Emergency,Salaried,47000,15.8,6,2023-01-07,112100,Paid Off,47000
+L-00008,M-0208,Eldoret,Development,Salaried,1396000,12.3,36,2023-01-08,145400,Active,1287900
+L-00009,M-0709,Eldoret,Business,Salaried,517000,12.0,24,2023-01-08,151800,Paid Off,517000
+L-00010,M-0164,Nairobi,Business,Salaried,811000,15.9,36,2023-01-10,141300,Active,703100
+L-00011,M-0294,Eldoret,Development,Salaried,1177000,13.4,48,2023-01-10,120700,Active,873100
+L-00012,M-0519,Nairobi,School Fees,Salaried,112000,9.2,24,2023-01-11,87200,Active,94400
+L-00013,M-0087,Mombasa,Business,Farmer,822000,12.4,36,2023-01-12,41100,Active,662800
+L-00014,M-0537,Nakuru,Business,Farmer,372000,13.0,12,2023-01-13,16000,Paid Off,372000
+L-00015,M-0302,Nakuru,Emergency,Farmer,11000,16.0,12,2023-01-14,67800,Paid Off,11000
+L-00016,M-0700,Nairobi,Emergency,Salaried,72000,16.1,12,2023-01-15,139800,Paid Off,72000
+L-00017,M-0608,Nairobi,Emergency,Salaried,68000,16.7,12,2023-01-16,76900,Paid Off,68000
+L-00018,M-0259,Kisumu,Development,Self-employed,1031000,13.4,36,2023-01-16,25000,Active,807300
+L-00019,M-0661,Eldoret,Development,Salaried,842000,12.1,60,2023-01-17,94100,Active,471800
+L-00020,M-0721,Kisumu,Business,Farmer,495000,13.3,24,2023-01-18,69500,Paid Off,495000
+L-00021,M-0034,Kisumu,Development,Self-employed,1201000,13.4,48,2023-01-20,112600,Active,776800
+L-00022,M-0071,Kisumu,Development,Self-employed,1483000,11.3,48,2023-01-24,132000,Active,961100
+L-00023,M-0158,Kisumu,Business,Self-employed,573000,12.0,12,2023-01-24,90800,Paid Off,573000
+L-00024,M-0431,Mombasa,Emergency,Self-employed,72000,16.7,9,2023-01-24,93700,Paid Off,72000
+L-00025,M-0427,Mombasa,School Fees,Salaried,97000,10.5,12,2023-01-27,99700,Paid Off,97000
+L-00026,M-0482,Kisumu,Development,Self-employed,1244000,13.8,60,2023-01-27,78500,Active,608500
+L-00027,M-0433,Nakuru,Business,Salaried,379000,14.2,36,2023-01-27,158300,Active,353400
+L-00028,M-0356,Nairobi,School Fees,Farmer,133000,9.8,18,2023-01-27,65100,Paid Off,133000
+L-00029,M-0720,Kisumu,Development,Salaried,704000,12.0,60,2023-01-28,105100,Defaulted,400200
+L-00030,M-0061,Nakuru,School Fees,Farmer,177000,8.8,24,2023-01-30,34100,Active,137100
+L-00031,M-0548,Nakuru,Business,Farmer,281000,12.9,12,2023-01-30,17300,Paid Off,281000
+L-00032,M-0673,Mombasa,Business,Farmer,587000,14.8,12,2023-01-31,32500,Paid Off,587000
+L-00033,M-0499,Nakuru,Business,Farmer,816000,13.2,36,2023-01-31,67100,Active,652100
+L-00034,M-0690,Eldoret,Development,Self-employed,412000,12.7,48,2023-02-01,70600,Active,252900
+L-00035,M-0125,Nakuru,Development,Salaried,776000,11.5,60,2023-02-02,132100,Defaulted,365500
+L-00036,M-0635,Kisumu,School Fees,Salaried,191000,9.9,24,2023-02-02,48800,Paid Off,191000
+L-00037,M-0129,Nairobi,Development,Farmer,446000,11.1,60,2023-02-04,64600,Active,221300
+L-00038,M-0726,Nairobi,Emergency,Self-employed,77000,17.3,12,2023-02-04,93800,Paid Off,77000
+L-00039,M-0306,Eldoret,Business,Salaried,80000,14.1,24,2023-02-05,108800,Paid Off,80000
+L-00040,M-0392,Kisumu,Emergency,Self-employed,35000,15.5,9,2023-02-09,39400,Paid Off,35000
+L-00041,M-0166,Eldoret,Development,Self-employed,1223000,12.2,48,2023-02-11,37500,Active,764900
+L-00042,M-0263,Nakuru,Development,Salaried,805000,14.0,36,2023-02-11,127000,Active,685500
+L-00043,M-0166,Mombasa,Business,Farmer,367000,14.2,24,2023-02-11,35000,Paid Off,367000
+L-00044,M-0766,Eldoret,Development,Self-employed,602000,11.8,60,2023-02-12,66100,Active,315200
+L-00045,M-0515,Nairobi,School Fees,Self-employed,206000,9.2,12,2023-02-14,47100,Paid Off,206000
+L-00046,M-0291,Mombasa,Development,Farmer,1074000,11.6,36,2023-02-15,35200,Active,948200
+L-00047,M-0150,Mombasa,School Fees,Farmer,246000,9.9,18,2023-02-17,39400,Paid Off,246000
+L-00048,M-0161,Nairobi,Development,Farmer,655000,12.3,36,2023-02-17,56800,Active,591100
+L-00049,M-0290,Nakuru,Business,Farmer,575000,14.1,24,2023-02-18,60700,Paid Off,575000
+L-00050,M-0232,Nakuru,Business,Farmer,774000,14.8,12,2023-02-18,61700,Paid Off,774000
+L-00051,M-0097,Nairobi,Emergency,Farmer,64000,17.0,6,2023-02-18,41500,Paid Off,64000
+L-00052,M-0217,Eldoret,Business,Salaried,756000,15.7,36,2023-02-20,95700,Active,633900
+L-00053,M-0525,Nairobi,Emergency,Self-employed,71000,16.1,12,2023-02-21,85000,Paid Off,71000
+L-00054,M-0250,Mombasa,Development,Farmer,750000,11.4,60,2023-02-21,33200,Active,352000
+L-00055,M-0699,Nairobi,Emergency,Farmer,38000,15.3,12,2023-02-23,36400,Paid Off,38000
+L-00056,M-0072,Mombasa,Business,Salaried,402000,14.8,12,2023-02-24,132000,Paid Off,402000
+L-00057,M-0559,Kisumu,Emergency,Self-employed,51000,16.3,6,2023-02-27,58400,Paid Off,51000
+L-00058,M-0393,Eldoret,School Fees,Farmer,82000,9.0,18,2023-02-27,69700,Paid Off,82000
+L-00059,M-0075,Nairobi,Development,Self-employed,1167000,12.5,36,2023-02-27,71800,Active,1059700
+L-00060,M-0074,Kisumu,Emergency,Farmer,23000,15.2,6,2023-02-27,49900,Active,19400
+L-00061,M-0457,Nakuru,Development,Salaried,1245000,13.6,36,2023-03-02,154100,Active,1109200
+L-00062,M-0681,Kisumu,School Fees,Salaried,108000,10.6,18,2023-03-02,47900,Paid Off,108000
+L-00063,M-0352,Eldoret,Business,Salaried,136000,13.3,36,2023-03-03,65700,Active,121600
+L-00064,M-0283,Nairobi,Development,Salaried,321000,11.7,36,2023-03-04,36800,Active,282400
+L-00065,M-0461,Eldoret,Development,Self-employed,420000,13.1,36,2023-03-04,106100,Active,386100
+L-00066,M-0629,Kisumu,Development,Self-employed,650000,11.8,48,2023-03-05,81100,Defaulted,385700
+L-00067,M-0032,Mombasa,Business,Self-employed,653000,12.1,36,2023-03-05,20100,Active,612300
+L-00068,M-0520,Kisumu,Business,Farmer,464000,12.1,24,2023-03-09,50600,Paid Off,464000
+L-00069,M-0224,Nairobi,Emergency,Farmer,62000,14.8,12,2023-03-09,44400,Paid Off,62000
+L-00070,M-0683,Eldoret,Development,Farmer,369000,12.8,60,2023-03-10,68100,Active,207400
+L-00071,M-0274,Kisumu,School Fees,Self-employed,224000,9.1,18,2023-03-11,97900,Paid Off,224000
+L-00072,M-0279,Nairobi,Business,Salaried,581000,13.1,36,2023-03-12,123200,Active,450900
+L-00073,M-0179,Mombasa,Development,Salaried,909000,13.2,48,2023-03-13,135400,Active,551800
+L-00074,M-0657,Mombasa,School Fees,Farmer,119000,8.3,12,2023-03-13,68500,Paid Off,119000
+L-00075,M-0714,Nairobi,School Fees,Salaried,96000,8.8,24,2023-03-14,103700,Paid Off,96000
+L-00076,M-0106,Kisumu,School Fees,Salaried,134000,8.1,18,2023-03-14,46500,Paid Off,134000
+L-00077,M-0064,Nakuru,Development,Self-employed,1007000,12.0,60,2023-03-15,107800,Active,509000
+L-00078,M-0164,Eldoret,Development,Farmer,513000,13.6,48,2023-03-16,63300,Defaulted,117400
+L-00079,M-0775,Nairobi,School Fees,Self-employed,244000,10.9,24,2023-03-16,32300,Paid Off,244000
+L-00080,M-0791,Mombasa,Emergency,Farmer,24000,14.5,6,2023-03-17,64800,Paid Off,24000
+L-00081,M-0508,Kisumu,Development,Farmer,1287000,13.5,60,2023-03-18,51600,Active,614100
+L-00082,M-0312,Nairobi,Business,Self-employed,449000,15.7,12,2023-03-19,72800,Paid Off,449000
+L-00083,M-0402,Eldoret,Development,Salaried,207000,12.1,36,2023-03-19,119600,Active,169500
+L-00084,M-0439,Kisumu,Development,Self-employed,716000,13.4,60,2023-03-20,104100,Active,364500
+L-00085,M-0531,Nakuru,School Fees,Farmer,223000,9.6,18,2023-03-21,49100,Paid Off,223000
+L-00086,M-0317,Kisumu,Emergency,Farmer,43000,17.3,12,2023-03-22,23900,Paid Off,43000
+L-00087,M-0505,Nairobi,Development,Self-employed,1189000,11.4,36,2023-03-23,27300,Active,924600
+L-00088,M-0094,Nakuru,School Fees,Self-employed,38000,8.8,18,2023-03-23,48600,Paid Off,38000
+L-00089,M-0409,Mombasa,Emergency,Farmer,51000,16.8,12,2023-03-23,39800,Paid Off,51000
+L-00090,M-0759,Kisumu,Development,Self-employed,740000,13.6,48,2023-03-26,31400,Defaulted,139600
+L-00091,M-0742,Eldoret,Business,Self-employed,682000,13.3,12,2023-03-26,89100,Paid Off,682000
+L-00092,M-0767,Nakuru,Business,Self-employed,711000,14.3,12,2023-03-27,29200,Paid Off,711000
+L-00093,M-0320,Eldoret,School Fees,Farmer,132000,10.8,12,2023-03-29,38800,Paid Off,132000
+L-00094,M-0008,Nairobi,Development,Farmer,944000,12.0,36,2023-03-30,25200,Active,743800
+L-00095,M-0616,Nakuru,School Fees,Salaried,104000,8.6,12,2023-03-30,98200,Paid Off,104000
+L-00096,M-0558,Nakuru,Business,Farmer,546000,13.1,12,2023-03-31,63800,Paid Off,546000
+L-00097,M-0223,Kisumu,Business,Self-employed,51000,13.8,24,2023-03-31,52200,Paid Off,51000
+L-00098,M-0073,Mombasa,Business,Self-employed,167000,12.0,36,2023-03-31,96800,Defaulted,66200
+L-00099,M-0593,Kisumu,Emergency,Salaried,68000,17.1,12,2023-04-01,36300,Paid Off,68000
+L-00100,M-0711,Kisumu,Business,Self-employed,820000,14.7,36,2023-04-03,50900,Defaulted,439600
+L-00101,M-0440,Nairobi,Development,Farmer,411000,12.7,36,2023-04-03,42300,Active,332900
+L-00102,M-0292,Eldoret,School Fees,Farmer,70000,10.7,18,2023-04-04,24100,Paid Off,70000
+L-00103,M-0047,Nairobi,Emergency,Self-employed,42000,14.7,9,2023-04-05,24000,Paid Off,42000
+L-00104,M-0297,Kisumu,Development,Farmer,277000,11.8,36,2023-04-05,32300,Active,242400
+L-00105,M-0194,Eldoret,Development,Salaried,1102000,12.3,36,2023-04-05,73500,Active,998400
+L-00106,M-0776,Mombasa,Business,Salaried,615000,13.4,12,2023-04-06,139500,Paid Off,615000
+L-00107,M-0062,Eldoret,School Fees,Self-employed,170000,9.1,24,2023-04-07,95500,Paid Off,170000
+L-00108,M-0166,Nairobi,Development,Salaried,1122000,12.5,48,2023-04-09,156100,Active,745400
+L-00109,M-0409,Mombasa,Emergency,Self-employed,52000,17.8,9,2023-04-10,26000,Paid Off,52000
+L-00110,M-0248,Eldoret,Development,Salaried,662000,13.1,60,2023-04-12,134700,Active,320700
+L-00111,M-0172,Nakuru,Emergency,Salaried,19000,14.6,6,2023-04-12,37900,Paid Off,19000
+L-00112,M-0652,Nakuru,Business,Salaried,789000,15.9,12,2023-04-12,44500,Paid Off,789000
+L-00113,M-0198,Nakuru,Business,Salaried,799000,12.0,24,2023-04-13,71100,Paid Off,799000
+L-00114,M-0767,Nairobi,Development,Salaried,1343000,13.7,36,2023-04-13,127200,Active,1005200
+L-00115,M-0123,Eldoret,Emergency,Salaried,69000,16.1,6,2023-04-16,146200,Active,61600
+L-00116,M-0710,Kisumu,Emergency,Salaried,77000,15.1,12,2023-04-18,52500,Paid Off,77000
+L-00117,M-0452,Eldoret,Business,Farmer,230000,14.5,12,2023-04-19,69800,Paid Off,230000
+L-00118,M-0050,Nakuru,School Fees,Farmer,56000,10.0,12,2023-04-19,38900,Paid Off,56000
+L-00119,M-0601,Nairobi,Emergency,Farmer,28000,15.4,6,2023-04-21,65900,Paid Off,28000
+L-00120,M-0651,Eldoret,Business,Salaried,792000,12.6,36,2023-04-24,100800,Active,636000
+L-00121,M-0685,Kisumu,Business,Self-employed,501000,14.0,24,2023-04-26,75000,Paid Off,501000
+L-00122,M-0687,Mombasa,Development,Salaried,1070000,11.6,60,2023-04-27,139000,Active,515300
+L-00123,M-0197,Nakuru,Development,Salaried,250000,11.2,36,2023-04-28,143600,Active,204900
+L-00124,M-0794,Nakuru,Business,Self-employed,551000,14.5,24,2023-04-28,103100,Paid Off,551000
+L-00125,M-0049,Kisumu,Business,Salaried,142000,15.8,24,2023-04-29,98000,Paid Off,142000
+L-00126,M-0519,Nakuru,Development,Farmer,1219000,13.3,36,2023-04-29,18100,Defaulted,305600
+L-00127,M-0443,Eldoret,Emergency,Salaried,17000,15.2,9,2023-04-29,157500,Paid Off,17000
+L-00128,M-0507,Nairobi,School Fees,Farmer,95000,10.1,18,2023-04-29,40100,Paid Off,95000
+L-00129,M-0610,Nakuru,School Fees,Salaried,233000,8.7,24,2023-04-30,100500,Active,215000
+L-00130,M-0423,Kisumu,Development,Salaried,573000,11.8,48,2023-04-30,86000,Active,373300
+L-00131,M-0064,Mombasa,School Fees,Self-employed,82000,8.5,12,2023-05-01,63200,Paid Off,82000
+L-00132,M-0606,Nakuru,School Fees,Self-employed,174000,10.9,24,2023-05-01,79000,Paid Off,174000
+L-00133,M-0647,Mombasa,Business,Farmer,755000,13.0,12,2023-05-01,32400,Paid Off,755000
+L-00134,M-0674,Nairobi,School Fees,Salaried,168000,10.8,24,2023-05-02,46600,Paid Off,168000
+L-00135,M-0504,Eldoret,School Fees,Salaried,177000,10.5,24,2023-05-03,89900,Paid Off,177000
+L-00136,M-0148,Nakuru,Emergency,Salaried,74000,15.7,12,2023-05-05,120400,Paid Off,74000
+L-00137,M-0483,Nairobi,Development,Self-employed,1345000,14.0,60,2023-05-07,34700,Active,719300
+L-00138,M-0040,Mombasa,Business,Self-employed,155000,12.9,24,2023-05-07,24600,Paid Off,155000
+L-00139,M-0593,Nairobi,Business,Self-employed,608000,13.9,36,2023-05-09,124100,Active,456800
+L-00140,M-0532,Eldoret,School Fees,Salaried,249000,8.8,18,2023-05-10,109900,Paid Off,249000
+L-00141,M-0464,Nairobi,Business,Self-employed,796000,12.2,12,2023-05-11,94700,Active,713100
+L-00142,M-0382,Eldoret,Business,Farmer,110000,15.3,12,2023-05-11,52900,Paid Off,110000
+L-00143,M-0058,Kisumu,Business,Farmer,243000,13.4,36,2023-05-13,38600,Active,198900
+L-00144,M-0204,Nairobi,Development,Salaried,385000,12.8,36,2023-05-14,104900,Active,319300
+L-00145,M-0534,Mombasa,School Fees,Farmer,58000,8.4,12,2023-05-14,65600,Paid Off,58000
+L-00146,M-0172,Kisumu,Development,Self-employed,1343000,13.6,36,2023-05-14,28700,Active,1020400
+L-00147,M-0098,Eldoret,Development,Farmer,1168000,12.7,48,2023-05-15,30200,Active,681100
+L-00148,M-0107,Nairobi,Development,Salaried,1362000,11.1,48,2023-05-17,76800,Active,752800
+L-00149,M-0417,Kisumu,Development,Salaried,1050000,12.1,60,2023-05-18,52100,Active,524900
+L-00150,M-0418,Eldoret,Business,Salaried,76000,12.4,24,2023-05-19,74600,Paid Off,76000
+L-00151,M-0560,Nairobi,Business,Farmer,253000,14.8,36,2023-05-20,56500,Defaulted,68300
+L-00152,M-0098,Kisumu,Business,Farmer,448000,12.2,36,2023-05-20,59300,Active,331700
+L-00153,M-0576,Nairobi,Development,Self-employed,518000,11.9,48,2023-05-20,65700,Active,338100
+L-00154,M-0304,Mombasa,Business,Salaried,570000,12.2,24,2023-05-21,148000,Paid Off,570000
+L-00155,M-0051,Mombasa,Business,Salaried,897000,13.8,12,2023-05-21,35200,Paid Off,897000
+L-00156,M-0019,Nairobi,School Fees,Salaried,132000,9.0,24,2023-05-22,43700,Paid Off,132000
+L-00157,M-0791,Kisumu,Business,Salaried,812000,13.0,24,2023-05-23,39100,Paid Off,812000
+L-00158,M-0170,Nairobi,Development,Self-employed,319000,11.3,48,2023-05-26,132200,Active,172900
+L-00159,M-0338,Nairobi,School Fees,Self-employed,34000,10.7,12,2023-05-27,57000,Paid Off,34000
+L-00160,M-0706,Nairobi,Development,Self-employed,546000,11.3,48,2023-05-27,22700,Active,345300
+L-00161,M-0659,Eldoret,Emergency,Salaried,22000,17.7,6,2023-05-28,66900,Paid Off,22000
+L-00162,M-0689,Kisumu,School Fees,Self-employed,186000,10.4,18,2023-05-31,47700,Paid Off,186000
+L-00163,M-0480,Kisumu,School Fees,Salaried,58000,8.0,18,2023-06-03,40100,Paid Off,58000
+L-00164,M-0414,Eldoret,Development,Salaried,896000,12.1,48,2023-06-03,81000,Defaulted,173600
+L-00165,M-0057,Eldoret,Business,Salaried,281000,13.0,36,2023-06-05,127100,Active,219600
+L-00166,M-0670,Nairobi,Business,Farmer,303000,12.9,12,2023-06-06,36300,Paid Off,303000
+L-00167,M-0583,Kisumu,Business,Self-employed,820000,13.0,24,2023-06-06,73600,Active,722100
+L-00168,M-0799,Eldoret,Business,Farmer,440000,14.0,24,2023-06-07,41000,Paid Off,440000
+L-00169,M-0272,Mombasa,Business,Salaried,191000,12.5,36,2023-06-09,101900,Defaulted,44300
+L-00170,M-0348,Nairobi,Business,Salaried,571000,15.6,24,2023-06-09,76500,Paid Off,571000
+L-00171,M-0062,Mombasa,Development,Self-employed,1475000,12.8,60,2023-06-10,113300,Active,740100
+L-00172,M-0618,Eldoret,School Fees,Salaried,191000,8.2,12,2023-06-11,56800,Paid Off,191000
+L-00173,M-0189,Nairobi,Business,Self-employed,804000,12.9,36,2023-06-11,134200,Active,622500
+L-00174,M-0780,Nakuru,School Fees,Farmer,55000,9.9,18,2023-06-13,30100,Paid Off,55000
+L-00175,M-0014,Nakuru,Business,Salaried,490000,13.0,24,2023-06-13,101400,Paid Off,490000
+L-00176,M-0588,Eldoret,Business,Self-employed,105000,13.9,24,2023-06-14,130800,Paid Off,105000
+L-00177,M-0071,Nakuru,Business,Self-employed,278000,15.1,36,2023-06-14,85900,Active,194200
+L-00178,M-0391,Nairobi,Business,Salaried,368000,12.5,24,2023-06-14,35400,Paid Off,368000
+L-00179,M-0298,Nairobi,Emergency,Self-employed,69000,14.9,6,2023-06-15,27700,Paid Off,69000
+L-00180,M-0669,Eldoret,Emergency,Salaried,24000,15.8,6,2023-06-15,59100,Paid Off,24000
+L-00181,M-0270,Nairobi,Development,Salaried,1309000,12.2,60,2023-06-17,79000,Active,572800
+L-00182,M-0604,Kisumu,School Fees,Salaried,137000,8.9,24,2023-06-17,158200,Active,112300
+L-00183,M-0687,Nairobi,School Fees,Self-employed,143000,9.9,12,2023-06-19,38600,Active,116300
+L-00184,M-0787,Mombasa,Development,Farmer,470000,12.0,60,2023-06-20,38200,Active,237700
+L-00185,M-0598,Nakuru,Development,Farmer,439000,11.3,48,2023-06-21,52200,Active,265400
+L-00186,M-0122,Nakuru,Business,Self-employed,678000,12.6,36,2023-06-21,113100,Active,541800
+L-00187,M-0702,Nairobi,Emergency,Salaried,68000,16.0,9,2023-06-23,69600,Paid Off,68000
+L-00188,M-0343,Eldoret,Business,Farmer,832000,14.7,36,2023-06-24,58300,Active,608200
+L-00189,M-0428,Nakuru,Development,Farmer,626000,11.8,48,2023-06-24,65600,Active,394600
+L-00190,M-0588,Kisumu,School Fees,Farmer,224000,10.4,24,2023-06-26,19900,Paid Off,224000
+L-00191,M-0787,Nairobi,School Fees,Salaried,213000,9.0,24,2023-06-27,88000,Paid Off,213000
+L-00192,M-0223,Kisumu,School Fees,Salaried,158000,8.2,18,2023-06-29,112300,Paid Off,158000
+L-00193,M-0252,Nairobi,Emergency,Self-employed,37000,14.1,12,2023-06-29,81700,Paid Off,37000
+L-00194,M-0114,Kisumu,Development,Farmer,730000,13.0,36,2023-06-30,45100,Active,537200
+L-00195,M-0212,Nakuru,School Fees,Self-employed,142000,10.6,18,2023-07-01,75100,Active,130500
+L-00196,M-0049,Kisumu,Business,Salaried,339000,13.1,12,2023-07-02,158400,Active,286500
+L-00197,M-0770,Nakuru,School Fees,Salaried,151000,9.4,24,2023-07-05,40200,Paid Off,151000
+L-00198,M-0068,Nakuru,Business,Salaried,610000,12.7,24,2023-07-06,129500,Paid Off,610000
+L-00199,M-0035,Mombasa,Development,Farmer,316000,12.5,48,2023-07-07,67800,Active,180300
+L-00200,M-0196,Mombasa,School Fees,Self-employed,92000,10.1,18,2023-07-07,130900,Paid Off,92000
+L-00201,M-0245,Kisumu,Development,Self-employed,1280000,13.0,48,2023-07-09,73300,Active,761900
+L-00202,M-0560,Mombasa,Emergency,Self-employed,52000,15.4,9,2023-07-10,85600,Paid Off,52000
+L-00203,M-0042,Nairobi,Development,Self-employed,1417000,12.0,36,2023-07-10,135400,Active,1141200
+L-00204,M-0220,Nairobi,Development,Self-employed,1381000,12.0,36,2023-07-11,35900,Active,1130300
+L-00205,M-0051,Eldoret,Emergency,Salaried,57000,17.6,12,2023-07-12,87400,Paid Off,57000
+L-00206,M-0505,Nairobi,School Fees,Salaried,82000,9.6,18,2023-07-13,73200,Paid Off,82000
+L-00207,M-0425,Nakuru,Emergency,Farmer,28000,15.1,12,2023-07-17,27000,Paid Off,28000
+L-00208,M-0078,Kisumu,Business,Farmer,449000,14.2,12,2023-07-18,37000,Paid Off,449000
+L-00209,M-0278,Nakuru,Business,Self-employed,647000,13.0,24,2023-07-18,41300,Paid Off,647000
+L-00210,M-0277,Nairobi,School Fees,Salaried,73000,11.0,24,2023-07-19,63800,Paid Off,73000
+L-00211,M-0035,Nairobi,Emergency,Salaried,74000,17.6,6,2023-07-20,131500,Paid Off,74000
+L-00212,M-0272,Kisumu,Development,Salaried,1041000,13.2,36,2023-07-20,54900,Active,755800
+L-00213,M-0799,Nairobi,Business,Self-employed,444000,14.0,24,2023-07-20,24500,Active,356400
+L-00214,M-0264,Mombasa,Business,Farmer,376000,12.8,12,2023-07-22,26800,Defaulted,198800
+L-00215,M-0111,Mombasa,School Fees,Salaried,161000,10.0,24,2023-07-22,119700,Paid Off,161000
+L-00216,M-0624,Kisumu,Emergency,Salaried,13000,14.5,6,2023-07-23,143300,Paid Off,13000
+L-00217,M-0218,Mombasa,Business,Salaried,251000,12.9,12,2023-07-24,41300,Paid Off,251000
+L-00218,M-0362,Eldoret,Emergency,Farmer,40000,17.4,6,2023-07-24,60400,Paid Off,40000
+L-00219,M-0401,Nakuru,Emergency,Farmer,12000,14.8,6,2023-07-25,34800,Paid Off,12000
+L-00220,M-0402,Nairobi,Emergency,Salaried,16000,17.0,6,2023-07-25,141600,Paid Off,16000
+L-00221,M-0566,Nairobi,Business,Salaried,752000,12.8,36,2023-07-26,121000,Active,510900
+L-00222,M-0261,Nairobi,Development,Salaried,1464000,11.0,48,2023-07-26,94600,Active,809200
+L-00223,M-0014,Nakuru,Business,Self-employed,495000,12.9,12,2023-07-29,62400,Paid Off,495000
+L-00224,M-0238,Mombasa,Development,Farmer,250000,13.6,60,2023-07-29,56800,Active,117500
+L-00225,M-0675,Nairobi,School Fees,Farmer,123000,10.5,24,2023-07-30,65600,Paid Off,123000
+L-00226,M-0671,Kisumu,Business,Salaried,448000,14.3,36,2023-08-01,60500,Defaulted,224600
+L-00227,M-0612,Nakuru,School Fees,Self-employed,228000,8.9,18,2023-08-01,32900,Paid Off,228000
+L-00228,M-0629,Mombasa,School Fees,Salaried,239000,8.5,12,2023-08-01,159800,Paid Off,239000
+L-00229,M-0540,Nairobi,School Fees,Self-employed,123000,8.4,18,2023-08-01,136100,Active,101100
+L-00230,M-0097,Kisumu,Business,Farmer,729000,14.7,12,2023-08-02,47100,Paid Off,729000
+L-00231,M-0186,Eldoret,Business,Salaried,646000,15.2,24,2023-08-03,86400,Paid Off,646000
+L-00232,M-0130,Nakuru,School Fees,Self-employed,199000,10.3,18,2023-08-04,38500,Paid Off,199000
+L-00233,M-0384,Nairobi,Business,Self-employed,128000,13.1,12,2023-08-05,135200,Paid Off,128000
+L-00234,M-0025,Nairobi,Emergency,Self-employed,52000,16.9,9,2023-08-05,74800,Paid Off,52000
+L-00235,M-0313,Mombasa,School Fees,Farmer,219000,8.6,18,2023-08-06,27600,Paid Off,219000
+L-00236,M-0070,Kisumu,School Fees,Salaried,153000,8.4,18,2023-08-06,98000,Active,117500
+L-00237,M-0635,Mombasa,Business,Salaried,514000,14.5,12,2023-08-07,93100,Paid Off,514000
+L-00238,M-0654,Mombasa,School Fees,Salaried,198000,10.9,24,2023-08-09,145600,Paid Off,198000
+L-00239,M-0412,Nairobi,Development,Salaried,1099000,11.2,36,2023-08-09,53500,Active,783500
+L-00240,M-0144,Nakuru,Business,Self-employed,461000,12.0,12,2023-08-09,73700,Active,419800
+L-00241,M-0516,Nairobi,Business,Salaried,68000,15.7,24,2023-08-10,57700,Paid Off,68000
+L-00242,M-0207,Nakuru,Business,Salaried,375000,12.3,36,2023-08-11,61500,Active,243500
+L-00243,M-0606,Nakuru,School Fees,Salaried,82000,9.4,24,2023-08-12,62300,Paid Off,82000
+L-00244,M-0175,Mombasa,Development,Farmer,546000,12.7,36,2023-08-13,33600,Active,393500
+L-00245,M-0704,Kisumu,Emergency,Farmer,30000,15.8,9,2023-08-14,44700,Paid Off,30000
+L-00246,M-0050,Nairobi,Development,Salaried,310000,12.7,48,2023-08-14,74900,Active,158200
+L-00247,M-0652,Nairobi,Business,Farmer,687000,14.5,24,2023-08-14,67300,Paid Off,687000
+L-00248,M-0361,Eldoret,Development,Salaried,1333000,12.4,48,2023-08-15,84900,Active,682700
+L-00249,M-0532,Nakuru,Business,Salaried,724000,13.3,24,2023-08-18,53900,Paid Off,724000
+L-00250,M-0605,Nairobi,Business,Farmer,656000,12.1,12,2023-08-18,15700,Paid Off,656000
+L-00251,M-0093,Eldoret,School Fees,Farmer,129000,8.4,18,2023-08-20,13200,Paid Off,129000
+L-00252,M-0668,Nairobi,Emergency,Self-employed,43000,14.9,9,2023-08-20,94200,Paid Off,43000
+L-00253,M-0087,Mombasa,Development,Self-employed,513000,12.2,36,2023-08-20,67500,Active,330600
+L-00254,M-0634,Nairobi,Business,Salaried,221000,14.6,36,2023-08-20,90100,Defaulted,109800
+L-00255,M-0218,Mombasa,Development,Farmer,721000,12.4,60,2023-08-25,67500,Active,308400
+L-00256,M-0158,Nakuru,Emergency,Salaried,76000,17.0,6,2023-08-25,40300,Paid Off,76000
+L-00257,M-0003,Eldoret,Emergency,Self-employed,57000,14.3,9,2023-08-26,113600,Paid Off,57000
+L-00258,M-0326,Kisumu,Emergency,Salaried,61000,17.0,9,2023-08-26,139100,Active,50200
+L-00259,M-0775,Eldoret,Development,Self-employed,1058000,12.0,60,2023-08-27,111900,Active,473200
+L-00260,M-0073,Eldoret,School Fees,Self-employed,154000,8.1,18,2023-08-27,61600,Paid Off,154000
+L-00261,M-0006,Nakuru,Business,Salaried,126000,13.0,36,2023-08-27,124900,Active,89900
+L-00262,M-0632,Nairobi,Business,Farmer,877000,12.7,12,2023-08-28,12600,Paid Off,877000
+L-00263,M-0352,Nairobi,Development,Salaried,1460000,12.9,48,2023-08-29,110900,Active,799000
+L-00264,M-0576,Eldoret,Development,Self-employed,1141000,13.2,60,2023-08-30,63800,Active,510800
+L-00265,M-0618,Nairobi,Business,Self-employed,296000,12.5,24,2023-08-30,34800,Paid Off,296000
+L-00266,M-0761,Nakuru,School Fees,Farmer,58000,10.2,24,2023-08-31,13400,Paid Off,58000
+L-00267,M-0709,Nakuru,School Fees,Salaried,201000,10.9,24,2023-09-01,131500,Paid Off,201000
+L-00268,M-0679,Eldoret,Business,Self-employed,796000,14.1,24,2023-09-01,70000,Paid Off,796000
+L-00269,M-0462,Nairobi,Development,Farmer,848000,13.0,48,2023-09-02,66000,Active,403000
+L-00270,M-0098,Nakuru,Emergency,Self-employed,24000,17.8,12,2023-09-02,80600,Paid Off,24000
+L-00271,M-0706,Nakuru,Development,Self-employed,829000,12.9,60,2023-09-02,95700,Active,389500
+L-00272,M-0393,Kisumu,Business,Salaried,343000,15.0,12,2023-09-04,113000,Paid Off,343000
+L-00273,M-0288,Nairobi,School Fees,Salaried,47000,8.3,18,2023-09-05,50700,Paid Off,47000
+L-00274,M-0420,Nakuru,School Fees,Farmer,216000,9.7,12,2023-09-05,58400,Paid Off,216000
+L-00275,M-0457,Mombasa,School Fees,Self-employed,68000,9.1,18,2023-09-06,50900,Paid Off,68000
+L-00276,M-0764,Kisumu,Business,Salaried,884000,13.0,24,2023-09-06,155500,Paid Off,884000
+L-00277,M-0800,Kisumu,Development,Self-employed,1213000,12.8,60,2023-09-08,103300,Active,539700
+L-00278,M-0579,Mombasa,Business,Farmer,92000,15.1,12,2023-09-08,42100,Paid Off,92000
+L-00279,M-0496,Nakuru,Development,Salaried,953000,11.9,36,2023-09-09,37500,Active,607600
+L-00280,M-0567,Mombasa,Emergency,Farmer,64000,15.1,6,2023-09-09,69900,Paid Off,64000
+L-00281,M-0543,Nairobi,Business,Farmer,102000,13.9,24,2023-09-13,35500,Paid Off,102000
+L-00282,M-0431,Mombasa,Business,Farmer,594000,13.0,24,2023-09-14,35500,Paid Off,594000
+L-00283,M-0411,Kisumu,Business,Self-employed,177000,15.6,12,2023-09-18,114400,Paid Off,177000
+L-00284,M-0691,Mombasa,Emergency,Farmer,20000,16.3,12,2023-09-18,38400,Paid Off,20000
+L-00285,M-0113,Kisumu,School Fees,Salaried,44000,8.5,18,2023-09-21,131800,Paid Off,44000
+L-00286,M-0392,Nairobi,Development,Self-employed,1282000,13.2,48,2023-09-21,69100,Active,624400
+L-00287,M-0404,Mombasa,Business,Salaried,602000,15.4,36,2023-09-22,45100,Active,409000
+L-00288,M-0607,Nairobi,Emergency,Salaried,17000,15.6,6,2023-09-22,45300,Paid Off,17000
+L-00289,M-0682,Nairobi,Business,Salaried,723000,12.8,12,2023-09-23,137900,Paid Off,723000
+L-00290,M-0715,Kisumu,Emergency,Self-employed,79000,15.1,6,2023-09-23,117900,Paid Off,79000
+L-00291,M-0449,Eldoret,School Fees,Self-employed,132000,8.5,12,2023-09-23,85700,Paid Off,132000
+L-00292,M-0607,Nakuru,Emergency,Self-employed,71000,15.0,6,2023-09-24,36700,Paid Off,71000
+L-00293,M-0358,Nakuru,Business,Salaried,291000,13.4,36,2023-09-27,130600,Active,199000
+L-00294,M-0154,Mombasa,School Fees,Self-employed,181000,9.0,18,2023-10-02,60700,Paid Off,181000
+L-00295,M-0655,Nairobi,Development,Salaried,1437000,11.2,36,2023-10-03,106700,Active,947500
+L-00296,M-0419,Kisumu,Business,Self-employed,677000,12.0,36,2023-10-03,21600,Active,472000
+L-00297,M-0177,Nairobi,School Fees,Salaried,142000,10.8,24,2023-10-04,149200,Paid Off,142000
+L-00298,M-0641,Kisumu,Development,Salaried,1219000,13.4,60,2023-10-08,45100,Defaulted,460900
+L-00299,M-0749,Nairobi,Development,Self-employed,1327000,12.0,36,2023-10-08,51600,Active,839000
+L-00300,M-0795,Nairobi,Development,Farmer,1018000,12.6,36,2023-10-11,69100,Active,753600
+L-00301,M-0431,Nairobi,Development,Self-employed,1429000,13.1,36,2023-10-11,48100,Active,903400
+L-00302,M-0484,Kisumu,Development,Farmer,438000,13.5,60,2023-10-13,56500,Defaulted,150000
+L-00303,M-0766,Kisumu,School Fees,Salaried,39000,8.5,12,2023-10-14,118800,Paid Off,39000
+L-00304,M-0770,Nairobi,Business,Self-employed,707000,12.2,24,2023-10-15,128400,Active,599000
+L-00305,M-0306,Nakuru,Development,Self-employed,1091000,11.9,36,2023-10-18,29500,Active,670800
+L-00306,M-0077,Nairobi,School Fees,Self-employed,212000,9.5,24,2023-10-19,137200,Paid Off,212000
+L-00307,M-0645,Kisumu,School Fees,Self-employed,35000,8.1,12,2023-10-19,47700,Paid Off,35000
+L-00308,M-0463,Eldoret,School Fees,Farmer,132000,8.6,12,2023-10-20,45600,Paid Off,132000
+L-00309,M-0624,Nairobi,Business,Self-employed,546000,15.2,24,2023-10-20,132500,Paid Off,546000
+L-00310,M-0697,Nairobi,School Fees,Self-employed,34000,10.6,18,2023-10-20,59400,Active,26700
+L-00311,M-0336,Kisumu,Business,Salaried,141000,15.1,12,2023-10-21,146200,Paid Off,141000
+L-00312,M-0012,Nairobi,School Fees,Self-employed,82000,9.5,18,2023-10-21,118700,Paid Off,82000
+L-00313,M-0296,Kisumu,Emergency,Self-employed,45000,14.5,9,2023-10-22,67000,Paid Off,45000
+L-00314,M-0060,Mombasa,Emergency,Farmer,52000,16.1,9,2023-10-23,26500,Active,42700
+L-00315,M-0250,Kisumu,Business,Self-employed,787000,14.0,12,2023-10-24,132600,Paid Off,787000
+L-00316,M-0285,Eldoret,Development,Salaried,1083000,12.7,36,2023-10-24,106500,Active,645900
+L-00317,M-0515,Kisumu,Emergency,Farmer,38000,15.6,9,2023-10-26,57200,Paid Off,38000
+L-00318,M-0531,Nairobi,School Fees,Farmer,105000,9.4,12,2023-10-27,13300,Paid Off,105000
+L-00319,M-0762,Eldoret,Development,Self-employed,412000,13.0,48,2023-10-28,85400,Active,217600
+L-00320,M-0335,Eldoret,Business,Salaried,620000,15.8,12,2023-10-29,117600,Active,559700
+L-00321,M-0595,Kisumu,School Fees,Farmer,225000,10.7,18,2023-10-29,15200,Paid Off,225000
+L-00322,M-0022,Kisumu,Development,Self-employed,707000,12.5,60,2023-10-30,76500,Active,275200
+L-00323,M-0516,Nairobi,School Fees,Salaried,134000,10.5,18,2023-10-30,133700,Paid Off,134000
+L-00324,M-0643,Nairobi,Development,Salaried,628000,11.3,48,2023-10-30,56400,Active,344400
+L-00325,M-0506,Kisumu,Emergency,Self-employed,61000,16.0,9,2023-10-30,82000,Paid Off,61000
+L-00326,M-0080,Nakuru,Development,Self-employed,209000,13.3,60,2023-10-31,68700,Active,80500
+L-00327,M-0576,Mombasa,Development,Self-employed,632000,12.0,48,2023-10-31,65500,Active,317600
+L-00328,M-0277,Nakuru,School Fees,Salaried,106000,8.4,18,2023-10-31,144000,Paid Off,106000
+L-00329,M-0474,Mombasa,School Fees,Salaried,105000,9.7,24,2023-11-02,145100,Paid Off,105000
+L-00330,M-0319,Kisumu,Business,Self-employed,223000,14.9,36,2023-11-03,57000,Active,147400
+L-00331,M-0286,Kisumu,Development,Salaried,262000,11.9,36,2023-11-04,80500,Active,155900
+L-00332,M-0063,Mombasa,Development,Farmer,1151000,11.6,36,2023-11-04,51000,Defaulted,291500
+L-00333,M-0140,Nairobi,School Fees,Salaried,95000,10.9,18,2023-11-05,137600,Paid Off,95000
+L-00334,M-0183,Nairobi,Development,Self-employed,682000,13.9,48,2023-11-05,59200,Active,328600
+L-00335,M-0775,Nairobi,School Fees,Self-employed,244000,9.6,18,2023-11-06,62100,Paid Off,244000
+L-00336,M-0168,Nairobi,Emergency,Self-employed,62000,15.6,6,2023-11-08,106000,Paid Off,62000
+L-00337,M-0538,Kisumu,Development,Farmer,708000,13.2,48,2023-11-10,59500,Defaulted,123600
+L-00338,M-0103,Nakuru,Emergency,Self-employed,68000,16.1,9,2023-11-10,68600,Paid Off,68000
+L-00339,M-0678,Nakuru,School Fees,Salaried,174000,9.9,18,2023-11-11,155700,Paid Off,174000
+L-00340,M-0761,Nairobi,School Fees,Salaried,237000,10.8,18,2023-11-12,150000,Defaulted,32700
+L-00341,M-0728,Nakuru,Business,Farmer,504000,16.0,36,2023-11-13,28200,Active,334000
+L-00342,M-0015,Mombasa,Business,Farmer,239000,15.6,24,2023-11-13,21800,Paid Off,239000
+L-00343,M-0083,Kisumu,Business,Self-employed,352000,13.8,36,2023-11-14,87900,Active,251200
+L-00344,M-0651,Nairobi,School Fees,Farmer,205000,9.1,24,2023-11-15,28200,Paid Off,205000
+L-00345,M-0587,Nairobi,Business,Salaried,296000,12.8,36,2023-11-16,99800,Active,175300
+L-00346,M-0309,Eldoret,School Fees,Salaried,153000,8.0,12,2023-11-17,145400,Active,133300
+L-00347,M-0048,Mombasa,Business,Salaried,523000,15.5,24,2023-11-18,92900,Paid Off,523000
+L-00348,M-0040,Eldoret,Development,Farmer,349000,13.9,36,2023-11-18,44800,Active,212600
+L-00349,M-0211,Nakuru,Business,Salaried,706000,14.8,36,2023-11-19,138200,Active,486700
+L-00350,M-0042,Mombasa,Development,Self-employed,1335000,12.3,48,2023-11-19,63200,Active,633000
+L-00351,M-0074,Nairobi,Business,Self-employed,66000,13.7,36,2023-11-20,108300,Active,39200
+L-00352,M-0799,Nakuru,Emergency,Farmer,27000,16.0,12,2023-11-24,25600,Paid Off,27000
+L-00353,M-0232,Nakuru,School Fees,Salaried,108000,11.0,12,2023-11-24,41700,Paid Off,108000
+L-00354,M-0630,Mombasa,Development,Farmer,810000,14.0,36,2023-11-24,29800,Active,543800
+L-00355,M-0082,Mombasa,Business,Self-employed,511000,13.5,36,2023-11-25,83000,Active,301100
+L-00356,M-0690,Kisumu,Business,Farmer,715000,15.7,36,2023-11-25,29200,Defaulted,187300
+L-00357,M-0547,Kisumu,Emergency,Salaried,68000,15.5,6,2023-11-26,110900,Paid Off,68000
+L-00358,M-0750,Nairobi,Business,Farmer,121000,12.6,24,2023-11-28,56900,Paid Off,121000
+L-00359,M-0073,Nairobi,Business,Farmer,608000,14.9,12,2023-11-28,63600,Paid Off,608000
+L-00360,M-0778,Eldoret,Business,Self-employed,398000,12.1,24,2023-11-29,41400,Paid Off,398000
+L-00361,M-0360,Eldoret,Development,Salaried,904000,13.1,48,2023-11-30,117600,Active,442100
+L-00362,M-0751,Nakuru,Development,Farmer,346000,13.2,36,2023-11-30,35200,Active,219200
+L-00363,M-0462,Kisumu,Development,Farmer,1496000,12.0,36,2023-11-30,62700,Active,889400
+L-00364,M-0399,Nakuru,Business,Self-employed,156000,15.4,12,2023-12-02,26600,Paid Off,156000
+L-00365,M-0526,Nairobi,Development,Salaried,1169000,13.1,60,2023-12-04,157500,Active,440700
+L-00366,M-0214,Nakuru,Development,Farmer,1470000,13.1,60,2023-12-04,57800,Active,531500
+L-00367,M-0366,Nakuru,Business,Salaried,839000,14.3,36,2023-12-05,71300,Defaulted,408600
+L-00368,M-0189,Nairobi,School Fees,Salaried,73000,10.3,24,2023-12-05,98700,Active,62200
+L-00369,M-0016,Kisumu,Emergency,Self-employed,24000,17.3,12,2023-12-05,33700,Paid Off,24000
+L-00370,M-0208,Nakuru,Development,Farmer,993000,11.3,36,2023-12-08,44200,Active,646700
+L-00371,M-0346,Kisumu,Emergency,Salaried,56000,15.3,6,2023-12-09,99400,Active,51000
+L-00372,M-0614,Kisumu,Emergency,Salaried,11000,15.4,6,2023-12-11,44900,Active,10000
+L-00373,M-0340,Nakuru,Development,Salaried,445000,13.5,48,2023-12-12,68600,Active,193200
+L-00374,M-0040,Kisumu,School Fees,Salaried,80000,9.3,18,2023-12-12,59400,Paid Off,80000
+L-00375,M-0608,Kisumu,Development,Salaried,373000,12.2,36,2023-12-13,145400,Active,224200
+L-00376,M-0771,Nakuru,Business,Farmer,682000,13.4,12,2023-12-13,65400,Paid Off,682000
+L-00377,M-0641,Mombasa,Development,Self-employed,842000,13.4,36,2023-12-14,69900,Active,543100
+L-00378,M-0243,Kisumu,Business,Salaried,634000,15.0,12,2023-12-16,78200,Paid Off,634000
+L-00379,M-0283,Nairobi,Emergency,Self-employed,60000,15.4,6,2023-12-16,101700,Paid Off,60000
+L-00380,M-0671,Mombasa,Development,Salaried,430000,13.3,60,2023-12-17,93100,Active,168800
+L-00381,M-0742,Kisumu,Business,Salaried,105000,15.6,12,2023-12-17,98500,Active,88100
+L-00382,M-0342,Kisumu,Business,Salaried,504000,14.4,24,2023-12-19,138000,Defaulted,141400
+L-00383,M-0519,Eldoret,Development,Salaried,1132000,13.6,60,2023-12-19,100000,Active,446300
+L-00384,M-0067,Nairobi,Emergency,Salaried,66000,16.2,9,2023-12-20,99400,Paid Off,66000
+L-00385,M-0731,Nairobi,Business,Salaried,131000,15.5,36,2023-12-20,89600,Active,83100
+L-00386,M-0650,Nairobi,Business,Salaried,370000,15.2,24,2023-12-21,127600,Active,306300
+L-00387,M-0352,Eldoret,Emergency,Self-employed,53000,14.9,6,2023-12-23,45500,Paid Off,53000
+L-00388,M-0578,Nairobi,School Fees,Self-employed,192000,9.3,18,2023-12-23,129300,Paid Off,192000
+L-00389,M-0789,Nairobi,School Fees,Farmer,140000,9.7,12,2023-12-24,43400,Paid Off,140000
+L-00390,M-0017,Nakuru,School Fees,Farmer,97000,8.1,18,2023-12-28,39300,Paid Off,97000
+L-00391,M-0616,Nakuru,School Fees,Salaried,121000,8.4,18,2023-12-28,70900,Paid Off,121000
+L-00392,M-0508,Kisumu,Development,Salaried,694000,12.5,36,2023-12-28,35100,Active,422600
+L-00393,M-0514,Kisumu,Business,Self-employed,873000,13.6,24,2023-12-30,41700,Active,732800
+L-00394,M-0653,Nakuru,Development,Self-employed,1383000,11.7,36,2023-12-31,40600,Defaulted,677300
+L-00395,M-0027,Nakuru,School Fees,Self-employed,129000,8.7,18,2023-12-31,31500,Paid Off,129000
+L-00396,M-0757,Nairobi,Business,Salaried,757000,13.1,24,2024-01-03,108800,Active,681600
+L-00397,M-0593,Mombasa,School Fees,Salaried,105000,10.8,24,2024-01-03,143700,Active,93700
+L-00398,M-0728,Eldoret,Emergency,Salaried,80000,15.6,12,2024-01-06,89000,Paid Off,80000
+L-00399,M-0102,Nairobi,School Fees,Self-employed,107000,10.3,18,2024-01-07,133500,Paid Off,107000
+L-00400,M-0525,Eldoret,Emergency,Farmer,47000,18.0,9,2024-01-07,66400,Paid Off,47000
+L-00401,M-0051,Nakuru,Business,Farmer,291000,13.2,12,2024-01-08,65100,Defaulted,130200
+L-00402,M-0700,Nakuru,Emergency,Self-employed,40000,15.5,9,2024-01-09,69600,Paid Off,40000
+L-00403,M-0038,Nairobi,Business,Farmer,645000,15.5,36,2024-01-10,64500,Active,354000
+L-00404,M-0269,Kisumu,Development,Salaried,304000,11.8,60,2024-01-10,110500,Active,102900
+L-00405,M-0053,Nakuru,Business,Salaried,368000,14.5,36,2024-01-11,113000,Active,241900
+L-00406,M-0479,Kisumu,Business,Salaried,805000,15.8,36,2024-01-11,67200,Defaulted,208100
+L-00407,M-0235,Nairobi,Business,Farmer,893000,14.2,12,2024-01-11,28000,Paid Off,893000
+L-00408,M-0177,Nakuru,School Fees,Salaried,109000,10.2,24,2024-01-12,38900,Active,90100
+L-00409,M-0390,Nairobi,Emergency,Self-employed,46000,15.0,6,2024-01-13,37700,Paid Off,46000
+L-00410,M-0594,Mombasa,Development,Farmer,755000,11.7,36,2024-01-14,42100,Active,476700
+L-00411,M-0149,Eldoret,Development,Salaried,1019000,13.5,48,2024-01-14,100400,Active,444500
+L-00412,M-0019,Eldoret,School Fees,Farmer,59000,10.6,18,2024-01-14,59800,Paid Off,59000
+L-00413,M-0691,Nairobi,Emergency,Salaried,58000,14.1,9,2024-01-15,35100,Paid Off,58000
+L-00414,M-0704,Nakuru,Business,Farmer,499000,12.4,24,2024-01-15,33100,Defaulted,114800
+L-00415,M-0542,Nairobi,Development,Farmer,731000,12.4,60,2024-01-15,47000,Active,233100
+L-00416,M-0048,Eldoret,Emergency,Salaried,50000,14.3,9,2024-01-15,69200,Paid Off,50000
+L-00417,M-0600,Nairobi,Business,Self-employed,299000,14.3,24,2024-01-16,46200,Defaulted,43700
+L-00418,M-0060,Kisumu,Business,Self-employed,259000,15.6,36,2024-01-17,78900,Active,169900
+L-00419,M-0602,Mombasa,Development,Salaried,1482000,11.7,60,2024-01-17,100100,Active,579800
+L-00420,M-0664,Mombasa,Development,Salaried,395000,12.1,48,2024-01-18,119600,Active,180700
+L-00421,M-0353,Mombasa,Business,Salaried,91000,12.1,12,2024-01-18,153300,Active,78400
+L-00422,M-0504,Nakuru,Emergency,Self-employed,24000,16.1,12,2024-01-20,83100,Paid Off,24000
+L-00423,M-0385,Mombasa,Development,Self-employed,624000,13.7,36,2024-01-20,26300,Active,384500
+L-00424,M-0130,Nakuru,Emergency,Salaried,53000,14.1,12,2024-01-21,108000,Paid Off,53000
+L-00425,M-0059,Kisumu,School Fees,Salaried,55000,9.2,24,2024-01-21,156400,Active,45600
+L-00426,M-0453,Mombasa,Emergency,Salaried,79000,16.7,6,2024-01-22,132700,Paid Off,79000
+L-00427,M-0554,Eldoret,School Fees,Salaried,231000,10.5,24,2024-01-22,61600,Active,175900
+L-00428,M-0786,Nairobi,Development,Farmer,667000,13.5,60,2024-01-22,16600,Active,238700
+L-00429,M-0692,Mombasa,Emergency,Farmer,43000,17.2,6,2024-01-23,19300,Paid Off,43000
+L-00430,M-0344,Kisumu,Development,Salaried,368000,11.8,48,2024-01-23,79400,Active,168000
+L-00431,M-0442,Kisumu,Business,Salaried,437000,12.0,12,2024-01-23,57200,Paid Off,437000
+L-00432,M-0735,Kisumu,Emergency,Farmer,74000,17.9,6,2024-01-24,31200,Paid Off,74000
+L-00433,M-0073,Nakuru,Development,Self-employed,506000,11.1,36,2024-01-25,107500,Defaulted,302300
+L-00434,M-0672,Nakuru,Development,Salaried,722000,13.9,36,2024-01-25,110500,Active,436400
+L-00435,M-0086,Nairobi,Development,Self-employed,1320000,12.8,60,2024-01-25,138800,Active,456100
+L-00436,M-0585,Nairobi,Business,Farmer,135000,13.0,24,2024-01-27,36000,Active,124500
+L-00437,M-0208,Eldoret,Business,Salaried,295000,12.5,36,2024-01-30,134800,Active,158500
+L-00438,M-0790,Nakuru,Development,Salaried,1456000,13.9,60,2024-01-30,115000,Active,477700
+L-00439,M-0759,Nairobi,Business,Salaried,59000,14.9,12,2024-02-01,108800,Paid Off,59000
+L-00440,M-0154,Kisumu,Business,Salaried,85000,13.3,12,2024-02-01,144700,Active,79000
+L-00441,M-0584,Nakuru,Development,Farmer,848000,12.3,48,2024-02-02,53800,Active,379500
+L-00442,M-0575,Mombasa,School Fees,Self-employed,82000,8.1,18,2024-02-02,38500,Paid Off,82000
+L-00443,M-0012,Eldoret,Development,Salaried,1328000,11.9,60,2024-02-03,159400,Active,491100
+L-00444,M-0503,Nakuru,Development,Self-employed,943000,12.9,60,2024-02-03,82300,Active,297600
+L-00445,M-0761,Nakuru,Development,Salaried,758000,13.4,48,2024-02-04,39800,Active,304200
+L-00446,M-0653,Nairobi,Development,Farmer,1318000,13.9,36,2024-02-05,27100,Active,793600
+L-00447,M-0274,Mombasa,School Fees,Salaried,125000,10.8,24,2024-02-05,98500,Active,117500
+L-00448,M-0786,Eldoret,Business,Farmer,181000,13.7,24,2024-02-06,24100,Active,171400
+L-00449,M-0513,Kisumu,Development,Self-employed,1131000,13.2,36,2024-02-06,20600,Active,705000
+L-00450,M-0180,Kisumu,Development,Farmer,1465000,12.5,36,2024-02-11,30400,Active,778800
+L-00451,M-0401,Nairobi,School Fees,Self-employed,226000,10.4,24,2024-02-12,95100,Active,174000
+L-00452,M-0530,Kisumu,Development,Farmer,528000,11.1,36,2024-02-13,56000,Defaulted,179600
+L-00453,M-0450,Eldoret,School Fees,Salaried,33000,8.6,18,2024-02-14,88600,Paid Off,33000
+L-00454,M-0472,Nakuru,School Fees,Farmer,233000,11.0,24,2024-02-14,24600,Active,218800
+L-00455,M-0743,Kisumu,Development,Self-employed,1189000,11.8,36,2024-02-16,85900,Active,634600
+L-00456,M-0641,Mombasa,Development,Self-employed,789000,12.4,36,2024-02-16,45300,Active,496400
+L-00457,M-0343,Nakuru,Business,Salaried,871000,12.6,12,2024-02-17,73700,Paid Off,871000
+L-00458,M-0450,Nairobi,Development,Self-employed,1263000,13.6,60,2024-02-18,134200,Active,428500
+L-00459,M-0152,Nairobi,Business,Self-employed,120000,15.9,36,2024-02-20,106800,Defaulted,22800
+L-00460,M-0444,Nairobi,Development,Self-employed,1369000,13.7,36,2024-02-20,90100,Active,846000
+L-00461,M-0625,Nairobi,Business,Salaried,424000,14.7,12,2024-02-22,125400,Active,378600
+L-00462,M-0693,Nairobi,Emergency,Self-employed,80000,17.3,12,2024-02-22,100400,Paid Off,80000
+L-00463,M-0412,Nairobi,Development,Farmer,562000,13.1,60,2024-02-23,54000,Active,187400
+L-00464,M-0687,Kisumu,School Fees,Salaried,227000,10.0,12,2024-02-25,148900,Paid Off,227000
+L-00465,M-0380,Mombasa,Emergency,Farmer,54000,15.3,12,2024-02-26,42400,Paid Off,54000
+L-00466,M-0214,Nairobi,Development,Salaried,769000,13.9,48,2024-02-27,95200,Active,299800
+L-00467,M-0372,Nairobi,Development,Salaried,1013000,13.6,36,2024-02-27,120000,Active,565100
+L-00468,M-0010,Nairobi,Emergency,Self-employed,38000,17.8,9,2024-02-27,68400,Paid Off,38000
+L-00469,M-0097,Nakuru,School Fees,Self-employed,93000,10.6,12,2024-02-28,119100,Paid Off,93000
+L-00470,M-0037,Nairobi,Emergency,Farmer,20000,16.1,12,2024-02-28,50200,Paid Off,20000
+L-00471,M-0188,Mombasa,Business,Self-employed,385000,13.5,36,2024-02-29,118900,Defaulted,90800
+L-00472,M-0375,Mombasa,Emergency,Salaried,64000,17.8,9,2024-02-29,49700,Paid Off,64000
+L-00473,M-0677,Nairobi,School Fees,Salaried,217000,10.6,18,2024-03-01,80400,Paid Off,217000
+L-00474,M-0325,Nakuru,Emergency,Salaried,64000,15.2,6,2024-03-02,127900,Paid Off,64000
+L-00475,M-0225,Kisumu,Development,Farmer,459000,11.6,36,2024-03-02,64700,Active,263100
+L-00476,M-0568,Nakuru,Emergency,Farmer,12000,14.6,12,2024-03-02,64400,Paid Off,12000
+L-00477,M-0552,Nakuru,Development,Salaried,1345000,11.3,60,2024-03-03,132600,Active,434800
+L-00478,M-0070,Nakuru,School Fees,Salaried,211000,10.6,12,2024-03-03,117000,Paid Off,211000
+L-00479,M-0688,Kisumu,Business,Salaried,776000,14.2,36,2024-03-03,48800,Defaulted,186200
+L-00480,M-0565,Kisumu,Development,Self-employed,383000,12.2,36,2024-03-04,49800,Active,227200
+L-00481,M-0690,Eldoret,School Fees,Farmer,96000,9.0,12,2024-03-06,59200,Paid Off,96000
+L-00482,M-0247,Nakuru,School Fees,Farmer,220000,9.0,12,2024-03-06,15700,Paid Off,220000
+L-00483,M-0297,Nairobi,School Fees,Farmer,244000,10.4,24,2024-03-06,67100,Active,215100
+L-00484,M-0011,Kisumu,School Fees,Farmer,128000,10.0,18,2024-03-06,24000,Paid Off,128000
+L-00485,M-0569,Nairobi,Development,Salaried,1146000,11.6,60,2024-03-07,137200,Active,353300
+L-00486,M-0351,Eldoret,Business,Self-employed,693000,14.8,36,2024-03-07,68300,Active,406900
+L-00487,M-0599,Nakuru,School Fees,Self-employed,72000,9.4,18,2024-03-07,24000,Paid Off,72000
+L-00488,M-0713,Nairobi,Business,Self-employed,172000,12.2,12,2024-03-08,71000,Paid Off,172000
+L-00489,M-0367,Eldoret,School Fees,Self-employed,57000,10.7,24,2024-03-08,28200,Active,45100
+L-00490,M-0347,Eldoret,School Fees,Farmer,73000,10.4,12,2024-03-09,25500,Paid Off,73000
+L-00491,M-0725,Kisumu,Business,Self-employed,546000,13.9,24,2024-03-10,58100,Active,482800
+L-00492,M-0311,Kisumu,Emergency,Farmer,13000,14.8,12,2024-03-11,12600,Paid Off,13000
+L-00493,M-0243,Eldoret,Business,Farmer,486000,14.0,24,2024-03-12,39400,Active,396600
+L-00494,M-0014,Nakuru,Business,Self-employed,512000,15.1,12,2024-03-13,58700,Paid Off,512000
+L-00495,M-0386,Nakuru,Business,Self-employed,400000,14.7,12,2024-03-16,49000,Paid Off,400000
+L-00496,M-0412,Mombasa,Emergency,Self-employed,15000,16.1,6,2024-03-17,23300,Active,12700
+L-00497,M-0649,Kisumu,Business,Self-employed,542000,14.3,12,2024-03-17,21700,Defaulted,97500
+L-00498,M-0147,Nakuru,Emergency,Salaried,40000,15.3,6,2024-03-17,55200,Paid Off,40000
+L-00499,M-0003,Nairobi,Business,Farmer,513000,15.4,24,2024-03-17,25100,Active,439500
+L-00500,M-0501,Mombasa,Business,Farmer,462000,14.6,24,2024-03-18,39200,Active,402200
+L-00501,M-0026,Kisumu,Emergency,Self-employed,32000,16.0,12,2024-03-20,77400,Paid Off,32000
+L-00502,M-0623,Mombasa,Business,Salaried,65000,14.0,12,2024-03-20,36400,Paid Off,65000
+L-00503,M-0772,Nakuru,Development,Farmer,651000,13.6,48,2024-03-21,14200,Active,264300
+L-00504,M-0754,Mombasa,Business,Farmer,287000,13.3,36,2024-03-21,29900,Active,143200
+L-00505,M-0086,Nairobi,School Fees,Salaried,247000,8.2,18,2024-03-23,98400,Paid Off,247000
+L-00506,M-0299,Nairobi,Business,Salaried,604000,12.7,24,2024-03-23,127000,Active,502300
+L-00507,M-0782,Kisumu,School Fees,Salaried,222000,10.3,24,2024-03-25,142800,Active,180500
+L-00508,M-0513,Eldoret,Emergency,Salaried,63000,16.7,12,2024-03-25,100600,Paid Off,63000
+L-00509,M-0577,Mombasa,School Fees,Salaried,115000,8.7,12,2024-03-25,113100,Paid Off,115000
+L-00510,M-0441,Nairobi,Business,Farmer,778000,12.5,24,2024-03-27,66900,Active,665900
+L-00511,M-0782,Nakuru,Business,Salaried,203000,13.3,24,2024-03-28,144700,Active,147700
+L-00512,M-0691,Eldoret,Emergency,Salaried,45000,14.4,6,2024-03-28,71700,Active,40800
+L-00513,M-0590,Mombasa,Business,Farmer,723000,15.3,24,2024-03-28,58500,Defaulted,143600
+L-00514,M-0542,Nairobi,Emergency,Farmer,23000,15.8,9,2024-03-29,69400,Active,20900
+L-00515,M-0016,Mombasa,Development,Self-employed,347000,13.0,36,2024-03-29,83700,Active,179500
+L-00516,M-0314,Mombasa,Emergency,Salaried,37000,17.5,6,2024-03-29,110400,Paid Off,37000
+L-00517,M-0593,Kisumu,School Fees,Salaried,46000,10.9,12,2024-03-29,40400,Paid Off,46000
+L-00518,M-0263,Nakuru,School Fees,Farmer,106000,9.2,18,2024-03-31,34000,Paid Off,106000
+L-00519,M-0121,Mombasa,Business,Salaried,263000,12.6,12,2024-04-01,113500,Paid Off,263000
+L-00520,M-0042,Mombasa,Development,Salaried,1468000,11.4,36,2024-04-02,65700,Defaulted,328500
+L-00521,M-0403,Mombasa,Business,Salaried,313000,13.2,24,2024-04-04,128800,Active,243300
+L-00522,M-0529,Nakuru,Emergency,Salaried,74000,17.7,12,2024-04-04,90400,Paid Off,74000
+L-00523,M-0611,Nairobi,School Fees,Farmer,180000,8.8,18,2024-04-04,61800,Paid Off,180000
+L-00524,M-0374,Nakuru,Emergency,Farmer,76000,15.9,9,2024-04-05,34200,Paid Off,76000
+L-00525,M-0298,Nakuru,School Fees,Farmer,178000,8.0,24,2024-04-06,32100,Active,140600
+L-00526,M-0159,Eldoret,Development,Farmer,885000,13.4,48,2024-04-06,30100,Defaulted,277100
+L-00527,M-0741,Mombasa,School Fees,Salaried,236000,8.4,12,2024-04-07,89000,Paid Off,236000
+L-00528,M-0616,Nairobi,Business,Farmer,754000,14.5,12,2024-04-09,15100,Paid Off,754000
+L-00529,M-0614,Mombasa,Development,Salaried,1211000,13.9,36,2024-04-09,44900,Active,570000
+L-00530,M-0127,Mombasa,Business,Salaried,134000,14.6,36,2024-04-11,117700,Active,76200
+L-00531,M-0289,Kisumu,School Fees,Self-employed,197000,9.9,24,2024-04-11,54400,Defaulted,86600
+L-00532,M-0136,Nairobi,Emergency,Farmer,50000,17.4,9,2024-04-11,36200,Paid Off,50000
+L-00533,M-0274,Mombasa,School Fees,Salaried,121000,10.3,24,2024-04-12,103400,Active,91300
+L-00534,M-0127,Nakuru,Business,Salaried,123000,13.0,24,2024-04-12,41900,Active,97200
+L-00535,M-0105,Kisumu,Business,Self-employed,227000,13.0,24,2024-04-12,48500,Active,159600
+L-00536,M-0349,Mombasa,Development,Farmer,525000,12.1,36,2024-04-14,62300,Defaulted,303900
+L-00537,M-0437,Kisumu,Development,Self-employed,390000,12.5,48,2024-04-16,70400,Active,156100
+L-00538,M-0028,Kisumu,Development,Salaried,660000,12.8,60,2024-04-16,43400,Active,203200
+L-00539,M-0749,Nakuru,School Fees,Self-employed,88000,8.1,18,2024-04-17,103100,Paid Off,88000
+L-00540,M-0637,Mombasa,School Fees,Self-employed,125000,8.0,12,2024-04-17,123000,Paid Off,125000
+L-00541,M-0651,Mombasa,Business,Farmer,455000,15.6,36,2024-04-19,66400,Active,244600
+L-00542,M-0135,Nairobi,School Fees,Farmer,164000,10.0,12,2024-04-21,38800,Paid Off,164000
+L-00543,M-0173,Kisumu,Development,Salaried,602000,11.7,36,2024-04-23,76400,Active,328800
+L-00544,M-0472,Eldoret,School Fees,Farmer,57000,9.0,24,2024-04-25,24200,Active,44500
+L-00545,M-0337,Kisumu,Development,Salaried,1208000,11.9,48,2024-04-27,85100,Active,495900
+L-00546,M-0155,Nairobi,Emergency,Farmer,60000,15.4,9,2024-04-29,60700,Paid Off,60000
+L-00547,M-0280,Mombasa,Business,Farmer,665000,14.7,36,2024-04-30,21000,Active,346900
+L-00548,M-0459,Kisumu,Business,Farmer,55000,15.5,12,2024-05-01,24700,Paid Off,55000
+L-00549,M-0185,Eldoret,Development,Self-employed,221000,11.9,48,2024-05-01,81600,Active,75900
+L-00550,M-0371,Mombasa,Business,Farmer,295000,12.8,24,2024-05-02,39500,Active,246000
+L-00551,M-0682,Eldoret,Emergency,Self-employed,73000,15.3,6,2024-05-03,136000,Paid Off,73000
+L-00552,M-0483,Nairobi,Development,Self-employed,542000,12.2,60,2024-05-03,130900,Active,162100
+L-00553,M-0570,Kisumu,Business,Salaried,375000,12.7,36,2024-05-03,103400,Defaulted,91100
+L-00554,M-0752,Kisumu,Business,Self-employed,162000,14.7,36,2024-05-03,23100,Active,83600
+L-00555,M-0685,Kisumu,Business,Farmer,874000,13.0,24,2024-05-04,16900,Active,672500
+L-00556,M-0287,Nakuru,Business,Farmer,75000,12.8,36,2024-05-04,34000,Active,42000
+L-00557,M-0129,Nairobi,Emergency,Salaried,40000,17.6,12,2024-05-04,59000,Paid Off,40000
+L-00558,M-0013,Kisumu,Development,Salaried,817000,12.2,36,2024-05-04,140300,Active,439700
+L-00559,M-0671,Nakuru,Emergency,Farmer,15000,14.3,9,2024-05-05,37400,Paid Off,15000
+L-00560,M-0194,Nakuru,School Fees,Salaried,41000,8.0,12,2024-05-07,71400,Active,33900
+L-00561,M-0324,Kisumu,School Fees,Self-employed,126000,10.6,12,2024-05-08,127200,Paid Off,126000
+L-00562,M-0620,Mombasa,Development,Salaried,1280000,11.2,60,2024-05-09,81700,Active,379600
+L-00563,M-0445,Nairobi,School Fees,Self-employed,226000,10.1,18,2024-05-11,77400,Paid Off,226000
+L-00564,M-0543,Eldoret,School Fees,Salaried,36000,10.7,24,2024-05-13,130800,Active,26100
+L-00565,M-0228,Nakuru,Emergency,Self-employed,12000,17.3,12,2024-05-14,72100,Paid Off,12000
+L-00566,M-0244,Nairobi,Emergency,Farmer,68000,15.5,9,2024-05-14,61600,Paid Off,68000
+L-00567,M-0553,Eldoret,Business,Farmer,712000,13.8,24,2024-05-14,17800,Active,523900
+L-00568,M-0726,Mombasa,School Fees,Self-employed,74000,8.9,24,2024-05-15,94700,Active,56000
+L-00569,M-0003,Nairobi,School Fees,Salaried,58000,8.6,24,2024-05-16,110600,Active,43100
+L-00570,M-0446,Nairobi,Business,Salaried,549000,15.9,36,2024-05-16,92300,Active,290500
+L-00571,M-0585,Eldoret,Business,Salaried,210000,12.4,12,2024-05-16,88700,Active,191700
+L-00572,M-0494,Nairobi,Emergency,Farmer,61000,17.5,12,2024-05-17,31900,Paid Off,61000
+L-00573,M-0094,Nakuru,Business,Self-employed,759000,14.6,24,2024-05-17,55900,Active,593600
+L-00574,M-0164,Mombasa,School Fees,Farmer,52000,9.7,24,2024-05-20,14000,Active,38600
+L-00575,M-0639,Nairobi,Emergency,Salaried,30000,17.6,6,2024-05-21,41800,Active,26000
+L-00576,M-0776,Nairobi,Business,Self-employed,665000,15.6,12,2024-05-22,86000,Paid Off,665000
+L-00577,M-0749,Nakuru,School Fees,Self-employed,63000,8.8,24,2024-05-26,22800,Defaulted,20500
+L-00578,M-0370,Eldoret,Business,Farmer,541000,13.1,12,2024-05-27,38500,Paid Off,541000
+L-00579,M-0655,Mombasa,Emergency,Salaried,78000,17.5,6,2024-05-28,107300,Paid Off,78000
+L-00580,M-0374,Nakuru,Business,Farmer,83000,15.1,36,2024-05-28,52300,Active,36900
+L-00581,M-0283,Mombasa,Development,Salaried,240000,12.4,48,2024-05-30,84700,Active,87500
+L-00582,M-0052,Nakuru,Development,Salaried,996000,11.4,36,2024-05-30,124700,Active,491200
+L-00583,M-0232,Nairobi,Development,Salaried,1154000,11.9,48,2024-05-30,89700,Active,408600
+L-00584,M-0342,Nairobi,Emergency,Self-employed,44000,14.6,6,2024-05-31,51900,Paid Off,44000
+L-00585,M-0764,Nairobi,Development,Salaried,705000,11.2,48,2024-06-03,136600,Active,232200
+L-00586,M-0540,Kisumu,Business,Salaried,373000,15.6,36,2024-06-04,74700,Active,162900
+L-00587,M-0655,Nakuru,Emergency,Farmer,65000,16.5,12,2024-06-05,25900,Paid Off,65000
+L-00588,M-0622,Kisumu,Emergency,Self-employed,26000,17.3,6,2024-06-05,104100,Paid Off,26000
+L-00589,M-0111,Mombasa,Development,Self-employed,462000,12.4,36,2024-06-06,98500,Defaulted,73200
+L-00590,M-0663,Eldoret,Emergency,Farmer,18000,15.8,6,2024-06-07,33100,Paid Off,18000
+L-00591,M-0448,Nakuru,Development,Self-employed,1095000,11.2,36,2024-06-07,55200,Active,521200
+L-00592,M-0721,Eldoret,School Fees,Self-employed,194000,10.8,12,2024-06-07,45200,Active,158000
+L-00593,M-0147,Nakuru,Business,Farmer,574000,13.1,36,2024-06-08,56700,Defaulted,164900
+L-00594,M-0487,Kisumu,School Fees,Salaried,179000,9.0,18,2024-06-08,103400,Paid Off,179000
+L-00595,M-0620,Kisumu,School Fees,Farmer,227000,10.1,24,2024-06-09,49400,Active,178700
+L-00596,M-0298,Nakuru,Development,Salaried,347000,12.2,60,2024-06-10,72400,Active,102400
+L-00597,M-0070,Nairobi,Development,Farmer,1252000,11.5,48,2024-06-10,60100,Active,431600
+L-00598,M-0725,Nakuru,Development,Farmer,1264000,11.5,48,2024-06-12,47800,Active,433900
+L-00599,M-0114,Mombasa,Emergency,Salaried,57000,16.6,6,2024-06-13,74900,Paid Off,57000
+L-00600,M-0567,Nairobi,Development,Salaried,548000,11.3,48,2024-06-13,46000,Active,191700
+L-00601,M-0406,Mombasa,School Fees,Salaried,96000,8.4,12,2024-06-15,77600,Paid Off,96000
+L-00602,M-0659,Mombasa,School Fees,Self-employed,42000,10.3,12,2024-06-16,101300,Paid Off,42000
+L-00603,M-0108,Kisumu,Emergency,Farmer,49000,15.5,6,2024-06-17,34100,Active,39900
+L-00604,M-0242,Nakuru,School Fees,Farmer,71000,10.3,18,2024-06-17,16100,Active,65900
+L-00605,M-0100,Mombasa,School Fees,Salaried,116000,9.5,12,2024-06-21,114600,Paid Off,116000
+L-00606,M-0639,Mombasa,School Fees,Salaried,146000,10.0,12,2024-06-23,66900,Paid Off,146000
+L-00607,M-0052,Kisumu,Business,Self-employed,561000,14.2,12,2024-06-24,39300,Active,498600
+L-00608,M-0145,Kisumu,Business,Farmer,361000,14.9,36,2024-06-24,21900,Active,179700
+L-00609,M-0129,Nairobi,School Fees,Farmer,190000,8.9,18,2024-06-25,57300,Active,178500
+L-00610,M-0553,Nakuru,Development,Salaried,1381000,13.8,60,2024-06-27,70600,Active,384500
+L-00611,M-0422,Nairobi,School Fees,Self-employed,187000,8.7,24,2024-06-27,75300,Active,118700
+L-00612,M-0196,Mombasa,Emergency,Farmer,77000,17.3,6,2024-06-28,46100,Paid Off,77000
+L-00613,M-0727,Nakuru,Development,Salaried,1342000,13.4,60,2024-06-29,89200,Active,335000
+L-00614,M-0340,Nairobi,Development,Self-employed,1403000,12.0,48,2024-06-29,25800,Active,502200
+L-00615,M-0552,Nairobi,Emergency,Farmer,77000,16.9,6,2024-06-29,51700,Paid Off,77000
+L-00616,M-0450,Nairobi,Emergency,Farmer,49000,17.6,12,2024-06-29,37300,Paid Off,49000
+L-00617,M-0045,Eldoret,Business,Self-employed,326000,14.8,36,2024-07-02,36200,Active,136500
+L-00618,M-0482,Nairobi,Development,Self-employed,1421000,12.6,36,2024-07-02,32300,Active,690100
+L-00619,M-0490,Eldoret,Business,Farmer,707000,12.7,36,2024-07-04,12400,Defaulted,178700
+L-00620,M-0263,Kisumu,Development,Self-employed,294000,13.8,60,2024-07-04,131800,Defaulted,172600
+L-00621,M-0512,Kisumu,Development,Self-employed,884000,12.9,60,2024-07-04,85500,Active,239700
+L-00622,M-0525,Nakuru,Business,Farmer,686000,13.6,24,2024-07-06,69600,Active,478600
+L-00623,M-0020,Mombasa,School Fees,Salaried,219000,9.3,24,2024-07-07,39300,Defaulted,51700
+L-00624,M-0591,Eldoret,Development,Farmer,783000,13.4,60,2024-07-08,58200,Active,213400
+L-00625,M-0360,Nairobi,School Fees,Salaried,201000,9.2,24,2024-07-09,54600,Active,134500
+L-00626,M-0373,Nairobi,Development,Self-employed,451000,12.9,60,2024-07-12,56700,Active,108900
+L-00627,M-0222,Nairobi,Business,Self-employed,76000,12.1,12,2024-07-12,45400,Paid Off,76000
+L-00628,M-0155,Eldoret,School Fees,Farmer,134000,10.1,12,2024-07-13,68500,Paid Off,134000
+L-00629,M-0663,Mombasa,Emergency,Farmer,76000,17.0,9,2024-07-15,21700,Paid Off,76000
+L-00630,M-0599,Nairobi,School Fees,Salaried,92000,9.7,24,2024-07-16,65700,Active,61300
+L-00631,M-0646,Nairobi,Development,Salaried,1010000,11.6,48,2024-07-16,81600,Active,351100
+L-00632,M-0217,Nakuru,Development,Salaried,1325000,13.7,48,2024-07-18,124200,Active,421300
+L-00633,M-0371,Eldoret,Emergency,Salaried,25000,17.2,9,2024-07-19,92300,Paid Off,25000
+L-00634,M-0072,Nairobi,Emergency,Salaried,55000,17.4,6,2024-07-19,133500,Paid Off,55000
+L-00635,M-0602,Nairobi,Development,Self-employed,747000,12.8,60,2024-07-20,114800,Active,215700
+L-00636,M-0141,Nairobi,Business,Farmer,535000,13.8,36,2024-07-22,34900,Active,217300
+L-00637,M-0475,Kisumu,Business,Salaried,293000,14.8,24,2024-07-22,143700,Active,180000
+L-00638,M-0395,Nairobi,Business,Farmer,889000,13.3,12,2024-07-23,48300,Defaulted,256700
+L-00639,M-0197,Eldoret,Development,Salaried,430000,13.5,48,2024-07-24,86500,Active,145600
+L-00640,M-0232,Nakuru,Emergency,Farmer,80000,17.2,12,2024-07-26,60800,Paid Off,80000
+L-00641,M-0544,Nakuru,Development,Salaried,686000,13.4,36,2024-07-28,152300,Active,314500
+L-00642,M-0169,Nakuru,Business,Self-employed,129000,13.1,24,2024-07-28,44200,Active,80200
+L-00643,M-0118,Mombasa,Business,Salaried,396000,14.6,24,2024-07-31,104300,Active,266200
+L-00644,M-0238,Nairobi,Emergency,Salaried,17000,16.2,9,2024-07-31,92500,Paid Off,17000
+L-00645,M-0378,Eldoret,Development,Farmer,1380000,11.6,60,2024-07-31,24500,Active,332200
+L-00646,M-0185,Kisumu,School Fees,Self-employed,96000,8.2,18,2024-08-02,21400,Active,83700
+L-00647,M-0595,Nakuru,School Fees,Salaried,37000,10.0,18,2024-08-04,124700,Active,34900
+L-00648,M-0309,Eldoret,Emergency,Salaried,11000,17.8,12,2024-08-05,156700,Paid Off,11000
+L-00649,M-0163,Eldoret,Development,Farmer,446000,12.9,36,2024-08-05,31600,Active,183200
+L-00650,M-0425,Mombasa,Emergency,Salaried,28000,17.2,6,2024-08-06,124900,Paid Off,28000
+L-00651,M-0369,Kisumu,Business,Salaried,373000,15.5,36,2024-08-08,39900,Active,170100
+L-00652,M-0607,Eldoret,Emergency,Salaried,66000,17.2,9,2024-08-08,79000,Paid Off,66000
+L-00653,M-0599,Mombasa,School Fees,Self-employed,41000,10.6,18,2024-08-11,104100,Active,30800
+L-00654,M-0590,Nairobi,Business,Salaried,728000,14.6,24,2024-08-17,46500,Active,452100
+L-00655,M-0603,Eldoret,Business,Self-employed,173000,12.7,36,2024-08-17,47700,Active,71500
+L-00656,M-0295,Eldoret,Business,Salaried,798000,14.2,12,2024-08-18,102500,Paid Off,798000
+L-00657,M-0110,Nairobi,Business,Salaried,784000,13.0,24,2024-08-19,81600,Active,522200
+L-00658,M-0500,Kisumu,Business,Salaried,435000,15.3,12,2024-08-20,155600,Paid Off,435000
+L-00659,M-0254,Eldoret,Emergency,Salaried,74000,15.2,12,2024-08-23,144200,Paid Off,74000
+L-00660,M-0788,Nakuru,School Fees,Self-employed,64000,8.2,24,2024-08-23,49900,Active,35400
+L-00661,M-0791,Mombasa,Business,Farmer,685000,12.8,36,2024-08-25,37800,Active,253100
+L-00662,M-0394,Nairobi,School Fees,Farmer,223000,8.4,18,2024-08-25,58300,Active,180300
+L-00663,M-0367,Nairobi,School Fees,Self-employed,46000,8.9,24,2024-08-25,33200,Active,31400
+L-00664,M-0679,Nairobi,Development,Salaried,840000,13.0,60,2024-08-27,126200,Active,215200
+L-00665,M-0460,Nakuru,Business,Self-employed,195000,14.6,24,2024-08-27,88500,Defaulted,66100
+L-00666,M-0130,Nairobi,Development,Self-employed,1076000,13.1,60,2024-08-28,63400,Defaulted,242900
+L-00667,M-0678,Nairobi,Emergency,Salaried,51000,14.2,9,2024-08-29,89900,Active,39200
+L-00668,M-0798,Nairobi,School Fees,Salaried,90000,9.8,18,2024-08-30,79700,Active,81100
+L-00669,M-0093,Eldoret,Development,Self-employed,213000,11.7,36,2024-08-31,42800,Active,89400
+L-00670,M-0015,Nairobi,Emergency,Self-employed,68000,15.4,9,2024-09-03,54700,Paid Off,68000
+L-00671,M-0332,Nairobi,Emergency,Salaried,22000,14.2,12,2024-09-03,52500,Active,17100
+L-00672,M-0032,Nakuru,Business,Farmer,882000,14.6,12,2024-09-04,39400,Paid Off,882000
+L-00673,M-0332,Kisumu,School Fees,Salaried,198000,9.1,12,2024-09-06,66200,Active,184800
+L-00674,M-0558,Mombasa,School Fees,Salaried,81000,10.6,24,2024-09-06,68000,Active,44800
+L-00675,M-0775,Nakuru,Business,Farmer,255000,15.2,36,2024-09-06,14900,Active,106200
+L-00676,M-0396,Nakuru,Business,Salaried,441000,13.2,12,2024-09-07,106200,Paid Off,441000
+L-00677,M-0324,Nairobi,Emergency,Self-employed,15000,14.1,9,2024-09-08,34300,Active,11800
+L-00678,M-0593,Eldoret,Emergency,Self-employed,47000,16.2,6,2024-09-11,20700,Paid Off,47000
+L-00679,M-0263,Eldoret,Development,Salaried,1020000,11.6,60,2024-09-13,128300,Active,265400
+L-00680,M-0025,Mombasa,Emergency,Self-employed,22000,16.4,9,2024-09-13,35100,Paid Off,22000
+L-00681,M-0792,Eldoret,Emergency,Farmer,26000,15.2,12,2024-09-13,62600,Paid Off,26000
+L-00682,M-0203,Kisumu,School Fees,Self-employed,46000,8.8,12,2024-09-13,47100,Paid Off,46000
+L-00683,M-0646,Kisumu,Development,Farmer,1063000,11.2,48,2024-09-14,48800,Active,284300
+L-00684,M-0643,Nairobi,Emergency,Salaried,20000,14.5,12,2024-09-14,148300,Paid Off,20000
+L-00685,M-0554,Eldoret,Development,Salaried,1091000,14.0,36,2024-09-15,59700,Active,400500
+L-00686,M-0569,Nakuru,Business,Salaried,475000,12.1,36,2024-09-15,95500,Active,184900
+L-00687,M-0471,Mombasa,Emergency,Salaried,27000,16.6,9,2024-09-16,142400,Paid Off,27000
+L-00688,M-0571,Mombasa,School Fees,Self-employed,88000,9.0,18,2024-09-17,96700,Active,68300
+L-00689,M-0239,Nairobi,Development,Salaried,665000,13.9,36,2024-09-17,64000,Active,246400
+L-00690,M-0684,Eldoret,Development,Salaried,1094000,13.0,48,2024-09-19,90400,Active,326500
+L-00691,M-0420,Kisumu,Business,Farmer,873000,14.7,12,2024-09-22,36000,Paid Off,873000
+L-00692,M-0367,Nakuru,School Fees,Farmer,171000,9.2,18,2024-09-22,51500,Active,132400
+L-00693,M-0706,Kisumu,Business,Farmer,379000,15.7,12,2024-09-22,52500,Paid Off,379000
+L-00694,M-0615,Nakuru,Development,Farmer,1409000,13.0,48,2024-09-23,61600,Active,434900
+L-00695,M-0326,Mombasa,Emergency,Self-employed,28000,16.0,9,2024-09-23,69300,Paid Off,28000
+L-00696,M-0173,Nairobi,Business,Salaried,234000,13.9,12,2024-09-23,101100,Paid Off,234000
+L-00697,M-0097,Nairobi,Business,Self-employed,763000,13.5,24,2024-09-23,58100,Active,469000
+L-00698,M-0390,Mombasa,School Fees,Salaried,35000,10.3,12,2024-09-27,50300,Paid Off,35000
+L-00699,M-0150,Nairobi,Business,Salaried,821000,12.4,36,2024-09-29,73400,Active,331700
+L-00700,M-0016,Nairobi,Emergency,Farmer,44000,14.6,6,2024-09-29,13400,Active,33800
+L-00701,M-0486,Nakuru,School Fees,Salaried,153000,9.5,24,2024-09-29,93900,Active,87400
+L-00702,M-0257,Mombasa,School Fees,Self-employed,65000,10.6,18,2024-09-30,118700,Active,46900
+L-00703,M-0006,Nairobi,Emergency,Salaried,33000,16.7,12,2024-10-01,70100,Paid Off,33000
+L-00704,M-0800,Eldoret,School Fees,Self-employed,179000,8.5,18,2024-10-01,86600,Active,138200
+L-00705,M-0497,Mombasa,School Fees,Salaried,223000,8.9,24,2024-10-02,126900,Active,113100
+L-00706,M-0514,Nakuru,Business,Self-employed,701000,15.8,24,2024-10-03,54900,Active,393400
+L-00707,M-0191,Kisumu,Emergency,Farmer,22000,18.0,6,2024-10-05,61500,Paid Off,22000
+L-00708,M-0401,Nairobi,Development,Self-employed,717000,11.8,36,2024-10-05,63500,Active,287600
+L-00709,M-0313,Mombasa,Development,Self-employed,799000,13.1,60,2024-10-06,81400,Defaulted,309000
+L-00710,M-0434,Mombasa,School Fees,Salaried,133000,8.2,18,2024-10-07,141000,Active,108600
+L-00711,M-0040,Kisumu,School Fees,Salaried,223000,9.0,24,2024-10-07,79300,Active,136300
+L-00712,M-0698,Eldoret,Development,Self-employed,1290000,13.9,36,2024-10-08,41000,Active,502100
+L-00713,M-0340,Kisumu,Development,Farmer,1405000,12.0,60,2024-10-09,14400,Active,331800
+L-00714,M-0340,Nairobi,Emergency,Salaried,54000,17.7,6,2024-10-10,35300,Paid Off,54000
+L-00715,M-0044,Kisumu,Business,Salaried,604000,15.6,36,2024-10-11,112100,Defaulted,263500
+L-00716,M-0682,Eldoret,Business,Self-employed,77000,13.0,24,2024-10-11,115500,Active,44900
+L-00717,M-0184,Mombasa,Development,Self-employed,1224000,12.3,48,2024-10-14,126200,Active,318400
+L-00718,M-0054,Nairobi,School Fees,Self-employed,130000,10.3,18,2024-10-14,121300,Active,93700
+L-00719,M-0509,Eldoret,Emergency,Self-employed,52000,17.2,9,2024-10-15,124600,Paid Off,52000
+L-00720,M-0366,Nairobi,Emergency,Farmer,56000,14.6,9,2024-10-19,33200,Active,51100
+L-00721,M-0710,Nakuru,Business,Salaried,252000,12.2,12,2024-10-20,121900,Paid Off,252000
+L-00722,M-0708,Mombasa,Development,Salaried,317000,11.5,48,2024-10-21,127600,Active,86300
+L-00723,M-0325,Nairobi,Development,Self-employed,1059000,11.9,48,2024-10-22,130200,Active,281200
+L-00724,M-0249,Nakuru,School Fees,Self-employed,34000,11.0,24,2024-10-22,129100,Active,18800
+L-00725,M-0364,Nairobi,Emergency,Self-employed,46000,16.8,12,2024-10-25,97900,Paid Off,46000
+L-00726,M-0219,Mombasa,Development,Salaried,485000,13.0,60,2024-10-26,52600,Defaulted,77400
+L-00727,M-0272,Eldoret,Business,Salaried,868000,13.4,12,2024-10-27,114700,Paid Off,868000
+L-00728,M-0587,Nairobi,Development,Salaried,1235000,12.8,60,2024-10-28,132800,Active,291200
+L-00729,M-0497,Kisumu,School Fees,Farmer,75000,9.2,18,2024-10-28,39300,Active,53800
+L-00730,M-0453,Nakuru,Development,Farmer,1105000,12.6,60,2024-10-29,20700,Active,247000
+L-00731,M-0190,Mombasa,Emergency,Salaried,15000,14.4,6,2024-10-30,65800,Paid Off,15000
+L-00732,M-0093,Kisumu,School Fees,Self-employed,93000,8.5,18,2024-10-30,38700,Active,71200
+L-00733,M-0629,Kisumu,Business,Self-employed,142000,15.3,24,2024-10-31,129900,Active,70300
+L-00734,M-0134,Nakuru,School Fees,Self-employed,214000,9.8,12,2024-11-01,135400,Defaulted,124700
+L-00735,M-0332,Eldoret,Emergency,Salaried,38000,14.5,6,2024-11-01,104200,Paid Off,38000
+L-00736,M-0153,Eldoret,Business,Salaried,791000,13.4,12,2024-11-01,139200,Paid Off,791000
+L-00737,M-0200,Kisumu,School Fees,Self-employed,95000,8.6,12,2024-11-01,132100,Paid Off,95000
+L-00738,M-0286,Nairobi,Emergency,Farmer,51000,16.2,9,2024-11-02,22900,Paid Off,51000
+L-00739,M-0747,Mombasa,School Fees,Self-employed,118000,10.8,18,2024-11-02,126300,Active,83200
+L-00740,M-0330,Nakuru,Development,Farmer,630000,13.1,60,2024-11-03,18600,Defaulted,353000
+L-00741,M-0739,Mombasa,Business,Self-employed,488000,14.3,36,2024-11-03,123100,Active,157700
+L-00742,M-0206,Nairobi,Development,Salaried,561000,11.1,36,2024-11-06,35500,Active,209700
+L-00743,M-0551,Mombasa,Business,Farmer,391000,14.0,12,2024-11-07,14200,Paid Off,391000
+L-00744,M-0485,Mombasa,Development,Farmer,441000,11.1,36,2024-11-07,41500,Active,170700
+L-00745,M-0761,Nairobi,Development,Salaried,758000,13.2,48,2024-11-08,85900,Active,216100
+L-00746,M-0260,Eldoret,School Fees,Self-employed,220000,10.7,18,2024-11-13,35000,Active,152000
+L-00747,M-0769,Mombasa,School Fees,Salaried,132000,10.2,24,2024-11-14,105800,Active,65500
+L-00748,M-0080,Nakuru,Development,Self-employed,296000,11.8,48,2024-11-15,28800,Active,71600
+L-00749,M-0777,Kisumu,Emergency,Self-employed,56000,17.8,6,2024-11-16,42500,Active,45500
+L-00750,M-0065,Nakuru,School Fees,Salaried,46000,9.6,12,2024-11-22,41100,Paid Off,46000
+L-00751,M-0216,Eldoret,Development,Farmer,1121000,13.8,36,2024-11-22,12200,Active,345000
+L-00752,M-0126,Nairobi,Business,Self-employed,303000,14.2,36,2024-11-23,136200,Active,98400
+L-00753,M-0512,Eldoret,Emergency,Farmer,43000,16.0,9,2024-11-25,57200,Paid Off,43000
+L-00754,M-0592,Nairobi,Emergency,Salaried,27000,17.4,12,2024-11-26,85800,Paid Off,27000
+L-00755,M-0266,Nairobi,Emergency,Salaried,68000,15.8,6,2024-11-27,44800,Paid Off,68000
+L-00756,M-0019,Kisumu,Business,Salaried,105000,13.8,12,2024-11-28,62500,Paid Off,105000
+L-00757,M-0328,Nakuru,School Fees,Salaried,139000,10.1,24,2024-11-29,124800,Active,62900
+L-00758,M-0284,Mombasa,Development,Salaried,589000,13.2,60,2024-11-30,43000,Active,120200
+L-00759,M-0175,Mombasa,School Fees,Farmer,198000,10.8,18,2024-11-30,66700,Active,119500
+L-00760,M-0493,Mombasa,Emergency,Salaried,65000,15.5,6,2024-11-30,43900,Active,55700
+L-00761,M-0470,Nairobi,Business,Salaried,626000,15.3,12,2024-11-30,41300,Paid Off,626000
+L-00762,M-0268,Eldoret,Emergency,Salaried,68000,16.6,12,2024-11-30,75500,Paid Off,68000
+L-00763,M-0315,Mombasa,Development,Self-employed,678000,13.5,36,2024-11-30,59100,Active,244500
+L-00764,M-0771,Kisumu,Development,Farmer,266000,13.7,36,2024-12-01,32800,Active,92600
+L-00765,M-0315,Mombasa,Business,Salaried,291000,13.8,12,2024-12-01,114900,Paid Off,291000
+L-00766,M-0500,Nakuru,School Fees,Salaried,238000,8.7,24,2024-12-02,142900,Active,117700
+L-00767,M-0628,Nakuru,Business,Self-employed,884000,12.3,12,2024-12-06,138900,Active,791600
+L-00768,M-0306,Nairobi,School Fees,Self-employed,235000,9.6,24,2024-12-08,23400,Active,114000
+L-00769,M-0728,Nairobi,Emergency,Farmer,35000,15.7,6,2024-12-09,21900,Paid Off,35000
+L-00770,M-0171,Nakuru,Business,Self-employed,465000,13.9,12,2024-12-10,73300,Active,408800
+L-00771,M-0244,Nairobi,Emergency,Farmer,13000,17.8,12,2024-12-11,60600,Active,10900
+L-00772,M-0732,Kisumu,Development,Farmer,989000,12.6,36,2024-12-12,53200,Active,329600
+L-00773,M-0253,Nairobi,Business,Self-employed,124000,13.2,24,2024-12-13,74700,Active,54200
+L-00774,M-0262,Nairobi,Emergency,Salaried,26000,16.3,12,2024-12-14,124800,Active,19900
+L-00775,M-0255,Kisumu,Development,Salaried,873000,11.4,36,2024-12-15,37300,Active,264700
+L-00776,M-0094,Nairobi,Development,Farmer,533000,13.3,36,2024-12-16,15500,Active,186100
+L-00777,M-0101,Mombasa,School Fees,Self-employed,153000,11.0,18,2024-12-16,128900,Active,102200
+L-00778,M-0010,Nakuru,Development,Self-employed,490000,12.8,48,2024-12-19,134400,Active,118500
+L-00779,M-0110,Eldoret,Emergency,Self-employed,63000,16.1,12,2024-12-21,63500,Active,54600
+L-00780,M-0053,Nairobi,School Fees,Self-employed,128000,10.4,18,2024-12-21,106100,Active,88000
+L-00781,M-0471,Eldoret,Emergency,Self-employed,60000,16.0,9,2024-12-22,79300,Paid Off,60000
+L-00782,M-0380,Nairobi,School Fees,Self-employed,31000,8.2,24,2024-12-23,34000,Active,13600
+L-00783,M-0555,Nakuru,Development,Self-employed,1318000,12.0,36,2024-12-24,71100,Active,422000
+L-00784,M-0740,Mombasa,Business,Farmer,809000,15.0,36,2024-12-25,49000,Active,244800
+L-00785,M-0423,Kisumu,Development,Self-employed,901000,13.6,36,2024-12-27,56200,Defaulted,503200
+L-00786,M-0355,Kisumu,Emergency,Self-employed,69000,14.2,9,2024-12-27,52600,Paid Off,69000
+L-00787,M-0723,Mombasa,School Fees,Self-employed,31000,10.4,24,2024-12-28,110400,Defaulted,6300
+L-00788,M-0268,Mombasa,Business,Self-employed,547000,13.5,24,2024-12-30,28300,Active,269900
+L-00789,M-0491,Kisumu,Development,Self-employed,806000,13.6,60,2024-12-30,117200,Defaulted,464700
+L-00790,M-0296,Kisumu,Development,Salaried,663000,13.2,48,2024-12-31,104900,Defaulted,296400
+L-00791,M-0671,Nairobi,Emergency,Self-employed,61000,15.2,6,2025-01-01,33900,Paid Off,61000
+L-00792,M-0144,Nakuru,School Fees,Salaried,100000,9.5,24,2025-01-02,139700,Active,47600
+L-00793,M-0515,Eldoret,Business,Salaried,599000,14.6,24,2025-01-03,94600,Active,249800
+L-00794,M-0491,Kisumu,Development,Farmer,318000,13.1,36,2025-01-06,47600,Active,104800
+L-00795,M-0149,Nakuru,Business,Salaried,226000,14.4,12,2025-01-06,107500,Active,191500
+L-00796,M-0421,Mombasa,Business,Salaried,422000,13.8,12,2025-01-08,145800,Defaulted,233800
+L-00797,M-0153,Nairobi,School Fees,Farmer,128000,8.7,12,2025-01-08,48900,Active,114700
+L-00798,M-0375,Mombasa,Development,Salaried,729000,13.9,60,2025-01-12,55300,Active,128600
+L-00799,M-0422,Nairobi,Business,Self-employed,186000,13.6,24,2025-01-13,75400,Active,88000
+L-00800,M-0792,Mombasa,School Fees,Salaried,127000,10.7,24,2025-01-13,100200,Active,51500
+L-00801,M-0636,Kisumu,School Fees,Farmer,78000,10.8,18,2025-01-14,23200,Defaulted,35900
+L-00802,M-0191,Mombasa,Development,Farmer,795000,12.0,36,2025-01-15,59300,Active,225900
+L-00803,M-0483,Nakuru,Business,Salaried,70000,15.7,12,2025-01-15,101700,Active,65100
+L-00804,M-0674,Nairobi,Business,Farmer,832000,12.1,36,2025-01-19,38600,Active,218700
+L-00805,M-0017,Kisumu,Development,Salaried,1151000,12.3,60,2025-01-19,156500,Active,209000
+L-00806,M-0795,Nakuru,Business,Salaried,870000,12.5,24,2025-01-21,84000,Active,369300
+L-00807,M-0273,Nairobi,Development,Salaried,1437000,11.8,48,2025-01-21,115600,Active,340300
+L-00808,M-0697,Eldoret,Business,Self-employed,792000,12.5,24,2025-01-22,102100,Active,320000
+L-00809,M-0017,Eldoret,School Fees,Salaried,192000,8.4,24,2025-01-23,45800,Active,73400
+L-00810,M-0290,Kisumu,Business,Farmer,864000,12.1,12,2025-01-24,69300,Active,711100
+L-00811,M-0050,Nairobi,School Fees,Farmer,236000,8.9,12,2025-01-24,21200,Active,216700
+L-00812,M-0124,Eldoret,Emergency,Farmer,31000,17.1,9,2025-01-24,24400,Paid Off,31000
+L-00813,M-0662,Mombasa,Business,Salaried,650000,15.1,12,2025-01-26,61300,Active,605500
+L-00814,M-0137,Kisumu,Development,Self-employed,1316000,12.5,36,2025-01-26,122800,Active,340500
+L-00815,M-0469,Mombasa,Business,Salaried,518000,14.3,12,2025-01-27,91000,Active,419400
+L-00816,M-0069,Mombasa,Emergency,Farmer,54000,15.0,12,2025-01-27,45000,Active,43200
+L-00817,M-0091,Nairobi,Development,Farmer,950000,12.1,36,2025-01-27,23200,Active,282600
+L-00818,M-0354,Nairobi,Business,Self-employed,152000,14.0,24,2025-01-28,92000,Defaulted,25600
+L-00819,M-0299,Kisumu,Development,Farmer,1461000,13.1,60,2025-01-29,14300,Active,260900
+L-00820,M-0602,Eldoret,School Fees,Salaried,207000,9.2,24,2025-01-30,139800,Active,90700
+L-00821,M-0674,Nairobi,Business,Salaried,830000,14.2,12,2025-01-30,127700,Active,627100
+L-00822,M-0052,Nairobi,School Fees,Self-employed,158000,10.6,24,2025-01-31,125400,Active,68400
+L-00823,M-0486,Eldoret,Business,Farmer,306000,14.4,24,2025-01-31,46300,Defaulted,110600
+L-00824,M-0749,Nairobi,Development,Farmer,321000,12.9,48,2025-02-02,52100,Active,72200
+L-00825,M-0235,Nakuru,School Fees,Farmer,158000,10.5,24,2025-02-04,68100,Defaulted,22300
+L-00826,M-0192,Nairobi,Business,Self-employed,592000,13.2,24,2025-02-07,128100,Active,257600
+L-00827,M-0527,Nairobi,Development,Self-employed,838000,12.3,60,2025-02-08,89500,Active,135200
+L-00828,M-0380,Kisumu,School Fees,Salaried,36000,8.4,18,2025-02-09,56700,Active,21100
+L-00829,M-0793,Nairobi,School Fees,Self-employed,114000,9.7,24,2025-02-10,73300,Active,46800
+L-00830,M-0113,Nairobi,Development,Self-employed,861000,13.2,60,2025-02-13,48900,Active,153400
+L-00831,M-0086,Mombasa,Emergency,Salaried,64000,14.5,12,2025-02-13,106300,Active,48800
+L-00832,M-0203,Nakuru,School Fees,Salaried,220000,8.2,12,2025-02-14,97800,Active,165600
+L-00833,M-0663,Kisumu,Development,Self-employed,548000,13.8,48,2025-02-16,127500,Active,118400
+L-00834,M-0230,Kisumu,Business,Farmer,507000,13.1,36,2025-02-16,43400,Defaulted,181700
+L-00835,M-0508,Nairobi,Development,Salaried,374000,12.1,36,2025-02-16,152400,Active,97400
+L-00836,M-0431,Nakuru,Development,Salaried,1308000,13.7,36,2025-02-17,73700,Active,365500
+L-00837,M-0030,Nakuru,Emergency,Self-employed,31000,14.7,12,2025-02-18,86300,Active,22200
+L-00838,M-0198,Eldoret,Business,Farmer,605000,14.3,12,2025-02-18,62900,Active,512600
+L-00839,M-0704,Eldoret,School Fees,Self-employed,106000,8.9,24,2025-02-19,65400,Active,45300
+L-00840,M-0717,Kisumu,Development,Self-employed,1364000,11.9,60,2025-02-19,126800,Defaulted,409200
+L-00841,M-0201,Nairobi,School Fees,Farmer,30000,8.9,18,2025-02-19,16500,Active,15200
+L-00842,M-0698,Nairobi,School Fees,Farmer,40000,10.4,12,2025-02-20,20300,Active,28800
+L-00843,M-0440,Nakuru,Business,Self-employed,652000,12.9,24,2025-02-20,32400,Defaulted,365400
+L-00844,M-0343,Nakuru,School Fees,Salaried,115000,9.8,18,2025-02-21,123800,Active,60100
+L-00845,M-0605,Nairobi,Development,Farmer,1264000,11.3,36,2025-02-22,21300,Defaulted,718800
+L-00846,M-0529,Eldoret,Business,Salaried,453000,14.1,24,2025-02-23,120700,Active,171400
+L-00847,M-0196,Mombasa,School Fees,Salaried,79000,8.3,24,2025-02-23,131600,Active,29500
+L-00848,M-0626,Mombasa,Development,Salaried,361000,11.1,36,2025-02-24,71200,Active,92300
+L-00849,M-0219,Mombasa,Emergency,Self-employed,12000,14.9,6,2025-02-25,128200,Paid Off,12000
+L-00850,M-0507,Eldoret,School Fees,Self-employed,230000,10.1,18,2025-02-27,135900,Active,127900
+L-00851,M-0227,Nairobi,School Fees,Salaried,190000,10.5,18,2025-03-02,156800,Active,92500
+L-00852,M-0577,Nakuru,Emergency,Self-employed,17000,17.7,9,2025-03-02,69100,Paid Off,17000
+L-00853,M-0312,Kisumu,Development,Farmer,340000,13.4,48,2025-03-03,12700,Active,71000
+L-00854,M-0092,Nairobi,Emergency,Self-employed,38000,14.1,12,2025-03-04,127600,Active,27000
+L-00855,M-0795,Nairobi,Development,Farmer,881000,12.6,36,2025-03-04,62200,Active,235300
+L-00856,M-0501,Eldoret,Emergency,Farmer,39000,16.3,12,2025-03-05,45400,Active,30700
+L-00857,M-0693,Kisumu,Development,Salaried,1285000,11.7,48,2025-03-07,57100,Active,255500
+L-00858,M-0631,Mombasa,Emergency,Self-employed,41000,17.6,6,2025-03-08,128100,Paid Off,41000
+L-00859,M-0262,Kisumu,Development,Self-employed,822000,13.1,36,2025-03-09,38700,Active,205800
+L-00860,M-0342,Eldoret,Emergency,Farmer,73000,14.4,9,2025-03-10,64900,Defaulted,14300
+L-00861,M-0681,Eldoret,Business,Farmer,439000,12.3,24,2025-03-13,46200,Active,164500
+L-00862,M-0481,Nairobi,School Fees,Self-employed,57000,9.5,18,2025-03-13,100600,Active,29200
+L-00863,M-0512,Kisumu,Development,Self-employed,871000,12.8,60,2025-03-13,63000,Active,138500
+L-00864,M-0349,Nakuru,School Fees,Salaried,200000,8.5,24,2025-03-14,53700,Active,75100
+L-00865,M-0246,Mombasa,Development,Salaried,1169000,13.6,48,2025-03-14,99300,Active,229000
+L-00866,M-0304,Mombasa,Emergency,Salaried,21000,16.4,6,2025-03-14,134800,Paid Off,21000
+L-00867,M-0642,Kisumu,School Fees,Farmer,95000,8.9,18,2025-03-15,56000,Active,46100
+L-00868,M-0775,Nairobi,Emergency,Salaried,66000,17.3,6,2025-03-15,113400,Paid Off,66000
+L-00869,M-0729,Eldoret,Development,Salaried,1434000,13.3,60,2025-03-18,89500,Active,185800
+L-00870,M-0130,Nairobi,Business,Farmer,171000,12.9,12,2025-03-18,66600,Active,123400
+L-00871,M-0245,Mombasa,Development,Salaried,1497000,11.6,60,2025-03-19,46500,Active,223000
+L-00872,M-0444,Eldoret,School Fees,Farmer,76000,8.3,24,2025-03-21,70000,Defaulted,34400
+L-00873,M-0106,Mombasa,Emergency,Salaried,69000,14.9,9,2025-03-21,126100,Active,64200
+L-00874,M-0581,Nairobi,Business,Salaried,219000,15.9,36,2025-03-21,91900,Active,51500
+L-00875,M-0773,Eldoret,Business,Salaried,588000,16.0,36,2025-03-22,148200,Active,135100
+L-00876,M-0730,Kisumu,School Fees,Self-employed,175000,9.1,18,2025-03-22,98200,Active,89500
+L-00877,M-0122,Mombasa,School Fees,Salaried,180000,9.5,12,2025-03-23,158700,Active,121800
+L-00878,M-0604,Nairobi,Emergency,Salaried,73000,15.9,12,2025-03-23,126500,Active,49200
+L-00879,M-0697,Nakuru,Emergency,Self-employed,44000,14.2,12,2025-03-23,116400,Active,29700
+L-00880,M-0557,Nairobi,School Fees,Salaried,52000,9.6,18,2025-03-24,112500,Active,22200
+L-00881,M-0584,Nairobi,Development,Self-employed,652000,11.3,48,2025-03-25,54300,Active,123600
+L-00882,M-0191,Nakuru,Emergency,Self-employed,69000,14.8,6,2025-03-25,35100,Paid Off,69000
+L-00883,M-0244,Nakuru,Development,Salaried,497000,13.2,48,2025-03-25,51900,Active,82100
+L-00884,M-0501,Nairobi,Business,Self-employed,373000,14.9,36,2025-03-27,56700,Active,90300
+L-00885,M-0079,Kisumu,Development,Farmer,1374000,11.3,36,2025-03-27,51600,Active,326700
+L-00886,M-0390,Nakuru,Business,Farmer,336000,15.5,12,2025-03-27,34300,Defaulted,108400
+L-00887,M-0660,Nairobi,Emergency,Farmer,41000,15.1,9,2025-03-28,32700,Defaulted,18700
+L-00888,M-0474,Kisumu,Business,Salaried,437000,14.3,24,2025-03-29,80400,Active,139500
+L-00889,M-0199,Nairobi,Business,Farmer,738000,14.2,24,2025-03-29,63500,Active,257100
+L-00890,M-0639,Eldoret,Development,Salaried,1311000,11.9,36,2025-03-30,35600,Active,324500
+L-00891,M-0005,Kisumu,Business,Salaried,883000,14.7,12,2025-03-30,64200,Active,572900
+L-00892,M-0209,Kisumu,Emergency,Farmer,36000,16.1,9,2025-03-30,13100,Active,27500
+L-00893,M-0667,Kisumu,Development,Salaried,1322000,12.1,60,2025-04-01,59700,Active,163600
+L-00894,M-0631,Kisumu,Development,Salaried,613000,11.3,36,2025-04-01,61200,Active,139200
+L-00895,M-0624,Mombasa,Business,Salaried,98000,14.5,24,2025-04-02,46600,Active,35800
+L-00896,M-0410,Nakuru,School Fees,Salaried,209000,8.0,18,2025-04-03,42200,Defaulted,91800
+L-00897,M-0444,Nakuru,Emergency,Salaried,13000,15.5,9,2025-04-03,115700,Active,11600
+L-00898,M-0225,Mombasa,Business,Self-employed,739000,15.9,36,2025-04-03,131100,Defaulted,90500
+L-00899,M-0639,Nairobi,Business,Salaried,572000,12.5,24,2025-04-04,156800,Active,205900
+L-00900,M-0117,Nairobi,Business,Salaried,703000,13.4,24,2025-04-04,148700,Active,262100
+L-00901,M-0769,Nairobi,Business,Salaried,700000,14.9,36,2025-04-04,133200,Active,157600
+L-00902,M-0737,Kisumu,Emergency,Self-employed,22000,17.5,12,2025-04-05,25000,Active,15000
+L-00903,M-0094,Eldoret,School Fees,Salaried,112000,9.2,18,2025-04-05,152900,Active,52400
+L-00904,M-0465,Mombasa,Emergency,Self-employed,46000,14.4,9,2025-04-10,47300,Active,41700
+L-00905,M-0091,Nairobi,Emergency,Self-employed,67000,18.0,6,2025-04-11,133200,Paid Off,67000
+L-00906,M-0692,Nairobi,Business,Farmer,648000,15.7,36,2025-04-11,25500,Active,139600
+L-00907,M-0184,Eldoret,School Fees,Self-employed,125000,8.1,12,2025-04-12,138900,Active,73400
+L-00908,M-0615,Eldoret,Business,Farmer,441000,13.1,12,2025-04-13,47000,Active,293200
+L-00909,M-0045,Nairobi,Business,Farmer,871000,15.2,36,2025-04-13,20800,Active,208200
+L-00910,M-0128,Eldoret,Emergency,Self-employed,70000,16.7,6,2025-04-13,52600,Paid Off,70000
+L-00911,M-0269,Kisumu,Emergency,Farmer,14000,17.3,9,2025-04-13,44200,Active,13300
+L-00912,M-0447,Nairobi,Emergency,Self-employed,34000,16.1,6,2025-04-14,42200,Paid Off,34000
+L-00913,M-0604,Nairobi,Business,Salaried,518000,13.8,36,2025-04-15,98900,Defaulted,269000
+L-00914,M-0385,Kisumu,Business,Farmer,78000,14.2,24,2025-04-15,55700,Active,22800
+L-00915,M-0179,Mombasa,Business,Salaried,879000,15.8,24,2025-04-15,152800,Active,306200
+L-00916,M-0561,Kisumu,Development,Farmer,1319000,11.4,36,2025-04-16,50600,Active,272600
+L-00917,M-0106,Nairobi,Business,Salaried,763000,14.5,12,2025-04-16,116100,Active,463100
+L-00918,M-0739,Eldoret,Development,Farmer,401000,11.4,48,2025-04-17,43300,Active,71600
+L-00919,M-0157,Nairobi,Emergency,Salaried,16000,16.7,12,2025-04-17,96400,Active,9500
+L-00920,M-0634,Eldoret,Business,Farmer,151000,13.7,24,2025-04-17,24700,Active,47900
+L-00921,M-0552,Nairobi,School Fees,Farmer,159000,10.0,12,2025-04-17,27400,Active,106100
+L-00922,M-0054,Nakuru,School Fees,Self-employed,223000,10.8,24,2025-04-18,73600,Active,75200
+L-00923,M-0633,Eldoret,Development,Self-employed,952000,11.3,36,2025-04-18,120400,Defaulted,429300
+L-00924,M-0378,Nairobi,Business,Self-employed,636000,14.0,24,2025-04-18,61100,Active,194100
+L-00925,M-0301,Eldoret,Business,Self-employed,104000,15.0,12,2025-04-19,44400,Active,71100
+L-00926,M-0429,Eldoret,Emergency,Self-employed,67000,14.5,9,2025-04-22,113700,Active,57400
+L-00927,M-0423,Kisumu,Business,Salaried,267000,13.9,24,2025-04-22,155100,Defaulted,65800
+L-00928,M-0409,Nairobi,Development,Farmer,782000,11.2,36,2025-04-23,48500,Active,160900
+L-00929,M-0150,Eldoret,School Fees,Self-employed,41000,8.0,18,2025-04-23,48600,Active,18500
+L-00930,M-0612,Nairobi,Emergency,Salaried,69000,15.1,9,2025-04-25,86100,Active,54300
+L-00931,M-0086,Nairobi,Emergency,Farmer,59000,16.9,9,2025-04-26,39600,Active,45100
+L-00932,M-0197,Eldoret,School Fees,Salaried,37000,9.0,18,2025-04-28,44500,Active,16300
+L-00933,M-0644,Eldoret,Development,Farmer,1496000,12.2,60,2025-04-29,36300,Active,201400
+L-00934,M-0060,Nakuru,Emergency,Farmer,44000,16.8,6,2025-04-29,30800,Active,40400
+L-00935,M-0581,Nairobi,School Fees,Salaried,159000,8.6,24,2025-05-01,74700,Active,45600
+L-00936,M-0126,Eldoret,Emergency,Self-employed,64000,16.1,9,2025-05-02,65700,Active,57100
+L-00937,M-0162,Nairobi,Business,Farmer,412000,15.3,12,2025-05-04,57600,Active,243800
+L-00938,M-0571,Nakuru,School Fees,Salaried,187000,10.9,12,2025-05-04,111900,Active,110200
+L-00939,M-0519,Kisumu,Emergency,Salaried,60000,17.3,6,2025-05-06,132200,Paid Off,60000
+L-00940,M-0539,Nairobi,Development,Farmer,1354000,13.0,36,2025-05-06,68600,Active,262600
+L-00941,M-0233,Nakuru,Development,Salaried,583000,13.9,60,2025-05-06,108600,Active,72700
+L-00942,M-0780,Nairobi,School Fees,Farmer,219000,9.3,24,2025-05-07,58300,Active,64800
+L-00943,M-0785,Eldoret,School Fees,Farmer,233000,8.8,18,2025-05-07,22000,Active,87200
+L-00944,M-0030,Kisumu,School Fees,Self-employed,47000,10.7,12,2025-05-07,103500,Active,26400
+L-00945,M-0528,Nairobi,Development,Self-employed,210000,13.0,60,2025-05-07,79400,Active,23400
+L-00946,M-0673,Nairobi,School Fees,Salaried,165000,10.6,12,2025-05-08,74700,Active,90100
+L-00947,M-0673,Nakuru,Development,Salaried,802000,11.5,48,2025-05-09,88800,Active,131200
+L-00948,M-0658,Nairobi,Business,Salaried,167000,14.6,12,2025-05-09,131000,Defaulted,64600
+L-00949,M-0026,Mombasa,Business,Self-employed,749000,15.0,24,2025-05-09,77600,Active,226200
+L-00950,M-0128,Nairobi,Development,Salaried,1053000,12.9,36,2025-05-10,87700,Active,199500
+L-00951,M-0734,Kisumu,Business,Salaried,137000,14.5,24,2025-05-10,122700,Active,36300
+L-00952,M-0041,Nairobi,Business,Farmer,898000,12.6,12,2025-05-13,45300,Active,477000
+L-00953,M-0630,Eldoret,School Fees,Salaried,218000,9.7,24,2025-05-13,78700,Active,69000
+L-00954,M-0527,Nairobi,School Fees,Self-employed,85000,10.0,24,2025-05-14,101400,Active,23900
+L-00955,M-0735,Nairobi,Business,Salaried,686000,12.0,12,2025-05-14,116300,Defaulted,273300
+L-00956,M-0252,Kisumu,School Fees,Salaried,198000,10.7,12,2025-05-15,38700,Active,118500
+L-00957,M-0456,Eldoret,Emergency,Farmer,23000,14.7,12,2025-05-15,61500,Active,12800
+L-00958,M-0794,Eldoret,Development,Salaried,1457000,11.1,48,2025-05-16,82300,Defaulted,153200
+L-00959,M-0468,Nakuru,Development,Salaried,1210000,13.4,48,2025-05-17,58000,Active,165700
+L-00960,M-0529,Nakuru,School Fees,Self-employed,165000,9.2,24,2025-05-19,71100,Active,43700
+L-00961,M-0084,Nakuru,School Fees,Self-employed,96000,9.1,18,2025-05-20,26400,Active,38600
+L-00962,M-0515,Kisumu,School Fees,Self-employed,100000,8.4,18,2025-05-20,51200,Active,35200
+L-00963,M-0427,Nakuru,Development,Salaried,826000,11.2,60,2025-05-23,149300,Active,98900
+L-00964,M-0716,Mombasa,Business,Salaried,363000,12.9,36,2025-05-26,47200,Active,60200
+L-00965,M-0373,Mombasa,Business,Farmer,539000,12.4,12,2025-05-28,50800,Defaulted,133500
+L-00966,M-0271,Mombasa,Emergency,Self-employed,47000,16.9,9,2025-05-30,105200,Active,32400
+L-00967,M-0389,Mombasa,Development,Farmer,1328000,13.8,60,2025-05-31,67800,Active,140400
+L-00968,M-0052,Eldoret,Business,Salaried,824000,13.5,12,2025-06-03,99000,Active,437300
+L-00969,M-0201,Nairobi,Emergency,Self-employed,59000,14.3,6,2025-06-04,112900,Active,45500
+L-00970,M-0475,Nairobi,School Fees,Self-employed,208000,8.4,18,2025-06-05,138700,Active,66000
+L-00971,M-0010,Nairobi,Development,Self-employed,481000,11.1,36,2025-06-06,55100,Active,84500
+L-00972,M-0254,Nairobi,School Fees,Salaried,33000,8.1,18,2025-06-07,62000,Active,11200
+L-00973,M-0265,Eldoret,Emergency,Salaried,53000,15.2,12,2025-06-08,113800,Active,26800
+L-00974,M-0425,Kisumu,School Fees,Salaried,97000,8.4,18,2025-06-09,41800,Active,34000
+L-00975,M-0369,Eldoret,Development,Self-employed,582000,13.9,60,2025-06-09,64800,Active,56200
+L-00976,M-0290,Nakuru,Business,Farmer,600000,12.2,24,2025-06-10,23400,Active,136900
+L-00977,M-0244,Nairobi,Emergency,Self-employed,75000,15.2,6,2025-06-11,26500,Active,67500
+L-00978,M-0326,Nairobi,Business,Self-employed,742000,15.1,12,2025-06-12,75000,Active,393600
+L-00979,M-0740,Nairobi,Development,Salaried,1249000,11.9,60,2025-06-13,64300,Active,131800
+L-00980,M-0581,Nairobi,Emergency,Farmer,63000,14.9,9,2025-06-14,38000,Active,41500
+L-00981,M-0535,Nairobi,Development,Farmer,887000,13.7,60,2025-06-14,24900,Active,79800
+L-00982,M-0490,Mombasa,Emergency,Self-employed,60000,16.9,12,2025-06-16,130700,Active,26700
+L-00983,M-0638,Nairobi,Development,Salaried,996000,11.9,36,2025-06-18,99700,Active,148600
+L-00984,M-0242,Mombasa,Development,Self-employed,744000,13.1,48,2025-06-19,61700,Active,91100
+L-00985,M-0468,Nakuru,Emergency,Salaried,33000,15.5,12,2025-06-20,145500,Active,17300
+L-00986,M-0729,Eldoret,Development,Self-employed,1242000,12.8,36,2025-06-22,83000,Active,203800
+L-00987,M-0757,Nakuru,Development,Farmer,1445000,12.0,48,2025-06-22,28200,Active,165900
+L-00988,M-0434,Nakuru,Development,Self-employed,329000,12.2,48,2025-06-24,26300,Active,41900
+L-00989,M-0600,Eldoret,Development,Farmer,1182000,13.8,60,2025-06-25,40600,Active,104000
+L-00990,M-0416,Nairobi,Business,Salaried,231000,14.0,24,2025-06-25,139700,Active,53700
+L-00991,M-0173,Kisumu,Development,Farmer,449000,12.5,60,2025-06-28,38600,Active,38900
+L-00992,M-0064,Nakuru,Emergency,Farmer,33000,15.6,6,2025-06-29,53200,Active,28300
+L-00993,M-0313,Nairobi,Development,Salaried,1365000,13.3,60,2025-06-29,130100,Active,138400
+L-00994,M-0583,Nakuru,School Fees,Salaried,34000,8.8,24,2025-06-30,45400,Active,7400
+L-00995,M-0222,Kisumu,Development,Self-employed,428000,13.3,36,2025-07-02,137100,Active,58400
+L-00996,M-0269,Eldoret,School Fees,Farmer,140000,9.1,24,2025-07-04,16700,Active,29100
+L-00997,M-0779,Nakuru,School Fees,Self-employed,145000,10.6,18,2025-07-04,95900,Active,42300
+L-00998,M-0403,Kisumu,School Fees,Self-employed,107000,10.2,24,2025-07-04,73900,Active,23600
+L-00999,M-0667,Nakuru,Development,Self-employed,1360000,12.7,36,2025-07-05,115100,Active,224200
+L-01000,M-0511,Kisumu,Development,Farmer,1128000,13.8,36,2025-07-07,68100,Active,165200
+L-01001,M-0518,Nairobi,Business,Farmer,593000,12.5,24,2025-07-08,35900,Active,132800
+L-01002,M-0627,Eldoret,Development,Farmer,453000,12.9,36,2025-07-10,25700,Active,65800
+L-01003,M-0332,Nairobi,Emergency,Salaried,15000,17.1,12,2025-07-10,42100,Active,6700
+L-01004,M-0109,Nakuru,Development,Salaried,635000,11.5,48,2025-07-10,112500,Active,67300
+L-01005,M-0043,Nakuru,Emergency,Self-employed,46000,17.8,6,2025-07-11,65200,Active,41900
+L-01006,M-0104,Nakuru,Business,Salaried,260000,12.8,12,2025-07-13,155800,Defaulted,154400
+L-01007,M-0667,Mombasa,Business,Self-employed,223000,13.1,24,2025-07-14,32600,Active,48800
+L-01008,M-0246,Nairobi,School Fees,Self-employed,223000,8.6,18,2025-07-14,109500,Active,66100
+L-01009,M-0241,Kisumu,Business,Self-employed,361000,14.1,24,2025-07-14,69500,Active,77000
+L-01010,M-0305,Nakuru,Emergency,Self-employed,74000,16.2,12,2025-07-16,131100,Active,33900
+L-01011,M-0448,Nairobi,Emergency,Salaried,23000,15.2,6,2025-07-16,71300,Active,19300
+L-01012,M-0127,Nakuru,School Fees,Salaried,182000,8.9,24,2025-07-16,154700,Active,36800
+L-01013,M-0088,Mombasa,School Fees,Self-employed,164000,9.9,24,2025-07-17,133100,Active,30500
+L-01014,M-0283,Nairobi,Development,Self-employed,300000,12.5,60,2025-07-20,113500,Active,26000
+L-01015,M-0782,Nakuru,Development,Self-employed,330000,13.0,36,2025-07-20,94500,Active,44200
+L-01016,M-0057,Mombasa,Emergency,Salaried,57000,16.0,9,2025-07-21,65600,Defaulted,13200
+L-01017,M-0665,Nairobi,Emergency,Self-employed,56000,14.3,9,2025-07-28,138100,Active,28300
+L-01018,M-0665,Nairobi,School Fees,Self-employed,229000,9.9,18,2025-07-30,75200,Active,53800
+L-01019,M-0624,Eldoret,Business,Salaried,777000,13.5,24,2025-08-02,84100,Active,153000
+L-01020,M-0032,Nairobi,Business,Salaried,411000,13.8,12,2025-08-03,158600,Active,162300
+L-01021,M-0541,Kisumu,Development,Self-employed,1387000,11.9,36,2025-08-04,90900,Active,189700
+L-01022,M-0469,Kisumu,School Fees,Farmer,95000,8.2,12,2025-08-04,69200,Defaulted,53300
+L-01023,M-0636,Eldoret,School Fees,Self-employed,32000,8.3,24,2025-08-05,22000,Active,5700
+L-01024,M-0210,Nairobi,School Fees,Salaried,222000,8.0,18,2025-08-08,42800,Active,52600
+L-01025,M-0705,Kisumu,School Fees,Salaried,231000,9.9,12,2025-08-09,81700,Defaulted,79900
+L-01026,M-0499,Kisumu,School Fees,Farmer,58000,9.2,18,2025-08-09,21800,Active,12900
+L-01027,M-0251,Mombasa,Business,Self-employed,136000,14.9,36,2025-08-11,136300,Active,15900
+L-01028,M-0662,Mombasa,School Fees,Farmer,126000,10.4,24,2025-08-11,47000,Defaulted,45800
+L-01029,M-0285,Eldoret,School Fees,Farmer,248000,10.4,12,2025-08-11,30300,Active,79400
+L-01030,M-0386,Mombasa,Business,Farmer,731000,14.4,36,2025-08-13,44300,Active,81000
+L-01031,M-0078,Kisumu,Development,Self-employed,378000,12.0,60,2025-08-14,87400,Active,28300
+L-01032,M-0210,Nakuru,School Fees,Salaried,192000,9.1,12,2025-08-16,150100,Active,62600
+L-01033,M-0660,Mombasa,Emergency,Self-employed,74000,16.0,6,2025-08-17,125200,Active,53800
+L-01034,M-0727,Nairobi,Business,Salaried,421000,14.0,36,2025-08-19,100600,Defaulted,191100
+L-01035,M-0122,Mombasa,Business,Self-employed,114000,12.3,12,2025-08-19,104400,Active,38700
+L-01036,M-0200,Eldoret,Development,Salaried,379000,13.1,36,2025-08-22,120200,Active,45200
+L-01037,M-0461,Nairobi,Development,Self-employed,682000,12.3,48,2025-08-22,108000,Active,56600
+L-01038,M-0227,Kisumu,Emergency,Salaried,29000,15.5,9,2025-08-22,35300,Defaulted,9700
+L-01039,M-0627,Nakuru,Business,Farmer,596000,15.7,36,2025-08-22,28200,Active,59100
+L-01040,M-0317,Mombasa,School Fees,Self-employed,73000,8.7,24,2025-08-23,125000,Active,12500
+L-01041,M-0547,Nairobi,Emergency,Salaried,13000,16.9,12,2025-08-24,82400,Active,4400
+L-01042,M-0301,Nakuru,School Fees,Salaried,205000,8.9,18,2025-08-24,96100,Active,44600
+L-01043,M-0485,Nairobi,Development,Salaried,445000,12.5,36,2025-08-24,152100,Active,47300
+L-01044,M-0142,Eldoret,Business,Self-employed,147000,12.1,12,2025-08-26,128100,Defaulted,68500
+L-01045,M-0373,Nakuru,School Fees,Salaried,231000,9.2,24,2025-08-29,48700,Active,36100
+L-01046,M-0561,Mombasa,Emergency,Farmer,66000,17.4,12,2025-08-30,46000,Defaulted,24100
+L-01047,M-0069,Nakuru,Development,Salaried,838000,12.1,36,2025-08-30,94000,Active,86100
+L-01048,M-0339,Eldoret,Emergency,Farmer,33000,16.3,9,2025-09-02,20600,Active,13900
+L-01049,M-0410,Nakuru,Business,Farmer,75000,13.3,24,2025-09-03,54500,Active,11900
+L-01050,M-0413,Nakuru,Business,Salaried,892000,13.0,12,2025-09-04,55200,Active,290400
+L-01051,M-0157,Nairobi,Business,Self-employed,650000,15.6,12,2025-09-07,100600,Active,178400
+L-01052,M-0242,Kisumu,Development,Farmer,1266000,12.9,36,2025-09-08,42500,Active,122700
+L-01053,M-0740,Kisumu,Emergency,Self-employed,51000,16.2,9,2025-09-09,28500,Active,20900
+L-01054,M-0721,Nakuru,Emergency,Self-employed,53000,15.8,6,2025-09-09,136300,Defaulted,19100
+L-01055,M-0368,Mombasa,Development,Self-employed,277000,13.5,36,2025-09-10,48500,Active,24000
+L-01056,M-0283,Mombasa,Development,Salaried,486000,13.0,60,2025-09-11,99600,Active,25000
+L-01057,M-0366,Kisumu,Development,Salaried,958000,13.0,48,2025-09-12,58600,Active,70000
+L-01058,M-0304,Kisumu,Business,Farmer,755000,12.1,24,2025-09-12,64600,Active,106400
+L-01059,M-0057,Nairobi,Emergency,Salaried,19000,15.8,9,2025-09-13,91800,Active,6600
+L-01060,M-0617,Kisumu,School Fees,Salaried,119000,10.3,24,2025-09-14,53200,Active,15500
+L-01061,M-0790,Kisumu,Development,Salaried,1010000,13.5,48,2025-09-15,79300,Active,63400
+L-01062,M-0766,Nairobi,School Fees,Salaried,249000,8.8,12,2025-09-16,129900,Active,60800
+L-01063,M-0714,Eldoret,Business,Self-employed,405000,12.1,36,2025-09-18,106300,Active,33100
+L-01064,M-0311,Nairobi,Business,Self-employed,697000,14.4,24,2025-09-18,125700,Active,90200
+L-01065,M-0680,Nairobi,School Fees,Salaried,100000,8.6,24,2025-09-18,113400,Active,14200
+L-01066,M-0229,Kisumu,Emergency,Self-employed,11000,17.0,9,2025-09-21,29600,Active,3600
+L-01067,M-0605,Nakuru,School Fees,Self-employed,122000,9.2,24,2025-09-21,44800,Active,16000
+L-01068,M-0043,Kisumu,Business,Self-employed,586000,14.9,24,2025-09-21,60100,Active,71400
+L-01069,M-0539,Mombasa,Development,Farmer,933000,12.2,60,2025-09-22,20200,Active,41900
+L-01070,M-0549,Nairobi,Development,Salaried,1305000,11.1,60,2025-09-22,104300,Active,67700
+L-01071,M-0660,Nakuru,Development,Farmer,437000,11.6,36,2025-09-23,58600,Active,39500
+L-01072,M-0234,Nairobi,School Fees,Salaried,42000,10.2,24,2025-09-24,38000,Active,5600
+L-01073,M-0046,Nakuru,Emergency,Self-employed,33000,16.5,12,2025-09-26,22100,Active,7300
+L-01074,M-0800,Eldoret,School Fees,Self-employed,161000,8.6,24,2025-09-27,81700,Active,20100
+L-01075,M-0035,Kisumu,Development,Farmer,312000,13.0,60,2025-09-28,36500,Active,14100
+L-01076,M-0051,Kisumu,School Fees,Salaried,95000,8.8,12,2025-09-28,147300,Defaulted,42700
+L-01077,M-0640,Eldoret,Development,Self-employed,1345000,12.7,36,2025-09-29,90500,Active,96500
+L-01078,M-0441,Eldoret,Emergency,Self-employed,67000,16.4,6,2025-09-29,68400,Active,28700
+L-01079,M-0118,Nakuru,Development,Farmer,847000,11.4,48,2025-09-30,54000,Active,53600
+L-01080,M-0703,Nakuru,Business,Salaried,477000,13.2,36,2025-09-30,116300,Active,36600
+L-01081,M-0694,Nairobi,Emergency,Salaried,61000,17.7,9,2025-10-01,70700,Active,18900
+L-01082,M-0790,Nairobi,School Fees,Farmer,70000,10.5,18,2025-10-02,15600,Active,11400
+L-01083,M-0709,Eldoret,Emergency,Farmer,26000,15.1,12,2025-10-02,38000,Active,5800
+L-01084,M-0634,Kisumu,Emergency,Farmer,59000,16.0,9,2025-10-03,49400,Active,15800
+L-01085,M-0240,Mombasa,School Fees,Farmer,155000,8.3,24,2025-10-05,58400,Defaulted,20000
+L-01086,M-0783,Nakuru,Development,Farmer,1016000,11.4,60,2025-10-06,30700,Active,42600
+L-01087,M-0487,Mombasa,Business,Salaried,849000,14.2,36,2025-10-06,119800,Defaulted,470900
+L-01088,M-0036,Eldoret,School Fees,Self-employed,51000,9.1,12,2025-10-06,22000,Active,10200
+L-01089,M-0568,Nakuru,Business,Self-employed,131000,15.4,36,2025-10-07,50400,Active,9800
+L-01090,M-0540,Eldoret,Emergency,Self-employed,25000,15.3,6,2025-10-07,64200,Active,9700
+L-01091,M-0119,Nairobi,School Fees,Self-employed,42000,9.8,24,2025-10-08,135200,Active,3900
+L-01092,M-0004,Kisumu,Development,Farmer,427000,11.2,36,2025-10-08,36500,Active,27000
+L-01093,M-0548,Nairobi,School Fees,Salaried,115000,10.0,24,2025-10-10,135600,Active,12200
+L-01094,M-0172,Nakuru,School Fees,Self-employed,167000,10.8,18,2025-10-10,83400,Active,22400
+L-01095,M-0233,Nairobi,School Fees,Farmer,147000,10.7,24,2025-10-11,24400,Active,15900
+L-01096,M-0154,Nairobi,School Fees,Farmer,78000,9.4,18,2025-10-11,20300,Active,10600
+L-01097,M-0648,Mombasa,Business,Farmer,677000,14.9,24,2025-10-12,24700,Active,75000
+L-01098,M-0566,Nairobi,Business,Self-employed,658000,14.6,36,2025-10-12,27500,Active,45000
+L-01099,M-0402,Kisumu,Business,Self-employed,415000,15.2,12,2025-10-12,21400,Defaulted,72200
+L-01100,M-0616,Kisumu,Development,Self-employed,367000,12.8,48,2025-10-12,61400,Active,17000
+L-01101,M-0288,Nairobi,Development,Self-employed,1359000,13.4,60,2025-10-13,26400,Active,59500
+L-01102,M-0172,Mombasa,School Fees,Salaried,221000,9.9,12,2025-10-13,94600,Active,40400
+L-01103,M-0295,Eldoret,Emergency,Farmer,47000,15.8,6,2025-10-14,15400,Active,18900
+L-01104,M-0614,Nairobi,School Fees,Salaried,149000,9.4,18,2025-10-15,99300,Defaulted,77200
+L-01105,M-0621,Kisumu,Development,Self-employed,1276000,13.5,48,2025-10-19,90200,Active,61600
+L-01106,M-0762,Nairobi,Emergency,Farmer,50000,14.9,12,2025-10-19,26500,Active,9200
+L-01107,M-0020,Kisumu,Emergency,Salaried,22000,16.1,6,2025-10-20,55200,Active,8300
+L-01108,M-0174,Eldoret,Emergency,Salaried,29000,15.2,9,2025-10-21,69300,Active,7500
+L-01109,M-0127,Mombasa,Emergency,Salaried,62000,17.4,6,2025-10-23,90500,Active,20600
+L-01110,M-0798,Eldoret,Business,Salaried,192000,14.0,24,2025-10-24,134700,Active,17500
+L-01111,M-0152,Eldoret,Emergency,Farmer,65000,16.9,6,2025-10-24,28300,Active,24100
+L-01112,M-0441,Nakuru,Business,Self-employed,371000,12.4,36,2025-10-24,80900,Active,23100
+L-01113,M-0215,Eldoret,Emergency,Self-employed,76000,17.1,12,2025-10-25,35700,Active,13800
+L-01114,M-0273,Kisumu,Development,Self-employed,796000,11.5,48,2025-10-25,85700,Active,39400
+L-01115,M-0604,Mombasa,Business,Salaried,473000,13.3,12,2025-10-26,93300,Active,81500
+L-01116,M-0203,Kisumu,School Fees,Salaried,203000,9.2,12,2025-10-26,55800,Defaulted,64100
+L-01117,M-0352,Mombasa,Development,Farmer,1078000,13.8,60,2025-10-28,38700,Active,45800
+L-01118,M-0354,Nairobi,Development,Salaried,259000,13.6,48,2025-10-28,143800,Active,11800
+L-01119,M-0250,Nairobi,Emergency,Farmer,70000,14.3,9,2025-10-28,64300,Active,13400
+L-01120,M-0465,Eldoret,Development,Self-employed,860000,11.2,48,2025-10-30,76600,Active,35700
+L-01121,M-0437,Kisumu,School Fees,Self-employed,160000,8.6,12,2025-10-30,43700,Active,23400
+L-01122,M-0086,Mombasa,Business,Salaried,228000,15.8,36,2025-10-31,39000,Active,12800
+L-01123,M-0580,Nakuru,Emergency,Self-employed,76000,15.8,9,2025-11-01,44000,Active,14700
+L-01124,M-0443,Kisumu,Development,Salaried,597000,11.4,60,2025-11-01,151600,Defaulted,245500
+L-01125,M-0147,Nakuru,Development,Self-employed,1171000,12.1,48,2025-11-01,86000,Active,51000
+L-01126,M-0630,Eldoret,School Fees,Salaried,235000,9.9,18,2025-11-02,51900,Active,20900
+L-01127,M-0751,Kisumu,Development,Salaried,1054000,11.7,36,2025-11-02,46600,Defaulted,286200
+L-01128,M-0063,Nairobi,Emergency,Salaried,59000,14.6,12,2025-11-02,157700,Active,8300
+L-01129,M-0149,Mombasa,Emergency,Self-employed,39000,14.7,9,2025-11-03,35800,Active,7400
+L-01130,M-0338,Nakuru,Business,Salaried,900000,12.2,12,2025-11-04,120500,Active,135300
+L-01131,M-0137,Nairobi,Emergency,Salaried,23000,14.3,12,2025-11-06,107500,Active,3300
+L-01132,M-0365,Nairobi,Emergency,Salaried,36000,17.1,6,2025-11-07,85300,Active,9200
+L-01133,M-0169,Kisumu,Business,Salaried,561000,12.4,36,2025-11-08,71700,Defaulted,237200
+L-01134,M-0226,Mombasa,School Fees,Self-employed,61000,9.7,18,2025-11-08,108400,Active,5600
+L-01135,M-0010,Mombasa,Emergency,Salaried,17000,16.4,12,2025-11-08,81500,Active,2300
+L-01136,M-0288,Nairobi,Development,Salaried,571000,13.1,36,2025-11-10,148700,Active,28400
+L-01137,M-0072,Kisumu,Development,Self-employed,1174000,12.1,60,2025-11-11,55300,Active,56800
+L-01138,M-0060,Mombasa,School Fees,Salaried,239000,10.9,24,2025-11-13,89200,Active,13800
+L-01139,M-0707,Nakuru,Development,Farmer,515000,12.2,48,2025-11-13,23400,Active,21100
+L-01140,M-0499,Eldoret,School Fees,Farmer,187000,8.4,12,2025-11-14,44100,Active,24400
+L-01141,M-0604,Nairobi,Emergency,Farmer,27000,14.3,12,2025-11-14,34600,Active,3400
+L-01142,M-0080,Eldoret,Emergency,Salaried,69000,15.5,6,2025-11-15,120900,Active,14500
+L-01143,M-0189,Kisumu,Emergency,Self-employed,69000,17.0,12,2025-11-15,48000,Defaulted,22100
+L-01144,M-0074,Kisumu,Business,Self-employed,789000,15.5,12,2025-11-18,115500,Active,80900
+L-01145,M-0534,Nakuru,Development,Salaried,266000,13.9,60,2025-11-19,88300,Active,11900
+L-01146,M-0668,Nakuru,Emergency,Salaried,59000,16.1,12,2025-11-19,93700,Active,6100
+L-01147,M-0672,Eldoret,Business,Farmer,149000,15.3,12,2025-11-21,28100,Active,13800
+L-01148,M-0769,Nairobi,Emergency,Self-employed,21000,16.7,12,2025-11-22,84100,Active,2100
+L-01149,M-0661,Nairobi,School Fees,Self-employed,224000,9.4,18,2025-11-25,28100,Active,13400
+L-01150,M-0424,Nairobi,School Fees,Salaried,155000,9.0,12,2025-11-25,96300,Active,14500
+L-01151,M-0023,Nakuru,Emergency,Farmer,27000,17.4,9,2025-11-26,49300,Active,3100
+L-01152,M-0685,Kisumu,School Fees,Farmer,101000,8.9,12,2025-11-27,26500,Defaulted,54400
+L-01153,M-0776,Nairobi,Development,Farmer,1322000,12.3,36,2025-11-27,22400,Active,64400
+L-01154,M-0469,Nairobi,Emergency,Salaried,45000,14.8,9,2025-11-28,57900,Active,4800
+L-01155,M-0199,Eldoret,Development,Salaried,1110000,13.3,48,2025-11-29,61000,Active,48500
+L-01156,M-0176,Nairobi,Business,Salaried,421000,15.9,24,2025-11-29,64100,Active,20700
+L-01157,M-0638,Kisumu,School Fees,Self-employed,42000,10.3,12,2025-12-02,137300,Defaulted,22300
+L-01158,M-0637,Nairobi,Development,Salaried,727000,12.6,48,2025-12-04,142700,Active,32300
+L-01159,M-0338,Nakuru,School Fees,Farmer,151000,9.8,12,2025-12-05,50300,Active,10800
+L-01160,M-0628,Eldoret,Business,Salaried,176000,13.1,36,2025-12-06,44500,Active,8800
+L-01161,M-0423,Kisumu,School Fees,Farmer,201000,8.1,12,2025-12-06,28400,Active,11200
+L-01162,M-0040,Eldoret,Emergency,Farmer,62000,14.7,9,2025-12-07,28000,Active,4900
+L-01163,M-0227,Mombasa,Business,Farmer,755000,13.6,24,2025-12-07,14700,Active,33000
+L-01164,M-0330,Nairobi,Development,Farmer,519000,11.1,48,2025-12-07,61400,Active,21400
+L-01165,M-0665,Nakuru,Business,Salaried,468000,13.1,24,2025-12-07,40700,Defaulted,255900
+L-01166,M-0650,Eldoret,Development,Self-employed,228000,12.1,36,2025-12-08,24000,Defaulted,80000
+L-01167,M-0182,Nairobi,School Fees,Salaried,148000,10.8,18,2025-12-08,153800,Active,6400
+L-01168,M-0472,Kisumu,Business,Self-employed,84000,12.2,24,2025-12-09,109800,Active,3800
+L-01169,M-0691,Nairobi,Emergency,Self-employed,16000,16.8,6,2025-12-10,113200,Active,1700
+L-01170,M-0062,Kisumu,Emergency,Farmer,57000,17.6,6,2025-12-10,60100,Active,5900
+L-01171,M-0253,Nakuru,Development,Self-employed,311000,12.5,48,2025-12-11,51300,Active,15100
+L-01172,M-0183,Eldoret,Business,Salaried,183000,14.2,36,2025-12-12,150700,Active,8400
+L-01173,M-0049,Mombasa,Business,Salaried,555000,14.9,24,2025-12-13,76600,Active,22700
+L-01174,M-0592,Kisumu,Development,Salaried,263000,11.9,60,2025-12-13,72800,Active,11400
+L-01175,M-0322,Nakuru,Development,Farmer,709000,13.1,36,2025-12-14,31600,Active,33500
+L-01176,M-0450,Mombasa,Emergency,Farmer,46000,16.0,12,2025-12-14,17400,Active,1900
+L-01177,M-0286,Nakuru,Development,Self-employed,1161000,12.8,60,2025-12-14,54800,Active,50600
+L-01178,M-0273,Nakuru,Emergency,Self-employed,70000,15.7,6,2025-12-14,26900,Active,5300
+L-01179,M-0669,Kisumu,Business,Self-employed,574000,15.9,24,2025-12-15,78200,Active,23200
+L-01180,M-0504,Nairobi,Development,Salaried,1021000,12.8,60,2025-12-15,98100,Active,47200
+L-01181,M-0452,Eldoret,Development,Farmer,716000,13.0,60,2025-12-16,31300,Active,33100
+L-01182,M-0655,Eldoret,Development,Farmer,528000,11.6,60,2025-12-17,48900,Active,21200
+L-01183,M-0667,Mombasa,Emergency,Farmer,28000,17.3,9,2025-12-18,45600,Active,1400
+L-01184,M-0287,Nakuru,Business,Salaried,513000,13.6,24,2025-12-19,52200,Active,23200
+L-01185,M-0105,Nakuru,School Fees,Self-employed,230000,9.2,12,2025-12-19,86100,Active,11200
+L-01186,M-0552,Nairobi,Business,Self-employed,594000,13.0,12,2025-12-19,20600,Active,29200
+L-01187,M-0368,Nairobi,Business,Farmer,510000,15.7,36,2025-12-19,54300,Active,23800
+L-01188,M-0194,Nairobi,Development,Salaried,989000,12.6,36,2025-12-19,108200,Active,45100
+L-01189,M-0330,Eldoret,School Fees,Salaried,169000,9.1,12,2025-12-20,102100,Active,7700
+L-01190,M-0526,Nairobi,Business,Self-employed,466000,12.4,24,2025-12-20,107200,Active,22700
+L-01191,M-0333,Eldoret,Business,Self-employed,129000,16.0,12,2025-12-21,108100,Active,5500
+L-01192,M-0241,Nakuru,Development,Salaried,757000,12.0,36,2025-12-21,137000,Active,36000
+L-01193,M-0303,Kisumu,School Fees,Salaried,177000,8.8,24,2025-12-22,129800,Defaulted,50300
+L-01194,M-0703,Nakuru,Development,Self-employed,502000,12.0,36,2025-12-23,120900,Active,24400
+L-01195,M-0086,Nairobi,School Fees,Salaried,80000,8.9,12,2025-12-24,85100,Active,3300
+L-01196,M-0456,Nakuru,Development,Self-employed,319000,11.8,48,2025-12-28,102300,Active,15000
+L-01197,M-0045,Nakuru,School Fees,Salaried,101000,8.2,24,2025-12-29,103300,Active,4400
+L-01198,M-0298,Nairobi,Business,Self-employed,735000,15.9,24,2025-12-30,129400,Active,35200
+L-01199,M-0222,Nairobi,Emergency,Self-employed,47000,15.5,6,2025-12-30,68500,Active,2000
+L-01200,M-0143,Nairobi,Emergency,Salaried,21000,16.5,6,2025-12-30,78200,Active,900

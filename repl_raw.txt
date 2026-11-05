@@ -1,0 +1,716 @@
+def readfile(path, show=False):
+    try:
+        full = resolve(path)
+    except PathJailError as e:
+        print(f"❌ {e}")
+        return None
+    if not os.path.exists(full):
+        print(f"❌ File not found: {full}")
+        return None
+    try:
+        with open(full, "r", encoding="utf-8", errors="ignore") as f:
+            content = f.read()
+        if show:
+            print(content[:3000])
+        return content
+    except Exception as e:
+        print(f"❌ Failed to read file: {e}")
+        return None
+
+
+def load(path, clean=False):
+    cleaned = clean_input_path(path)
+    if cleaned.lower().endswith(TEXT_EXTS):
+        content = readfile(cleaned)
+        if content:
+            print(content[:1500])
+            print("\n💡 Suggestion: type 'clean' to process this text file.")
+        return
+    try:
+        full = resolve(cleaned)
+    except PathJailError as e:
+        print(f"❌ {e}")
+        return
+    if not os.path.exists(full):
+        print(f"❌ File not found: {full}")
+        return
+    log = []
+    try:
+        d = robust_read(full, log, S.skip_rows, S.sheet_name)
+        raw_rows = len(d)
+        d = to_numeric_cols(d, log, soft=clean)
+        if clean:
+            for _ in range(3):
+                n_log = len(log)
+                d = smart_clean(d, log)
+                d = to_numeric_cols(d, log, soft=True)
+                if len(log) == n_log:
+                    break
+            log[:] = list(dict.fromkeys(log))                 # repeated passes must not repeat the same message
+        d.attrs["typed"] = True
+        snap()
+        S.df = d
+    except Exception as e:
+        print(f"❌ Load failed: {e}")
+        return
+    if clean:
+        print(f"🧼 Cleaned: {raw_rows} rows in, {len(S.df)} out, {len(S.df.columns)} columns.")
+    else:
+        print(f"📊 Loaded dataset: {len(S.df)} rows x {len(S.df.columns)} columns")
+    for line in log:
+        print("   •", line)
+    show_overview()
+    if clean:
+        print_quality(S.df, brief=True)
+        print("\n💡 Next: 'insights' for findings, or just ask a question.")
+    else:
+        print("\n💡 'quality' lists data problems, 'autoclean' fixes them, 'insights' finds patterns.")
+
+
+def dclean(path):
+    load(path, clean=True)
+
+
+def autoclean():
+    """Clean the dataset that is already loaded."""
+    if not need_df():
+        return
+    snap()
+    log = []
+    before = len(S.df)
+    d = to_numeric_cols(S.df.copy(), log, soft=True)
+    d = smart_clean(d, log)
+    d.attrs["typed"] = True
+    S.df = d
+    print(f"🧼 Cleaned: {before} rows in, {len(S.df)} out.")
+    for line in log:
+        print("   •", line)
+    if not log:
+        print("   Nothing to fix.")
+    print_quality(S.df, brief=True)
+
+
+# ================================================================ asking questions
+AGG = {"average": "mean", "avg": "mean", "mean": "mean", "total": "sum", "sum": "sum",
+       "max": "max", "maximum": "max", "highest": "max", "min": "min", "minimum": "min",
+       "lowest": "min", "median": "median"}
+
+
+def _find_value_col(text):
+    """Find a categorical column that contains `text` as one of its values."""
+    t = text.strip().lower()
+    for c in S.df.columns:
+        if _is_text(S.df[c]) and S.df[c].nunique() <= 200:
+            for v in S.df[c].dropna().unique():
+                if str(v).lower() == t:
+                    return c, v
+    return None, None
+
+
+_OP_ALIAS = {"is": "==", "=": "==", "==": "==", "is not": "!=", "!=": "!=", "above": ">", "over": ">",
+             "greater than": ">", ">": ">", "below": "<", "under": "<", "less than": "<", "<": "<",
+             ">=": ">=", "<=": "<=", "contains": "contains"}
+_NULLWORDS = {"null", "nan", "none", "missing", "empty", "blank", "na", "n/a"}
+_OPS_RE = r"(is not|is|==|=|!=|>=|<=|>|<|above|below|over|under|greater than|less than|contains)"
+
+
+def _row_filter(col, op, val):
+    """Boolean mask for 'where <col> <op> <val>'; None if it cannot be applied. 'null' means missing."""
+    s = S.df[col]
+    o = _OP_ALIAS[op.lower()]
+    if val.lower() in _NULLWORDS:
+        return s.isna() if o == "==" else s.notna() if o == "!=" else None
+    if o == "contains":
+        return s.astype(str).str.contains(re.escape(val), case=False, na=False)
+    cmp_ops = {"==": lambda a, b: a == b, "!=": lambda a, b: a != b, ">": lambda a, b: a > b,
+               "<": lambda a, b: a < b, ">=": lambda a, b: a >= b, "<=": lambda a, b: a <= b}
+    if is_num(s):
+        x = parse_num(val)
+        return None if np.isnan(x) else cmp_ops[o](s, x)
+    if pd.api.types.is_datetime64_any_dtype(s):
+        t = pd.to_datetime(val, errors="coerce")
+        return None if pd.isna(t) else cmp_ops[o](s, t)
+    low, v = s.astype(str).str.lower(), val.lower()
+    if o == "==":
+        return low == v
+    if o == "!=":
+        return (low != v) & s.notna()
+    return None
+
+
+def quick_answer(q):
+    """Rule-based answers for the common analyst questions (no LLM needed). True if handled."""
+    q = q.strip().rstrip("?.! ")
+    if _group_count(q):
+        return True
+    if _compare(q):
+        return True
+    if _rate_share(q):
+        return True
+    # 'show rows where price is null' / 'count rows where rating > 8' are FILTERS, not a missing-value summary
+    counting = re.match(r"^(?:how many|count)\b", q, re.I)
+    if counting:
+        body = re.sub(r"^(?:how many|count)\s+(?:\w+\s+)?(?:rows\s+)?", "", q, flags=re.I)
+    else:
+        body = re.sub(r"^(?:(?:show|list|find|get|display)\s+(?:me\s+)?)?(?:all\s+)?(?:the\s+)?(?:\w+\s+)?"
+                      r"(?=(?:where|with|whose)\b)", "", q, flags=re.I)
+    mm = re.match(r"^(?:where|with|whose)\s+(.+)$", body, re.I)
+    if mm and re.search(r"\s(?:and|or)\s", mm.group(1), re.I):
+        mask = _multi_filter(mm.group(1))
+        if mask is None:
+            return False
+        if counting:
+            set_last(pd.DataFrame({"matching_rows": [int(mask.sum())], "total_rows": [len(S.df)]}))
+        else:
+            print(f"{int(mask.sum())} of {len(S.df)} rows match")
+            set_last(S.df[mask].reset_index(drop=True))
+        return True
+    mw = re.match(rf"^(?:where|with|whose)\s+(.+?)\s+{_OPS_RE}\s+(.+)$", body, re.I)
+    if mw:
+        col = find_col(mw.group(1))
+        mask = _row_filter(col, mw.group(2), mw.group(3).strip().strip("'\"")) if col else None
+        if mask is not None:
+            if counting:
+                set_last(pd.DataFrame({"matching_rows": [int(mask.sum())], "total_rows": [len(S.df)]}))
+            else:
+                print(f"{int(mask.sum())} of {len(S.df)} rows match")
+                set_last(S.df[mask].reset_index(drop=True))
+            return True
+    m = re.match(r"^(average|avg|mean|total|sum|max|maximum|highest|min|minimum|lowest|median)\s+"
+                 r"(?:of\s+)?(.+?)\s+(?:by|per|for each|grouped by)\s+(.+)$", q, re.I)
+    if m:
+        x, g = find_col(m.group(2)), find_col(m.group(3))
+        if x and g and is_num(S.df[x]):
+            fn = AGG[m.group(1).lower()]
+            res = S.df.groupby(g)[x].agg(fn).reset_index().sort_values(x, ascending=False)
+            set_last(res.reset_index(drop=True))
+            return True
+    m = re.match(r"^how many\s+(.+?)\s+(?:items|rows|records|products|entries)?\s*(?:per|by)\s+(.+)$", q, re.I)
+    if m:
+        col, val = _find_value_col(m.group(1))
+        g = find_col(m.group(2))
+        if col and g:
+            res = S.df[S.df[col] == val].groupby(g).size().reset_index(name="count")
+            set_last(res.sort_values("count", ascending=False).reset_index(drop=True))
+            return True
+    m = re.match(r"^(?:count|number of rows|rows|how many rows|how many)\s*(?:of\s+)?(?:by|per)\s+(.+)$", q, re.I)
+    if m:
+        g = find_col(m.group(1))
+        if g:
+            set_last(S.df[g].value_counts(dropna=False).rename_axis(g).reset_index(name="count"))
+            return True
+    m = re.match(r"^(?:top|most common)\s+(\d+)?\s*(.+)$", q, re.I)
+    if m:
+        g = find_col(m.group(2))
+        if g:
+            k = int(m.group(1) or 10)
+            set_last(S.df[g].value_counts().head(k).rename_axis(g).reset_index(name="count"))
+            return True
+    m = re.match(r"^(?:how many|count)\s+(?:rows\s+)?(?:have|with|has)?\s*(?:a\s+|an\s+)?"
+                 r"(?:null|missing|empty|blank)\s+(.+)$", q, re.I)
+    if m:
+        c = find_col(m.group(1))
+        if c:
+            k = int(S.df[c].isna().sum())
+            set_last(pd.DataFrame({"column": [c], "missing": [k], "percent": [round(100 * k / max(len(S.df), 1), 1)]}))
+            return True
+    if re.match(r"^(?:missing|nulls?|missing values|show missing)$", q, re.I):
+        t = S.df.isna().sum().rename("missing").reset_index().rename(columns={"index": "column"})
+        t["percent"] = (100 * t["missing"] / max(len(S.df), 1)).round(1)
+        set_last(t.sort_values("missing", ascending=False).reset_index(drop=True))
+        return True
+    m = re.match(r"^(?:unique|distinct)\s+(.+)$", q, re.I)
+    if m:
+        c = find_col(m.group(1))
+        if c:
+            set_last(pd.DataFrame({c: S.df[c].dropna().unique()[:100]}))
+            return True
+    m = re.match(r"^(?:correlation|corr)\s+(?:between\s+)?(.+?)\s+(?:and|vs|with)\s+(.+)$", q, re.I)
+    if m:
+        a, b = find_col(m.group(1)), find_col(m.group(2))
+        if a and b and is_num(S.df[a]) and is_num(S.df[b]):
+            t = S.df[[a, b]].dropna()
+            set_last(pd.DataFrame({"pair": [f"{a} vs {b}"], "r": [round(t[a].corr(t[b]), 3)], "n": [len(t)]}))
+            return True
+    m = re.match(r"^(?:describe|summary|stats|statistics)\s+(.+)$", q, re.I)
+    if m:
+        c = find_col(m.group(1))
+        if c:
+            set_last(S.df[c].describe())
+            return True
+    if re.match(r"^how many rows$|^(?:row count|size|shape)$", q, re.I):
+        set_last(pd.DataFrame({"rows": [len(S.df)], "columns": [len(S.df.columns)]}))
+        return True
+    return False
+
+
+_SMALL_NUMS = {w: float(i) for i, w in enumerate("zero one two three four five six seven eight nine ten".split())}
+_GROUP_COUNT_RE = re.compile(r"^how many\s+(.+?)\s+(?:have|has|had|with)\s+(more than|over|above|at least|less than|fewer than|under|below|exactly)\s+"
+                             r"(\d+(?:\.\d+)?|zero|one|two|three|four|five|six|seven|eight|nine|ten)\b", re.I)
+_GC_OPS = {"more than": lambda a, b: a > b, "over": lambda a, b: a > b, "above": lambda a, b: a > b,
+           "at least": lambda a, b: a >= b, "less than": lambda a, b: a < b, "fewer than": lambda a, b: a < b,
+           "under": lambda a, b: a < b, "below": lambda a, b: a < b, "exactly": lambda a, b: a == b}
+
+
+def _entity_col(text):
+    """'members' -> member_id, 'customers' -> customer, 'companies' -> company_id; numeric IDs are allowed."""
+    t = text.strip()
+    sing = t[:-3] + "y" if t.lower().endswith("ies") else re.sub(r"s$", "", t, flags=re.I)
+    for cand in (t, sing, f"{sing} id", f"{sing} code", f"{sing} number"):
+        c = _strict_col(cand)
+        if c and (not is_num(S.df[c]) or is_id_col(c)):
+            return c
+    return None
+
+
+def _group_count(q):
+    """'how many farmers have more than 5 deliveries' -> number of distinct farmers (not rows)."""
+    m = _GROUP_COUNT_RE.match(q)
+    if not m:
+        return False
+    col = _entity_col(m.group(1))
+    if not col:
+        return False
+    counts = S.df[col].value_counts()
+    lim = m.group(3).lower()
+    lim = _SMALL_NUMS[lim] if lim in _SMALL_NUMS else float(lim)
+    n = int(_GC_OPS[m.group(2).lower()](counts, lim).sum())
+    set_last(pd.DataFrame({"result": [n]}))
+    return True
+
+
+_COMPARE_RE = re.compile(r"^compare\s+(average|avg|mean|total|sum|max|maximum|min|minimum|median)\s+(?:of\s+)?(.+?)\s+"
+                         r"(?:between|for|of)\s+(.+?)\s+(?:and|vs\.?|versus)\s+(.+)$", re.I)
+
+
+def _compare(q):
+    """'compare average price between Paid and Unpaid' -> one row per group, with median and row count."""
+    m = _COMPARE_RE.match(q)
+    if not m:
+        return False
+    x = find_col(m.group(2))
+    if not x or not is_num(S.df[x]):
+        return False
+    ca, va = _find_value_col(m.group(3))
+    cb, vb = _find_value_col(m.group(4))
+    if not ca or ca != cb:
+        return False
+    word = m.group(1).lower()
+    g = S.df[S.df[ca].isin([va, vb])].groupby(ca)[x]
+    res = pd.DataFrame({word: g.agg(AGG[word])})
+    if AGG[word] == "mean":
+        res["median"] = g.median()
+    res["values"] = g.count()
+    set_last(res.reset_index())
+    return True
+
+
+_COND_RE = re.compile(rf"^(.+?)\s+{_OPS_RE}\s+(.+)$", re.I)
+
+
+def _multi_filter(text):
+    """Mask for 'a is X and b > 5' / 'region is A or B'. None when it cannot be read safely."""
+    pieces = re.split(r"\s+(and|or)\s+", text.strip(), flags=re.I)
+    mask, join, last = None, None, None
+    for i, piece in enumerate(pieces):
+        if i % 2 == 1:
+            join = piece.lower()
+            continue
+        piece = piece.strip()
+        mc = _COND_RE.match(piece)
+        if mc:
+            col = find_col(mc.group(1))
+            if not col:
+                return None
+            cur = _row_filter(col, mc.group(2), mc.group(3).strip().strip("'\""))
+            last = (col, mc.group(2))
+        elif last is not None and join == "or" and _OP_ALIAS[last[1].lower()] == "==":
+            cur = _row_filter(last[0], last[1], piece.strip("'\""))
+        else:
+            return None
+        if cur is None:
+            return None
+        mask = cur if mask is None else ((mask & cur) if join == "and" else (mask | cur))
+    return mask
+
+
+def _llm_context():
+    lines = []
+    for c in S.df.columns:
+        info = f"- {c} ({S.df[c].dtype})"
+        if _is_text(S.df[c]) and 1 < S.df[c].nunique() <= 12:
+            info += " values: " + ", ".join(map(repr, S.df[c].dropna().unique()[:12]))
+        lines.append(info)
+    return "Columns:\n" + "\n".join(lines) + "\n\nSample rows:\n" + S.df.head(3).to_string()
+
+
+_RATE_W = r"(?:rate|share|proportion|percentage|ratio)"
+_RATE_RE1 = re.compile(rf"^(?:which|what)\s+(.+?)\s+(?:has|have|had|shows?|recorded|with)\s+the\s+"
+                       rf"(highest|lowest|largest|smallest|biggest|greatest|best|worst)\s+(.+?)\s+{_RATE_W}$", re.I)
+_RATE_RE2 = re.compile(rf"^(?:what\s+is\s+the\s+|show\s+(?:me\s+)?the\s+)?(.+?)\s+{_RATE_W}\s+(?:by|per|for each|across|in each)\s+(.+)$", re.I)
+
+
+def _stem(w):
+    return re.sub(r"(ed|ing|ion|s|d)$", "", w.lower().strip())
+
+
+def _find_rate_value(word, skip_col):
+    """Find the single categorical column holding a value that matches `word` ('default' -> 'Defaulted')."""
+    w = word.lower().strip()
+    if len(w) < 3:
+        return None, None
+    hits = []
+    for c in S.df.columns:
+        if c == skip_col or not _is_text(S.df[c]) or S.df[c].nunique() > 50:
+            continue
+        for v in S.df[c].dropna().unique():
+            lv = str(v).lower()
+            if lv == w or _stem(lv) == _stem(w) or (len(w) >= 4 and lv.startswith(w)):
+                hits.append((c, v))
+    return (hits[0] if len(hits) == 1 else (None, None))
+
+
+def _rate_share(q):
+    """'which branch has the highest default rate' / 'default rate by branch' -> share of rows per group, not a row count."""
+    m1, m2 = _RATE_RE1.match(q), _RATE_RE2.match(q)
+    if m1:
+        gtxt, direction, word = m1.group(1), m1.group(2).lower(), m1.group(3)
+    elif m2:
+        word, gtxt, direction = m2.group(1), m2.group(2), "highest"
+    else:
+        return False
+    g = _strict_col(gtxt)
+    if not g or (is_num(S.df[g]) and S.df[g].nunique() > 20):
+        return False
+    vc, v = _find_rate_value(word, g)
+    if vc is None:
+        return False
+    stats = (S.df[vc] == v).groupby(S.df[g]).agg(["mean", "sum", "count"])
+    out = pd.DataFrame({g: stats.index, f"{v}_rate_pct": (stats["mean"] * 100).round(2).to_numpy(),
+                        f"{v}_rows": stats["sum"].astype(int).to_numpy(), "total_rows": stats["count"].to_numpy()})
+    out = out.sort_values(f"{v}_rate_pct", ascending=direction in ("lowest", "smallest")).reset_index(drop=True)
+    set_last(out)
+    if out["total_rows"].iloc[0] < 10:
+        print(f"   note: the top group ({out[g].iloc[0]!r}) has only {int(out['total_rows'].iloc[0])} rows, so its rate is not reliable")
+    return True
+
+
+_DERIVE = {"minus": lambda a, b: a - b, "plus": lambda a, b: a + b, "times": lambda a, b: a * b,
+           "div": lambda a, b: a / b.replace(0, np.nan)}
+_OPWORD = {"minus": "minus", "less": "minus", "plus": "plus", "times": "times", "multiplied by": "times",
+           "divided by": "div", "-": "minus", "+": "plus", "*": "times", "/": "div"}
+_DERIVED_RE = re.compile(r"\b([A-Za-z_]\w*)(?:\s+(minus|less|plus|times|multiplied by|divided by)\s+|\s+([-+*/])\s+)([A-Za-z_]\w*)\b", re.I)
+
+
+def _strict_col(name):
+    n = norm(name)
+    for c in S.df.columns:
+        if norm(c) == n or norm(c).rstrip("s") == n.rstrip("s"):
+            return c
+    return None
+
+
+def _inject_derived(q):
+    """'(amount minus repaid)' -> a temporary column 'amount_minus_repaid' the model can use in one simple step."""
+    added = []
+
+    def repl(m):
+        a, word, sym, b = m.group(1), m.group(2), m.group(3), m.group(4)
+        ca, cb = _strict_col(a), _strict_col(b)
+        if not ca or not cb or ca == cb or not is_num(S.df[ca]) or not is_num(S.df[cb]):
+            return m.group(0)
+        op = _OPWORD[(word or sym).lower()]
+        name = f"{ca}_{op}_{cb}"
+        if name not in S.df.columns:
+            S.df[name] = _DERIVE[op](S.df[ca].astype(float), S.df[cb].astype(float))
+            added.append(name)
+        return name
+    return _DERIVED_RE.sub(repl, q), added
+
+
+def _implausible(res, q):
+    """Return a reason when a model answer cannot be right, so the model gets another try."""
+    ql = q.lower()
+    if isinstance(res, (pd.Series, pd.DataFrame)):
+        if res.size >= 4 and float(res.isna().to_numpy().mean()) > 0.3:
+            return ("most of the result is NaN, so columns or groups were not aligned; compute on one DataFrame "
+                    "so rows line up, then aggregate")
+        listing = re.search(r"\b(by|per|each|every|top|bottom|list|show|rows|all)\b", ql)
+        if len(res) > 50 and re.search(r"\b(total|sum|average|mean|how many|count|highest|lowest|maximum|minimum)\b", ql) and not listing:
+            return f"the question asks for one number or name but the result has {len(res)} rows; aggregate it"
+        return None
+    try:
+        v = float(res)
+    except (TypeError, ValueError):
+        return None
+    if np.isnan(v):
+        return "the result is NaN; filter or aggregate the right column"
+    if v < 0 and re.match(r"^(how many|count|number of)\b", ql):
+        return "a count cannot be negative; use value_counts, nunique or len"
+    return None
+
+
+def ask(q):
+    if not need_df():
+        return
+    q2, added = _inject_derived(q)
+    try:
+        _ask_core(q2)
+    finally:
+        S.df.drop(columns=added, errors="ignore", inplace=True)
+
+
+def _ask_core(q):
+    if not need_df():
+        return
+    if quick_answer(q):
+        return
+    system = ("You write pandas code. A DataFrame named df already exists; pd and np are imported. "
+              "Use the exact column names given. Store the final answer in a variable named result "
+              "(a DataFrame, Series or value). Do not import anything, read files or print. "
+              "When asked how many of something (customers, products), count distinct values, not rows. "
+              "When asked which or what is the top, return the name, not the count. "
+              "If a derived column such as a_minus_b or a_div_b is listed in Columns, use it directly. "
+              "When combining columns, work on one DataFrame so rows stay aligned; never subtract or divide two "
+              "separately filtered columns. A rate is a share of rows within each group, not a count. "
+              "Return only one python code block.\n"
+              "Task: average price by category\n"
+              "result = df.groupby('category')['price'].mean().reset_index()\n"
+              "Task: rows where status is Out of Stock\n"
+              "result = df[df['status'] == 'Out of Stock']\n"
+              "Task: top 5 suppliers by total quantity\n"
+              "result = df.groupby('supplier')['quantity'].sum().nlargest(5).reset_index()\n"
+              "Task: how many missing values in each column\n"
+              "result = df.isna().sum().reset_index(name='missing')\n"
+              "Task: monthly total of sales\n"
+              "result = df.groupby(df['date'].dt.to_period('M'))['sales'].sum().reset_index()\n"
+              "Task: how many products have more than 3 orders\n"
+              "result = int((df['product'].value_counts() > 3).sum())\n"
+              "Task: what is the third most common supplier\n"
+              "result = df['supplier'].value_counts().index[2]\n"
+              "Task: which product has the highest total cost (quantity times unit_price)\n"
+              "result = (df['quantity'] * df['unit_price']).groupby(df['product']).sum().idxmax()\n"
+              "Task: which supplier made the largest single order (quantity)\n"
+              "result = df.loc[df['quantity'].idxmax(), 'supplier']\n"
+              "Task: total of price_minus_cost for Open orders\n"
+              "result = df[df['status'] == 'Open']['price_minus_cost'].sum()\n"
+              "Task: which category has the highest average cost_div_price\n"
+              "result = df.groupby('category')['cost_div_price'].mean().idxmax()\n"
+              "Task: which region has the highest cancel rate\n"
+              "result = (df['status'] == 'Cancelled').groupby(df['region']).mean().idxmax()\n"
+              "Task: among Paid orders which region has the largest total revenue\n"
+              "result = df[df['status'] == 'Paid'].groupby('region')['revenue'].sum().idxmax()\n"
+              "Task: average score of Paid orders\n"
+              "result = df[df['status'] == 'Paid']['score'].mean()\n")
+    prompt = f"{_llm_context()}\n\nTask: {q}"
+    err = None
+    for attempt in range(3):
+        msg = prompt if err is None else f"{prompt}\n\nYour previous code failed with: {err}\nFix it."
+        code = extract_code(chat(CODE_MODEL, system, msg))
+        if not code:
+            return
+        code = re.sub(r"(?m)^\s*(?:import|from)\s+.*$", "", code)
+        ok, problems = safe_code(code)
+        if not ok:
+            err = "blocked: " + "; ".join(problems)
+            continue
+        try:
+            ns = run_sandboxed(code, {"df": S.df.copy(), "pd": pd, "np": np})
+            if "result" not in ns:
+                err = "no variable named result was created"
+                continue
+            bad = _implausible(ns["result"], q)
+            if bad:
+                err = bad
+                continue
+            set_last(ns["result"])
+            print("   code used: " + " ; ".join(ln.strip() for ln in code.splitlines() if ln.strip()))
+            return
+        except Exception as e:
+            err = f"{type(e).__name__}: {e}"
+    print(f"❌ Could not answer that after 3 tries ({err}). Try rephrasing, or use: sql <query>")
+
+
+_SQL_SYSTEM = ("You write DuckDB SQL. The table is named df. Use the exact column names given and wrap any "
+               "name containing spaces in double quotes. Output one SELECT query only, no explanation.\n"
+               "Task: average price by category\n"
+               "SELECT category, AVG(price) AS avg_price FROM df GROUP BY category ORDER BY avg_price DESC\n"
+               "Task: how many rows per status\n"
+               "SELECT status, COUNT(*) AS n FROM df GROUP BY status ORDER BY n DESC\n"
+               "Task: top 5 suppliers by total quantity\n"
+               "SELECT supplier, SUM(quantity) AS total FROM df GROUP BY supplier ORDER BY total DESC LIMIT 5\n"
+               "Task: rows where rating is above 8\n"
+               "SELECT * FROM df WHERE rating > 8\n"
+               "Task: monthly total of sales\n"
+               "SELECT strftime(order_date, '%Y-%m') AS month, SUM(sales) AS total FROM df GROUP BY month ORDER BY month\n")
+
+
+def sql(arg):
+    if not need_df():
+        return
+    try:
+        import duckdb
+    except ImportError:
+        print("❌ duckdb is not installed. Run: pip install duckdb")
+        return
+    q = arg.strip()
+    con = duckdb.connect()
+    con.register("df", S.df)
+    if re.match(r"(?is)^(select|with|from)\b", q):
+        try:
+            S.last = con.execute(q).df()
+            print(S.last.head(20).to_string())
+        except Exception as e:
+            print(f"❌ SQL error: {e}")
+        return
+    con.execute("SET enable_external_access=false")
+    task, err = q, None
+    for attempt in range(3):
+        msg = f"{_llm_context()}\n\nTask: {task}"
+        if err is not None:
+            msg += f"\n\nYour previous query failed with: {err}\nFix it."
+        q = extract_code(chat(CODE_MODEL, _SQL_SYSTEM, msg))
+        if not q:
+            return
+        if not re.match(r"(?is)^(select|with|from)\b", q):
+            err = "the query must start with SELECT or WITH"
+            continue
+        try:
+            S.last = con.execute(q).df()
+            print(f"SQL used: {q}")
+            print(S.last.head(20).to_string())
+            return
+        except Exception as e:
+            err = str(e).splitlines()[0]
+    print(f"❌ Could not write a working query after 3 tries ({err}). Try rephrasing, or write it yourself: sql SELECT ...")
+
+
+def plot(q):
+    if not need_df():
+        return
+    out_png = (OUT_DIR + "\\latest_plot.png").replace("\\", "/")
+    system = ("You write python code using matplotlib.plt to visualize data. "
+              "A DataFrame named df already exists; pd and np are imported. "
+              "Do NOT call plt.show(). Save with: "
+              f"plt.savefig('{out_png}', bbox_inches='tight'). "
+              "Output only one python code block, no explanation.")
+    code = extract_code(chat(CODE_MODEL, system, f"{_llm_context()}\n\nVisualization Request: {q}"))
+    if not code:
+        return
+    code = re.sub(r"(?m)^\s*(?:import|from)\s+.*$", "", code)
+    ok, problems = safe_code(code, savefig_path=out_png)
+    if not ok:
+        print(f"❌ The generated code was blocked ({'; '.join(problems)}), so I did not run it.")
+        return
+    try:
+        os.makedirs(OUT_DIR, exist_ok=True)
+        plt.close("all")
+        run_sandboxed(code, {"df": S.df.copy(), "pd": pd, "np": np, "plt": plt})
+        plt.close("all")
+        png = os.path.join(OUT_DIR, "latest_plot.png")
+        if os.path.exists(png):
+            print(f"📊 Chart saved to: {png}")
+            open_image(png)
+        else:
+            print("❌ The model's code ran but did not save a chart. Try 'viz <col> by <col>'.")
+    except Exception as e:
+        print(f"❌ Plotting failed: {e}   (try: viz <column> | viz <num> by <cat> | viz <num> vs <num>)")
+
+
+# ================================================================ editing the data
+def save(name):
+    if S.last is None:
+        print("❌ Nothing to save yet. Run a query first.")
+        return
+    if not name:
+        print("❌ Give a file name, e.g. save result.xlsx")
+        return
+    os.makedirs(OUT_DIR, exist_ok=True)
+    path = os.path.join(OUT_DIR, os.path.basename(clean_input_path(name)))
+    out = pd.DataFrame(S.last)
+    try:
+        if path.lower().endswith(".xlsx"):
+            out.to_excel(path, index=False)
+        else:
+            out.to_csv(path, index=False)
+        print("💾 Saved to", path)
+    except Exception as e:
+        print(f"❌ Save failed: {e}")
+
+
+def fill(arg):
+    """fill all | fill <col> [median|mean|mode|zero|ffill|<value>]"""
+    if not need_df():
+        return
+    toks = arg.split()
+    if not toks:
+        print("Usage: fill all | fill <column> median|mean|mode|zero|ffill|<value>")
+        return
+    snap()
+    if toks[0].lower() == "all":
+        for c in S.df.columns:
+            k = int(S.df[c].isna().sum())
+            if not k:
+                continue
+            if is_num(S.df[c]):
+                S.df[c] = S.df[c].fillna(S.df[c].median())
+                print(f"   '{c}': {k} filled with median")
+            elif _is_text(S.df[c]):
+                S.df[c] = S.df[c].fillna("Unknown")
+                print(f"   '{c}': {k} filled with 'Unknown'")
+            else:
+                print(f"   '{c}': {k} missing left as is (not inventing dates)")
+        print("⚠️  Filling hides uncertainty: results now partly rest on estimated values.")
+        return
+    c = find_col(toks[0])
+    if c is None:
+        print(f"❌ No column '{toks[0]}'.")
+        return
+    how = " ".join(toks[1:]) or ("median" if is_num(S.df[c]) else "mode")
+    k = int(S.df[c].isna().sum())
+    h = how.lower()
+    try:
+        if h == "median":
+            S.df[c] = S.df[c].fillna(S.df[c].median())
+        elif h == "mean":
+            S.df[c] = S.df[c].fillna(S.df[c].mean())
+        elif h == "mode":
+            S.df[c] = S.df[c].fillna(S.df[c].mode().iloc[0])
+        elif h == "zero":
+            S.df[c] = S.df[c].fillna(0)
+        elif h == "ffill":
+            S.df[c] = S.df[c].ffill()
+        else:
+            val = parse_num(how) if is_num(S.df[c]) else how
+            S.df[c] = S.df[c].fillna(val)
+        print(f"   '{c}': {k} missing values filled using {how}")
+    except Exception as e:
+        print(f"❌ Fill failed: {e}")
+
+
+def drop_cols(arg):
+    if not need_df():
+        return
+    cols = [find_col(x) for x in re.split(r"[,\s]+", arg.strip()) if x]
+    bad = [x for x, c in zip(re.split(r"[,\s]+", arg.strip()), cols) if c is None]
+    cols = [c for c in cols if c]
+    if bad:
+        print("❌ Unknown column(s):", ", ".join(bad))
+    if cols:
+        snap()
+        S.df = S.df.drop(columns=cols)
+        print(f"Dropped: {', '.join(cols)}")
+
+
+def dropna_rows(arg):
+    if not need_df():
+        return
+    cols = [find_col(x) for x in re.split(r"[,\s]+", arg.strip()) if x] or list(S.df.columns)
+    cols = [c for c in cols if c]
+    snap()
+    n0 = len(S.df)
+    S.df = S.df.dropna(subset=cols).reset_index(drop=True)
+    print(f"Dropped {n0 - len(S.df)} rows with missing values in: {', '.join(cols)}. {len(S.df)} rows left.")
+
+
+# ================================================================ models: predict / cluster / anomaly / forecast

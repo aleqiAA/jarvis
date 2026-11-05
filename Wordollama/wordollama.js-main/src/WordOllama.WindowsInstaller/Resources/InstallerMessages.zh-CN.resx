@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Title" xml:space="preserve"><value>WordOllama.JS 安装程序</value></data>
+  <data name="Installed" xml:space="preserve"><value>已为当前用户安装 WordOllama.JS Desktop Bridge。</value></data>
+  <data name="Removed" xml:space="preserve"><value>已移除 WordOllama.JS Desktop Bridge。</value></data>
+  <data name="RolledBack" xml:space="preserve"><value>WordOllama.JS Desktop Bridge 已回滚到保留的上一版本。</value></data>
+  <data name="CertificateTrustPrompt" xml:space="preserve"><value>是否在当前用户证书库中信任以下 WordOllama.JS HTTPS 服务器证书？
+
+用途：仅用于保护本机 Desktop Bridge 连接
+名称：localhost、127.0.0.1 和 ::1
+SHA-256 指纹：{0}
+有效期至：{1:g}
+
+该证书不能签发其他证书，不会写入计算机级信任库；卸载 WordOllama.JS 时会一并移除。</value></data>
+  <data name="RestartWord" xml:space="preserve"><value>检测到 Microsoft Word 正在运行。请完全退出并重新打开 Word，以载入更新后的 WordOllama.JS 功能区。</value></data>
+  <data name="CloseWpsPrompt" xml:space="preserve"><value>检测到 WPS Office 正在运行。请先保存所有已打开的 WPS 文档。
+
+是否立即关闭 WPS 并继续安装？
+
+选择“否”将取消安装。</value></data>
+  <data name="CloseWpsFailed" xml:space="preserve"><value>无法关闭 WPS Office。请在任务管理器中结束 WPS 进程，然后重新运行安装程序。</value></data>
+  <data name="Failed" xml:space="preserve"><value>安装失败：{0}</value></data>
+  <data name="InstallPrompt" xml:space="preserve"><value>是否为当前用户安装 WordOllama.JS？
+
+版本：{0}
+安装位置：{1}
+
+安装程序将安装 Desktop Bridge，并注册 Microsoft Word 与 WPS Writer 插件；同时创建仅限当前用户、仅适用于 localhost、127.0.0.1 和 ::1 的证书，以保护本机连接。卸载时会移除该证书。
+
+选择“是”后开始安装。</value></data>
+</root>

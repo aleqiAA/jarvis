@@ -1,0 +1,28 @@
+Testing C:\Jarvis\jarvis.py
+23 checks
+
+PASS  cleaning: matatu trips (junk lines, repeated headers, footer, units, decimal commas)  (9.3s)
+PASS  cleaning: farm deliveries (placeholders 99/9999, typos, units, TOTAL row)  (5.0s)
+PASS  cleaning: sales (mixed date formats, ISO dates in a day-first column)  (3.9s)
+PASS  cleaning: clean files stay untouched (no invented problems)  (12.8s)
+PASS  rules: filters with and/or, rates, distinct counts, comparisons  (4.6s)
+PASS  rules: things that must NOT be answered by a rule (fall through to the model)  (10.7s)
+PASS  model plumbing: derived columns, retries, safety  (5.1s)
+PASS  models: predict finds an XOR pattern and names the right inputs  (240.6s)
+PASS  layouts: stacked (two-row) headers, repeated header pairs, merged Excel cells  (2.3s)
+PASS  layouts: things that must NOT be treated as stacked headers  (1.7s)
+PASS  layouts: subtotal rows (top-down and bottom-up) and sideways month/year columns  (28.0s)
+PASS  guards: units, footers and look-alike categories  (6.7s)
+PASS  real files: coffee ratings (ranges and codes must not be fused into fake numbers)  (11.2s)
+PASS  real files: Nobel winners ('UK' is not 'Ukraine'), Titanic (ticket codes stay text)  (7.9s)
+PASS  real files: Kenya water points (month-first dates, no false ID or Total warnings)  (22.7s)
+PASS  guards: values that must never be fused, merged or flagged by mistake  (0.0s)
+PASS  charts: what each column is (ID, number, category, date, yes/no, place) and what is left out  (24.3s)
+PASS  charts: every number on a chart equals what pandas says  (7.3s)
+PASS  charts: unreadable requests are made readable or refused with a reason  (30.0s)
+PASS  charts: plain-English requests are understood  (4.0s)
+PASS  charts: the key-metrics page and the pick-what-you-want page  (92.5s)
+PASS  charts: odd data never crashes (empty, one row, all empty, text only, 200 columns, huge values ...)  (30.8s)
+PASS  charts: if the new page ever fails, the old overview still appears  (12.0s)
+
+23 passed, 0 failed in 574s
