@@ -16,11 +16,20 @@ import textwrap
 import functools
 import warnings
 import unicodedata
+import sys
 from collections import Counter
 from dataclasses import dataclass, field
 from typing import List, Optional
 
 import requests
+
+# Force UTF-8 output on Windows to avoid emoji encoding errors
+if sys.platform == "win32":
+    try:
+        sys.stdout.reconfigure(encoding="utf-8")
+        sys.stderr.reconfigure(encoding="utf-8")
+    except Exception:
+        pass
 import numpy as np
 import pandas as pd
 import matplotlib
@@ -3609,7 +3618,7 @@ def _rate_share(q):
 
 
 _DERIVE = {"minus": lambda a, b: a - b, "plus": lambda a, b: a + b, "times": lambda a, b: a * b,
-           "div": lambda a, b: a / b.replace(0, np.nan)}
+           "div": lambda a, b: np.where(b == 0, np.nan, a / b)}
 _OPWORD = {"minus": "minus", "less": "minus", "plus": "plus", "times": "times", "multiplied by": "times",
            "divided by": "div", "-": "minus", "+": "plus", "*": "times", "/": "div"}
 _DERIVED_RE = re.compile(r"\b([A-Za-z_]\w*)(?:\s+(minus|less|plus|times|multiplied by|divided by)\s+|\s+([-+*/])\s+)([A-Za-z_]\w*)\b", re.I)

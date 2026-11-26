@@ -1,0 +1,115 @@
+# PyInstaller spec file for Jarvis
+# Build: pyinstaller installer/build.spec
+
+import os
+
+block_cipher = None
+
+# Collect all necessary hidden imports
+hiddenimports = [
+    'jarvis',
+    'jarvis.core.config',
+    'jarvis.core.state',
+    'jarvis.core.sandbox',
+    'jarvis.core.errors',
+    'jarvis.cleaning.parser',
+    'jarvis.cleaning.reader',
+    'jarvis.cleaning.smart_clean',
+    'jarvis.cleaning.frame',
+    'jarvis.charts.plans',
+    'jarvis.charts.dashboard',
+    'jarvis.charts.interactive',
+    'jarvis.charts.export',
+    'jarvis.models.predict',
+    'jarvis.models.cluster',
+    'jarvis.models.anomaly',
+    'jarvis.models.forecast',
+    'jarvis.queries.rules',
+    'jarvis.queries.conditions',
+    'jarvis.queries.sql_module',
+    'jarvis.ui.app',
+    'sklearn',
+    'sklearn.ensemble',
+    'sklearn.linear_model',
+    'sklearn.cluster',
+    'sklearn.decomposition',
+    'sklearn.metrics',
+    'sklearn.model_selection',
+    'sklearn.impute',
+    'sklearn.preprocessing',
+    'sklearn.pipeline',
+    'sklearn.dummy',
+    'sklearn.neural_network',
+    'sklearn.compose',
+    'sklearn.metrics._scorer',
+    'xgboost',
+    'shap',
+    'plotly',
+    'plotly.graph_objects',
+    'plotly.subplots',
+    'duckdb',
+    'pandas',
+    'numpy',
+    'matplotlib',
+    'matplotlib.backends.backend_agg',
+    'requests',
+    'bs4',
+    'markdownify',
+    'ftfy',
+    'psutil',
+    'pyarrow',
+    'nicegui',
+    'nicegui.elements',
+    'nicegui.events',
+    'nicegui.app',
+    'scipy',
+    'scipy.stats',
+    'scipy.special',
+]
+
+# Data files to include
+datas = [
+    ('jarvis_tests/data/*.csv', 'jarvis_tests/data'),
+    ('README.md', '.'),
+]
+
+a = Analysis(
+    ['src/jarvis/main.py'],
+    pathex=['src'],
+    binaries=[],
+    datas=datas,
+    hiddenimports=hiddenimports,
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=['tkinter', 'test', 'pytest', 'IPython', 'jupyter'],
+    win_no_prefer_redirects=False,
+    win_private_assemblies=False,
+    cipher=block_cipher,
+    noarchive=False,
+)
+
+pyz = PYZ(a.pure, a.zipped_data, cipher=block_cipher)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    a.binaries,
+    a.zipfiles,
+    a.datas,
+    [],
+    name='jarvis',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    runtime_tmpdir=None,
+    console=True,
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    icon='installer/jarvis.ico' if os.path.exists('installer/jarvis.ico') else None,
+)
