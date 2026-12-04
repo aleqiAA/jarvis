@@ -67,3 +67,6 @@ output/
 *.pyc
 *_raw.txt
 test_results*.txt
+
+# raw datasets - never commit
+data/
