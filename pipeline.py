@@ -90,6 +90,8 @@ def run_pipeline(
     for i, spec in enumerate(specs):
         try:
             path = J._save_spec_png(spec, f"{dataset_name}_chart_{i}", show=False)
+            if not path.endswith(".png"):
+                path = path + ".png"
             chart_paths.append(path)
         except Exception as e:
             print(f"  ⚠️ Chart {i} failed: {e}")
