@@ -148,6 +148,67 @@ def render_chart_gallery(insights: dict):
                 st.image(chart_path, caption=f"Chart {i+1}", width="stretch")
 
 
+def render_senior_insights_section(insights: dict):
+    """Render senior data engineer insights with severity badges and actions."""
+    senior = insights.get("senior_insights")
+    if not senior:
+        st.info("No senior insights available. Re-run pipeline with scikit-learn installed.")
+        return
+
+    # Summary metrics
+    total = senior.get("total_insights", 0)
+    by_sev = senior.get("by_severity", {})
+    by_cat = senior.get("by_category", {})
+
+    col1, col2, col3, col4, col5, col6 = st.columns(6)
+    col1.metric("Total", total)
+    col2.metric("Critical", by_sev.get("critical", 0))
+    col3.metric("High", by_sev.get("high", 0))
+    col4.metric("Medium", by_sev.get("medium", 0))
+    col5.metric("Low", by_sev.get("low", 0))
+    col6.metric("Info", by_sev.get("info", 0))
+
+    st.divider()
+
+    # Category tabs
+    cats = ["recommendation", "quality", "distribution", "relationship", "segment", "anomaly"]
+    cat_labels = {
+        "recommendation": ":material/lightbulb: Actions",
+        "quality": ":material/report_problem: Quality",
+        "distribution": ":material/bar_chart: Distributions",
+        "relationship": ":material/link: Relationships",
+        "segment": ":material/groups: Segments",
+        "anomaly": ":material/warning: Anomalies",
+    }
+
+    cat_tabs = st.tabs([cat_labels[c] for c in cats if by_cat.get(c, 0) > 0])
+    cat_idx = 0
+    for cat in cats:
+        if by_cat.get(cat, 0) == 0:
+            continue
+        cat_insights = [i for i in senior["insights"] if i["category"] == cat]
+        with cat_tabs[cat_idx]:
+            for ins in cat_insights:
+                sev = ins["severity"]
+                sev_colors = {
+                    "critical": "🔴",
+                    "high": "🟠",
+                    "medium": "🟡",
+                    "low": "🟢",
+                    "info": "🔵",
+                }
+                badge = f"{sev_colors.get(sev, '⚪')} **{sev.upper()}**"
+
+                with st.container(border=True):
+                    st.markdown(f"**{ins['title']}**  \n*{badge}*  \n{ins['description']}")
+                    st.caption(f"**Action:** {ins['action']}")
+
+                    # Show evidence as expandable JSON
+                    with st.expander("Evidence"):
+                        st.json(ins["evidence"])
+        cat_idx += 1
+
+
 def render_sql_editor(insights: dict):
     """SQL query editor against the dataset's SQLite DB."""
     db_path = insights.get("_db_path")
@@ -275,8 +336,9 @@ def main():
     st.divider()
 
     # Main content tabs
-    tab1, tab2, tab3, tab4 = st.tabs([
+    tab1, tab2, tab3, tab4, tab5 = st.tabs([
         ":material/insights: Insights",
+        ":material/psychology: Senior Insights",
         ":material/bar_chart: Charts",
         ":material/report_problem: Quality",
         ":material/database: Query",
@@ -286,12 +348,15 @@ def main():
         render_insights_section(insights)
 
     with tab2:
-        render_chart_gallery(insights)
+        render_senior_insights_section(insights)
 
     with tab3:
-        render_quality_section(insights)
+        render_chart_gallery(insights)
 
     with tab4:
+        render_quality_section(insights)
+
+    with tab5:
         render_sql_editor(insights)
 
 

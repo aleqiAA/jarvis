@@ -108,8 +108,13 @@ def detect_time_columns(df: pd.DataFrame) -> List[str]:
 
 
 def repair_year_column(s: pd.Series) -> pd.Series:
-    """Fix `2,015` → 2015 using parse_num logic; coerce to Int64 nullable."""
-    repaired = s.apply(lambda v: parse_num(v) if isinstance(v, str) else v)
+    """Fix `2,015` → 2015 using parse_num logic; coerce to Int64 nullable.
+    Also handles datetime columns by extracting the year."""
+    # If already datetime, extract year
+    if pd.api.types.is_datetime64_any_dtype(s):
+        repaired = s.dt.year
+    else:
+        repaired = s.apply(lambda v: parse_num(v) if isinstance(v, str) else v)
     # only keep values in reasonable year range
     repaired = repaired.where((repaired >= 1800) & (repaired <= 2100))
     return repaired.astype("Int64")

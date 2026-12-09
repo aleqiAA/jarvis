@@ -16,6 +16,7 @@ import argparse
 import contextlib
 import io
 import importlib.util
+import traceback
 from pathlib import Path
 from typing import Optional
 
@@ -39,6 +40,22 @@ J.S.chart_mode = "png"
 # ─── Import time_norm ───
 from time_norm import normalize_dataset_time, intersect_windows, TimeWindowReport
 
+# ─── Import senior insights ───
+try:
+    from senior_insights import generate_senior_insights
+    SENIOR_INSIGHTS_AVAILABLE = True
+except ImportError:
+    SENIOR_INSIGHTS_AVAILABLE = False
+    print("⚠️ senior_insights module not available (install scikit-learn for advanced insights)")
+
+# ─── Import analyst brain ───
+try:
+    from analyst_brain import run_analyst_brain
+    ANALYST_BRAIN_AVAILABLE = True
+except ImportError as e:
+    ANALYST_BRAIN_AVAILABLE = False
+    print(f"⚠️ analyst_brain module not available: {e}")
+
 
 def quiet(fn, *a, **k):
     """Suppress stdout from a function call."""
@@ -50,7 +67,11 @@ def run_pipeline(
     input_path: str,
     name: Optional[str] = None,
     out_dir: Optional[Path] = None,
-    existing_reports: Optional[list] = None
+    existing_reports: Optional[list] = None,
+    goal: Optional[str] = None,
+    target: Optional[str] = None,
+    no_llm: bool = False,
+    max_seconds: int = 60
 ):
     """Run the full pipeline on a single dataset."""
     out_dir = out_dir or (DEFAULT_OUT_ROOT / (name or Path(input_path).stem))
@@ -83,7 +104,36 @@ def run_pipeline(
     insights = J.insight_lines(df)
     quality = J.quality_lines(df)
 
-    # ── 5. CHARTS (via dashboard specs) ──
+    # ── 4b. SENIOR INSIGHTS (ML-powered deep analysis) ──
+    senior_insights = None
+    if SENIOR_INSIGHTS_AVAILABLE:
+        print("🧠 Computing senior data engineer insights...")
+        senior_insights = generate_senior_insights(df, dataset_name)
+        print(f"   Found {senior_insights['total_insights']} insights "
+              f"({senior_insights['by_severity'].get('critical', 0)} critical, "
+              f"{senior_insights['by_severity'].get('high', 0)} high, "
+              f"{senior_insights['by_severity'].get('medium', 0)} medium)")
+
+    # ── 5. ANALYZE (evidence-based ML tournament) ──
+    analysis = None
+    if ANALYST_BRAIN_AVAILABLE:
+        print("🧠 Running evidence-based analysis tournament...")
+        try:
+            analysis = run_analyst_brain(
+                df, goal=goal, target=target, no_llm=no_llm, max_seconds=max_seconds, log=log, dataset_name=dataset_name
+            )
+            if analysis.get("error"):
+                print(f"   ⚠️ Analysis error: {analysis['error']}")
+            else:
+                decision = analysis.get("tournament", {}).get("decision_log", {})
+                winner = decision.get("winner")
+                confidence = analysis.get("confidence", "low")
+                print(f"   Winner: {winner or 'none'} | Confidence: {confidence}")
+        except Exception as e:
+            print(f"   ⚠️ Analysis failed: {e}")
+            analysis = {"error": str(e), "traceback": traceback.format_exc()}
+
+    # ── 6. CHARTS (via dashboard specs) ──
     print("📈 Generating charts...")
     specs, _ = J._dashboard_specs(df)
     chart_paths = []
@@ -104,7 +154,14 @@ def run_pipeline(
     df.to_sql("data", conn, if_exists="replace", index=False)
     conn.close()
 
-    # Store insights + quality + time_report + chart_paths
+    # Write analysis.json (separate file for the evidence-based analysis)
+    if analysis:
+        analysis_path = out_dir / "analysis.json"
+        with open(analysis_path, "w", encoding="utf-8") as f:
+            json.dump(analysis, f, indent=2, default=str)
+        print(f"   Analysis: {analysis_path}")
+
+    # Store insights + quality + time_report + chart_paths + senior_insights + analysis_summary
     insights_data = {
         "dataset": dataset_name,
         "source_file": str(input_path),
@@ -113,6 +170,8 @@ def run_pipeline(
         "dtypes": {c: str(df[c].dtype) for c in df.columns},
         "insights": insights,
         "quality": quality,
+        "senior_insights": senior_insights,
+        "analysis": analysis,
         "time_report": {
             "dataset": time_report.dataset,
             "time_columns": time_report.time_columns,
@@ -140,9 +199,21 @@ def main():
     ap.add_argument("input", help="Path to CSV/Excel file")
     ap.add_argument("--name", help="Dataset name (default: file stem)")
     ap.add_argument("--out-dir", type=Path, help="Override output directory")
+    ap.add_argument("--goal", help="Analysis goal description (e.g., 'predict student scores')")
+    ap.add_argument("--target", help="Target column name (overrides auto-detection)")
+    ap.add_argument("--no-llm", action="store_true", help="Disable Ollama narration")
+    ap.add_argument("--max-seconds", type=int, default=60, help="Max seconds per candidate model")
     args = ap.parse_args()
 
-    run_pipeline(args.input, args.name, args.out_dir)
+    run_pipeline(
+        args.input,
+        args.name,
+        args.out_dir,
+        goal=args.goal,
+        target=args.target,
+        no_llm=args.no_llm,
+        max_seconds=args.max_seconds
+    )
 
 
 if __name__ == "__main__":
